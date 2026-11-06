@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CustomCountdownCreator from '../../../components/CustomCountdownCreator';
-import TimerSupportBanner from '../../../components/TimerSupportBanner.astro';
 import { siteConfig } from '../../../config/site';
 
 const breadcrumbs = [
@@ -47,6 +46,4 @@ const appSchema = {
   </div>
 
   <CustomCountdownCreator client:load />
-
-  <TimerSupportBanner className="mt-8" />
 </BaseLayout>

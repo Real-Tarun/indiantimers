@@ -14,3 +14,4 @@ BLOG_POSTS.forEach((post, i) => {
   const total = contentWords + summaryWords + faqWords;
   console.log(`${i + 1}. [${post.slug}] -> Total words: ${total} (Content: ${contentWords}, Summary: ${summaryWords}, FAQs: ${faqWords})`);
 });
+

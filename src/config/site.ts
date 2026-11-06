@@ -16,7 +16,6 @@ export interface SiteConfig {
     about: string;
     telegram: string;
     whatsapp: string;
-    support: string;
   };
   contactEmail: string;
   navigation: Array<{
@@ -55,7 +54,6 @@ export const siteConfig: SiteConfig = {
     about: '/about/',
     telegram: 'https://t.me/indiantimers',
     whatsapp: 'https://whatsapp.com/channel/0029VbDeHd8FHWq0d939hU3J',
-    support: '/support/',
   },
   contactEmail: 'you.pncml123@gmail.com',
   navigation: [
