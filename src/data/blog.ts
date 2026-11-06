@@ -19,973 +19,473 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    slug: 'jee-main-2027-registration-form-released-apply-online-link-fees-guide',
-    title: 'JEE Main 2027 Registration Form Released: Official Link (jeemain.nta.nic.in), Step-by-Step Guide, Exact Fees & Fatal Mistakes to Avoid',
-    subtitle: 'National Testing Agency (NTA) has officially commenced online applications for JEE Main 2027 Session 1 on jeemain.nta.nic.in. Check direct apply link, category-wise fee chart, documents checklist, 75% eligibility rule & live shift countdown.',
-    category: 'Application Guide',
-    readTime: '11 min read',
-    publishDate: '2026-10-25',
-    updatedDate: '2026-10-25',
-    author: {
-      name: 'IndianTimers Engineering Desk',
-      role: 'IIT-JEE Academic & Admission Specialist',
+    "slug": "jee-main-2027-registration-form-released-apply-online-link-fees-guide",
+    "title": "JEE Main 2027 Registration Form Released: Official Link (jeemain.nta.nic.in), Step-by-Step Guide, Exact Fees & Fatal Mistakes to Avoid",
+    "subtitle": "National Testing Agency (NTA) has officially commenced online applications for JEE Main 2027 Session 1 on jeemain.nta.nic.in. Check direct apply link, category-wise fee chart, documents checklist, 75% eligibility rule & live shift countdown.",
+    "category": "Application Guide",
+    "readTime": "11 min read",
+    "publishDate": "2026-10-25",
+    "updatedDate": "2026-10-25",
+    "author": {
+      "name": "IndianTimers Engineering Desk",
+      "role": "IIT-JEE Academic & Admission Specialist"
     },
-    summary: 'The National Testing Agency (NTA) has officially opened the JEE Main 2027 Session 1 registration portal on jeemain.nta.nic.in. Access the direct application link, complete fee structure table, step-by-step registration workflow, document specifications, and 7 fatal mistakes that cause application rejection.',
-    relatedExamIds: ['jee-main-2027-session-1', 'jee-main-2027-session-2', 'jee-advanced-2027'],
-    relatedArticleSlugs: ['jee-main-2027-dates-notification-guide', 'exam-calendar-2027-india', 'pomodoro-technique-for-competitive-exams'],
-    faqs: [
-      {
-        question: 'What is the official website for JEE Main 2027 application form?',
-        answer: 'The sole official portal for JEE (Main) 2027 registration is https://jeemain.nta.nic.in (or via the NTA parent site https://nta.ac.in). Candidates must strictly avoid fake third-party lookalike portals.',
-      },
-      {
-        question: 'What is the last date to apply for JEE Main 2027 Session 1?',
-        answer: 'The last date to submit the online application form is November 22, 2026 (up to 11:50 PM IST). Fee payment can also be completed until 11:50 PM on November 22, 2026.',
-      },
-      {
-        question: 'What is the application fee for General category male and female candidates?',
-        answer: 'For a single paper (B.E./B.Tech or B.Arch or B.Planning) appearing in India: Male General candidates pay ₹1,000, while Female General candidates pay ₹800. For combined multiple papers, Male General is ₹2,000 and Female is ₹1,600.',
-      },
-      {
-        question: 'Is Aadhaar authentication mandatory for JEE Main 2027 registration?',
-        answer: 'While Aadhaar authentication is the fastest method, candidates without Aadhaar can also register using DigiLocker, ABC ID / APAAR ID, Indian Passport, or PAN Card. Candidates registering through non-Aadhaar modes must report 1 hour earlier at the exam centre for biometric verification.',
-      },
-      {
-        question: 'Can I apply for both Session 1 and Session 2 right now?',
-        answer: 'Yes. Candidates can apply and pay for both Session 1 (January 2027) and Session 2 (April 2027) simultaneously during this window, or apply for Session 2 separately when its fresh window opens in February.',
-      },
-      {
-        question: 'What happens if my payment was deducted but the Confirmation Page did not generate?',
-        answer: 'Do not panic. Bank reconciliation typically takes 24 to 48 hours. If the status remains pending, pay again before the deadline. The failed duplicate deduction is automatically refunded by NTA to the source bank account after reconciliation.',
-      },
-      {
-        question: 'Is the 75% board eligibility criteria mandatory for JEE Main 2027?',
-        answer: 'Yes. For admission to NITs, IIITs, and CFTIs via JoSAA/CSAB, candidates must score at least 75% aggregate marks in Class 12 (65% for SC/ST) OR rank in the top 20 percentile of their respective qualifying school board.',
-      },
+    "summary": "The National Testing Agency (NTA) has officially opened the JEE Main 2027 Session 1 registration portal on jeemain.nta.nic.in. Access the direct application link, complete fee structure table, step-by-step registration workflow, document specifications, and 7 fatal mistakes that cause application rejection.",
+    "relatedExamIds": [
+      "jee-main-2027-session-1",
+      "jee-main-2027-session-2",
+      "jee-advanced-2027"
     ],
-    content: `
-<div class="p-5 rounded-2xl bg-gradient-to-r from-emerald-500/10 via-teal-500/10 to-indigo-500/10 border border-emerald-500/30 dark:border-emerald-500/40 my-6 shadow-sm">
-  <div class="flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-bold text-xs uppercase tracking-wider mb-1">
-    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
-    OFFICIAL NTA CIRCULAR ACTIVE · OCTOBER 2026
-  </div>
-  <h3 class="text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display">
-    JEE (Main) 2027 Session 1 Application Form Portal is Now Live!
-  </h3>
-  <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
-    The National Testing Agency (NTA) has officially released the Information Bulletin and opened the online application window for <strong>JEE (Main) 2027 Session 1 (January Examination)</strong>. Over 1.4 million engineering aspirants across India and abroad are eligible to register for admissions to premier National Institutes of Technology (NITs), Indian Institutes of Information Technology (IIITs), Centrally Funded Technical Institutes (CFTIs), and qualify for JEE (Advanced) 2027.
-  </p>
-  <div class="flex flex-wrap items-center gap-3">
-    <a
-      href="https://jeemain.nta.nic.in/"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#18181B] dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-md"
-    >
-      <span>🚀 Open Official Application Portal (jeemain.nta.nic.in)</span>
-      <span>→</span>
-    </a>
-    <a
-      href="/exams/jee-main-2027-session-1/"
-      class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-emerald-600 text-white font-bold text-xs hover:bg-emerald-700 transition-all shadow-xs"
-    >
-      <span>⏱️ Track Live Shift Countdown</span>
-    </a>
-  </div>
-</div>
-
-<div class="my-8 p-6 rounded-2xl bg-slate-900 text-white border border-slate-800 shadow-xl space-y-4">
-  <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-    <div class="flex items-center gap-2 text-xs font-bold text-slate-300">
-      <span class="text-base">⚡</span>
-      <span>INDIANTIMERS STUDENT SUITE · 100% FREE ESSENTIAL JEE TOOLS</span>
-    </div>
-    <span class="text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">
-      Instant Access
-    </span>
-  </div>
-  <p class="text-xs text-slate-300 leading-relaxed">
-    While completing your registration, bookmark these curated precision focus tools designed specifically for JEE Main aspirants:
-  </p>
-  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 pt-1">
-    <a href="/exams/jee-main-2027-session-1/" class="p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-[#D4FF4F] transition-all group">
-      <div class="text-[10px] font-mono text-[#D4FF4F] uppercase font-bold">Shift Timer</div>
-      <div class="text-xs font-bold text-white group-hover:text-[#D4FF4F] transition-colors mt-0.5">Live JEE Countdown Clock →</div>
-      <div class="text-[11px] text-slate-400 mt-1">Exact second-by-second countdown to January testing shifts.</div>
-    </a>
-    <a href="/tools/marks-vs-percentile/" class="p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-indigo-400 transition-all group">
-      <div class="text-[10px] font-mono text-indigo-400 uppercase font-bold">AIR Calculator</div>
-      <div class="text-xs font-bold text-white group-hover:text-indigo-400 transition-colors mt-0.5">Marks vs Percentile & Rank →</div>
-      <div class="text-[11px] text-slate-400 mt-1">Instant NTA percentile & predicted All India Rank from mock scores.</div>
-    </a>
-    <a href="/tools/college-predictor/" class="p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-emerald-400 transition-all group">
-      <div class="text-[10px] font-mono text-emerald-400 uppercase font-bold">JoSAA Cutoffs</div>
-      <div class="text-xs font-bold text-white group-hover:text-emerald-400 transition-colors mt-0.5">NIT & IIIT College Predictor →</div>
-      <div class="text-[11px] text-slate-400 mt-1">Explore eligible B.Tech branches across top NITs, IIITs & CFTIs.</div>
-    </a>
-    <a href="/tools/mock-test-timer/" class="p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-amber-400 transition-all group">
-      <div class="text-[10px] font-mono text-amber-400 uppercase font-bold">CBT Simulator</div>
-      <div class="text-xs font-bold text-white group-hover:text-amber-400 transition-colors mt-0.5">180-Minute Full Mock Timer →</div>
-      <div class="text-[11px] text-slate-400 mt-1">Simulate 3-hour exam hall pacing with official audio bells.</div>
-    </a>
-    <a href="/tools/pomodoro-timer/" class="p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-rose-400 transition-all group">
-      <div class="text-[10px] font-mono text-rose-400 uppercase font-bold">Deep Study</div>
-      <div class="text-xs font-bold text-white group-hover:text-rose-400 transition-colors mt-0.5">50/10 JEE Focus Pomodoro →</div>
-      <div class="text-[11px] text-slate-400 mt-1">Scientifically optimized problem-solving intervals for Physics & Math.</div>
-    </a>
-    <a href="/calendar/2027/" class="p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-cyan-400 transition-all group">
-      <div class="text-[10px] font-mono text-cyan-400 uppercase font-bold">Master Calendar</div>
-      <div class="text-xs font-bold text-white group-hover:text-cyan-400 transition-colors mt-0.5">2027 Indian Exam Calendar →</div>
-      <div class="text-[11px] text-slate-400 mt-1">Cross-check board exams with BITSAT, VITEEE & Advanced.</div>
-    </a>
-  </div>
-</div>
-
-## Official Timeline: JEE Main 2027 Session 1 Key Deadlines
-
-The National Testing Agency enforces strict cut-off timestamps for registration, payment verification, and city slip releases. Missing the deadline by even one minute results in disqualification for Session 1. Below is the verified schedule:
-
-<div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xs">
-  <table class="w-full text-left text-xs sm:text-sm border-collapse">
-    <thead>
-      <tr class="bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700">
-        <th class="p-3.5 font-bold">Examination Milestone / Event</th>
-        <th class="p-3.5 font-bold">Official Date / Timeline</th>
-        <th class="p-3.5 font-bold">Cut-off Deadline</th>
-      </tr>
-    </thead>
-    <tbody class="divide-y divide-slate-200 dark:divide-slate-800 text-slate-700 dark:text-slate-300">
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
-        <td class="p-3.5 font-semibold">Online Submission of Application Form</td>
-        <td class="p-3.5">October 24, 2026 to November 22, 2026</td>
-        <td class="p-3.5 font-mono font-bold text-rose-600 dark:text-rose-400">Up to 11:50 PM IST</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20">
-        <td class="p-3.5 font-semibold">Last Date for Successful Fee Payment</td>
-        <td class="p-3.5">November 22, 2026</td>
-        <td class="p-3.5 font-mono font-bold text-rose-600 dark:text-rose-400">Up to 11:50 PM IST</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
-        <td class="p-3.5 font-semibold">Application Form Correction Window</td>
-        <td class="p-3.5">November 27 to November 29, 2026</td>
-        <td class="p-3.5 font-mono font-bold text-slate-600 dark:text-slate-400">Up to 11:50 PM IST</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20">
-        <td class="p-3.5 font-semibold">Advance City Intimation Slip Release</td>
-        <td class="p-3.5">First / Second Week of January 2027</td>
-        <td class="p-3.5 font-mono">jeemain.nta.nic.in</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
-        <td class="p-3.5 font-semibold">Downloading of Admit Cards from NTA Portal</td>
-        <td class="p-3.5">3 Days before actual exam shift date</td>
-        <td class="p-3.5 font-mono font-bold text-indigo-600 dark:text-indigo-400">Candidate Login</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20">
-        <td class="p-3.5 font-semibold">Dates of Examination (Session 1 CBT)</td>
-        <td class="p-3.5 font-bold text-emerald-600 dark:text-emerald-400">January 20, 21, 22, 23, 24, and 28, 2027</td>
-        <td class="p-3.5 font-mono font-bold">Shift 1 & Shift 2</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
-        <td class="p-3.5 font-semibold">Declaration of Session 1 NTA Percentile Score</td>
-        <td class="p-3.5">By Mid-February 2027</td>
-        <td class="p-3.5 font-mono">Scorecard on NTA Portal</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
-## Official Fee Structure Table (Category & Gender Breakdown)
-
-The National Testing Agency has published the official fee matrix for both Indian test centres and Foreign examination cities. Candidates can pay online through Net Banking, Credit Card, Debit Card, or UPI. 
-
-<div class="overflow-x-auto my-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md">
-  <table class="w-full text-left text-xs sm:text-sm border-collapse">
-    <thead>
-      <tr class="bg-slate-900 text-white border-b border-slate-700">
-        <th class="p-3.5 font-bold">Course(s) / Paper(s)<br/><span class="text-[10px] font-normal text-slate-300">पाठ्यक्रम / परीक्षा पत्र</span></th>
-        <th class="p-3.5 font-bold">Category / PwD / PwBD<br/><span class="text-[10px] font-normal text-slate-300">श्रेणी / दिव्यांगजन व्यक्ति</span></th>
-        <th class="p-3.5 font-bold">Gender<br/><span class="text-[10px] font-normal text-slate-300">लिंग</span></th>
-        <th class="p-3.5 font-bold">Fee Per Session (In India)<br/><span class="text-[10px] font-normal text-slate-300">भारत में उपस्थित होने वाले (₹)</span></th>
-        <th class="p-3.5 font-bold">Fee Per Session (Outside India)<br/><span class="text-[10px] font-normal text-slate-300">भारत के बाहर उपस्थित होने वाले (₹)</span></th>
-      </tr>
-    </thead>
-    <tbody class="divide-y divide-slate-200 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
-      <!-- Group 1: Single Paper -->
-      <tr class="bg-indigo-50/40 dark:bg-indigo-950/20 font-bold">
-        <td rowspan="7" class="p-3.5 align-top border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
-          <div class="font-bold text-slate-900 dark:text-white">Paper 1: B.E./B. Tech</div>
-          <div class="text-[11px] text-slate-500 font-normal">or</div>
-          <div class="font-bold text-slate-900 dark:text-white">Paper 2A: B. Arch</div>
-          <div class="text-[11px] text-slate-500 font-normal">or</div>
-          <div class="font-bold text-slate-900 dark:text-white">Paper 2B: B.Planning</div>
-          <span class="inline-block mt-2 px-2 py-0.5 rounded text-[10px] bg-indigo-100 text-indigo-800 dark:bg-indigo-900 dark:text-indigo-200">Single Paper</span>
-        </td>
-        <td rowspan="2" class="p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800">General</td>
-        <td class="p-3.5">Male</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 1,000</td>
-        <td class="p-3.5 font-mono font-bold">₹ 5,000</td>
-      </tr>
-      <tr class="bg-indigo-50/40 dark:bg-indigo-950/20">
-        <td class="p-3.5">Female</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 800</td>
-        <td class="p-3.5 font-mono font-bold">₹ 4,000</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
-        <td rowspan="2" class="p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800">Gen-EWS / OBC(NCL)</td>
-        <td class="p-3.5">Male</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 900</td>
-        <td class="p-3.5 font-mono font-bold">₹ 4,500</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
-        <td class="p-3.5">Female</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 800</td>
-        <td class="p-3.5 font-mono font-bold">₹ 4,000</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20">
-        <td rowspan="2" class="p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800">SC / ST / PwD / PwBD</td>
-        <td class="p-3.5">Male</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 500</td>
-        <td class="p-3.5 font-mono font-bold">₹ 2,500</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20">
-        <td class="p-3.5">Female</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 500</td>
-        <td class="p-3.5 font-mono font-bold">₹ 2,500</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
-        <td class="p-3.5 font-semibold border-r border-slate-200 dark:border-slate-800">Third Gender</td>
-        <td class="p-3.5">All</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 500</td>
-        <td class="p-3.5 font-mono font-bold">₹ 2,500</td>
-      </tr>
-
-      <!-- Group 2: Combined Multiple Papers -->
-      <tr class="border-t-2 border-slate-300 dark:border-slate-700 bg-amber-50/40 dark:bg-amber-950/20 font-bold">
-        <td rowspan="5" class="p-3.5 align-top border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
-          <div class="font-bold text-slate-900 dark:text-white">Paper 1: B.E./B. Tech & Paper 2A: B. Arch</div>
-          <div class="text-[11px] text-slate-500 font-normal">or</div>
-          <div class="font-bold text-slate-900 dark:text-white">Paper 1: B.E./B. Tech & Paper 2B: B. Planning</div>
-          <div class="text-[11px] text-slate-500 font-normal">or</div>
-          <div class="font-bold text-slate-900 dark:text-white">Paper 1: B.E./B.Tech, Paper 2A: B. Arch & Paper 2B: B.Planning</div>
-          <div class="text-[11px] text-slate-500 font-normal">or</div>
-          <div class="font-bold text-slate-900 dark:text-white">Paper 2A: B. Arch & Paper 2B: B.Planning</div>
-          <span class="inline-block mt-2 px-2 py-0.5 rounded text-[10px] bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-200">Combined Papers</span>
-        </td>
-        <td rowspan="2" class="p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800">General / Gen-EWS / OBC(NCL)</td>
-        <td class="p-3.5">Male</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 2,000</td>
-        <td class="p-3.5 font-mono font-bold">₹ 10,000</td>
-      </tr>
-      <tr class="bg-amber-50/40 dark:bg-amber-950/20">
-        <td class="p-3.5">Female</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 1,600</td>
-        <td class="p-3.5 font-mono font-bold">₹ 8,000</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
-        <td rowspan="2" class="p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800">SC / ST / PwD / PwBD</td>
-        <td class="p-3.5">Male</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 1,000</td>
-        <td class="p-3.5 font-mono font-bold">₹ 5,000</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
-        <td class="p-3.5">Female</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 1,000</td>
-        <td class="p-3.5 font-mono font-bold">₹ 5,000</td>
-      </tr>
-      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20">
-        <td class="p-3.5 font-semibold border-r border-slate-200 dark:border-slate-800">Third Gender</td>
-        <td class="p-3.5">All</td>
-        <td class="p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400">₹ 1,000</td>
-        <td class="p-3.5 font-mono font-bold">₹ 5,000</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
-<div class="my-6 p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 flex items-start gap-3">
-  <span class="text-xl shrink-0">⚠️</span>
-  <div class="text-xs sm:text-sm text-amber-900 dark:text-amber-200">
-    <strong class="font-bold">Important Fee Policy Note:</strong> The examination fee once paid is non-refundable under any circumstances. Payment processing charges and Goods and Services Tax (GST) are applicable over and above the examination fee as per prevailing government tax schedules.
-  </div>
-</div>
-
-<hr class="my-8 border-slate-200 dark:border-slate-800" />
-
-<div class="my-8">
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mb-2 pb-2 border-b border-slate-200 dark:border-slate-800">
-    Step-by-Step Guide: How to Fill JEE Main 2027 Application Form
-  </h2>
-  <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-6">
-    To avoid server timeout or document rejection, follow this exact step-by-step procedure verified from the official NTA Information Bulletin:
-  </p>
-
-  <div class="space-y-4">
-    <!-- Step 1 Card -->
-    <div class="p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
-      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-        <div class="flex items-center gap-3">
-          <span class="w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs">1</span>
-          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100">Step 1: Authentication & New Registration</h3>
-        </div>
-        <a
-          href="https://jeemain.nta.nic.in/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-50 dark:bg-blue-950 text-blue-600 dark:text-blue-400 hover:bg-blue-100 dark:hover:bg-blue-900/50 border border-blue-200 dark:border-blue-800 transition-colors"
-        >
-          <span>Official Portal: jeemain.nta.nic.in</span>
-          <span>↗</span>
-        </a>
-      </div>
-
-      <div class="space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-        <div class="flex items-start gap-2.5">
-          <span class="w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</span>
-          <p>Visit the verified portal <a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 font-bold hover:underline">jeemain.nta.nic.in</a> and click on the tab titled <strong>"Online Application Form for JEE (Main) 2027 – Session 1"</strong>.</p>
-        </div>
-
-        <div class="flex items-start gap-2.5">
-          <span class="w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</span>
-          <div class="w-full">
-            <p class="mb-2">Click <strong>"New Candidate Registration"</strong> and choose your primary digital identification mode:</p>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
-              <div class="p-2.5 rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800">
-                <span class="block font-bold text-blue-700 dark:text-blue-300 mb-0.5">Option A (Recommended)</span>
-                <span class="text-slate-600 dark:text-slate-400">Login via <strong>DigiLocker</strong> or <strong>ABC ID / APAAR ID</strong> for fast auto-verification.</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
-                <span class="block font-bold text-slate-900 dark:text-slate-100 mb-0.5">Option B</span>
-                <span class="text-slate-600 dark:text-slate-400">Login via <strong>Aadhaar Number</strong> (requires instant biometric mobile OTP).</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
-                <span class="block font-bold text-slate-900 dark:text-slate-100 mb-0.5">Option C</span>
-                <span class="text-slate-600 dark:text-slate-400">Login via Indian Passport, Non-Indian Passport, or PAN Card.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="flex items-start gap-2.5">
-          <span class="w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</span>
-          <p>Input candidate details: <strong>Candidate Name</strong>, <strong>Father's Name</strong>, <strong>Mother's Name</strong>, <strong>Date of Birth</strong>, <strong>Mobile Number</strong>, and <strong>Active Personal Email ID</strong>.</p>
-        </div>
-
-        <div class="flex items-start gap-2.5">
-          <span class="w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">4</span>
-          <p>Create a secure password (8–13 characters with at least one uppercase, lowercase, numeric, and special character) and select a security question.</p>
-        </div>
-
-        <div class="flex items-start gap-2.5">
-          <span class="w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">5</span>
-          <p>Submit registration to generate your unique <strong class="text-indigo-600 dark:text-indigo-400">12-digit Application Number</strong>. Note it down safely.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Step 2 Card -->
-    <div class="p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
-      <div class="flex items-center gap-3 mb-4">
-        <span class="w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs">2</span>
-        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100">Step 2: Filling Academic Details & Paper Selection</h3>
-      </div>
-      <div class="space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-        <div class="flex items-start gap-2.5">
-          <span class="w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</span>
-          <p>Log in to candidate portal using your newly generated <strong>Application Number</strong> and <strong>Password</strong>.</p>
-        </div>
-        <div class="flex items-start gap-2.5">
-          <span class="w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</span>
-          <p><strong>Category & Domicile:</strong> Select your category (General, Gen-EWS, OBC-NCL, SC, ST) and State of Eligibility (where you appeared or are appearing for Class 12 exams).</p>
-        </div>
-        <div class="flex items-start gap-2.5">
-          <span class="w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</span>
-          <p><strong>Paper Selection:</strong> Choose <strong>Paper 1 (B.E./B.Tech)</strong>, <strong>Paper 2A (B.Arch)</strong>, <strong>Paper 2B (B.Planning)</strong>, or combined papers depending on your engineering or architectural goals.</p>
-        </div>
-        <div class="flex items-start gap-2.5">
-          <span class="w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">4</span>
-          <p><strong>Medium of Question Paper:</strong> Select from 13 available languages (English, Hindi, Assamese, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu, Urdu).</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Step 3 Card -->
-    <div class="p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
-      <div class="flex items-center gap-3 mb-4">
-        <span class="w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs">3</span>
-        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100">Step 3: Exam City Selection (Strategic Rule)</h3>
-      </div>
-      <div class="space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-        <p>You must select <strong>4 exam cities in order of priority</strong> strictly from your State of Permanent Address or State of Present Address.</p>
-        <div class="p-3.5 rounded-xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200 text-xs">
-          <strong class="font-bold">Strategic Tip:</strong> Choose cities with direct rail or highway connectivity. NTA almost always allocates your Priority 1 city choice if you register early in the application window.
-        </div>
-      </div>
-    </div>
-
-    <!-- Step 4 Card -->
-    <div class="p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
-      <div class="flex items-center gap-3 mb-4">
-        <span class="w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs">4</span>
-        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100">Step 4: Uploading Scanned Documents (Strict Dimensions)</h3>
-      </div>
-      <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-4">
-        NTA's automated document verification system will instantly reject images that do not meet these parameters:
-      </p>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
-        <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40">
-          <div class="font-bold text-slate-900 dark:text-slate-100 text-xs mb-1.5 flex items-center gap-1.5">
-            <span>📷</span> Recent Passport Photo
-          </div>
-          <ul class="text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
-            <li>• Format: <strong class="text-slate-800 dark:text-slate-200">JPG / JPEG</strong></li>
-            <li>• Size: <strong class="text-slate-800 dark:text-slate-200">10 KB to 200 KB</strong></li>
-            <li>• Specs: Clearly visible face (80% coverage, ears visible), pure white background, no sunglasses or caps.</li>
-          </ul>
-        </div>
-        <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40">
-          <div class="font-bold text-slate-900 dark:text-slate-100 text-xs mb-1.5 flex items-center gap-1.5">
-            <span>✍️</span> Candidate Signature
-          </div>
-          <ul class="text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
-            <li>• Format: <strong class="text-slate-800 dark:text-slate-200">JPG / JPEG</strong></li>
-            <li>• Size: <strong class="text-slate-800 dark:text-slate-200">4 KB to 30 KB</strong></li>
-            <li>• Specs: Drawn with blue/black ink on unruled white paper. Never upload in ALL CAPITAL letters.</li>
-          </ul>
-        </div>
-        <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40">
-          <div class="font-bold text-slate-900 dark:text-slate-100 text-xs mb-1.5 flex items-center gap-1.5">
-            <span>📄</span> Category / PwD Certificate
-          </div>
-          <ul class="text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
-            <li>• Format: <strong class="text-slate-800 dark:text-slate-200">PDF</strong></li>
-            <li>• Size: <strong class="text-slate-800 dark:text-slate-200">50 KB to 300 KB</strong></li>
-            <li>• Specs: Clearly legible scanned copy of certificate issued by competent authority (if applicable).</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <!-- Step 5 Card -->
-    <div class="p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
-      <div class="flex items-center gap-3 mb-4">
-        <span class="w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs">5</span>
-        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100">Step 5: Online Fee Payment & Confirmation Page</h3>
-      </div>
-      <div class="space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-        <p>1. Review the summary page thoroughly before the final submit.</p>
-        <p>2. Select your payment gateway (SBI, HDFC, Canara Bank, ICICI) and pay via UPI, Net Banking, or Debit Card.</p>
-        <div class="p-3.5 rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800 text-blue-900 dark:text-blue-200 text-xs">
-          <strong class="font-bold">Crucial Step:</strong> Once the transaction is successful, download and print at least <strong>4 copies of the Confirmation Page</strong>. This page is mandatory during JoSAA counselling and verification.
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="my-8 border-slate-200 dark:border-slate-800" />
-
-<div class="my-8">
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mb-2 pb-2 border-b border-slate-200 dark:border-slate-800">
-    7 Fatal Mistakes That Cause Application Rejection
-  </h2>
-  <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-6">
-    Every year, over 25,000 students face form rejection or examination center cancellation due to preventable procedural errors:
-  </p>
-
-  <div class="space-y-3">
-    <div class="p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20">
-      <div class="flex items-center gap-2 mb-1.5">
-        <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300">Mistake 1</span>
-        <h4 class="font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm">Aadhaar vs Class 10 Certificate Name Discrepancy</h4>
-      </div>
-      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-        Your name and Date of Birth on the NTA form must match your Class 10 Board certificate <em>letter-for-letter</em>. If your Aadhaar card has spelling differences or missing surnames, update Aadhaar before applying or submit an official gazetted name affidavit.
-      </p>
-    </div>
-
-    <div class="p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20">
-      <div class="flex items-center gap-2 mb-1.5">
-        <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300">Mistake 2</span>
-        <h4 class="font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm">Outdated OBC-NCL or Gen-EWS Certificates</h4>
-      </div>
-      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-        Central institutes (NITs/IIITs) require category certificates issued in the current financial year (on or after April 1, 2026). State OBC certificates that are not on the Central OBC List are treated as General.
-      </p>
-    </div>
-
-    <div class="p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20">
-      <div class="flex items-center gap-2 mb-1.5">
-        <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300">Mistake 3</span>
-        <h4 class="font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm">Casual Selfies / Filtered Photos</h4>
-      </div>
-      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-        Photos taken against domestic walls, dark backgrounds, or featuring spectacle glare are flagged by AI auditing. Always use a professional studio photograph with a clean white background.
-      </p>
-    </div>
-
-    <div class="p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20">
-      <div class="flex items-center gap-2 mb-1.5">
-        <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300">Mistake 4</span>
-        <h4 class="font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm">Providing Coaching Center or Cyber Café Mobile Number</h4>
-      </div>
-      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-        All crucial NTA communications, OTPs for correction windows, city slip alerts, and response sheets are sent exclusively to your registered mobile and email. Always use your personal or parent's permanent mobile number.
-      </p>
-    </div>
-
-    <div class="p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20">
-      <div class="flex items-center gap-2 mb-1.5">
-        <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300">Mistake 5</span>
-        <h4 class="font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm">Selecting Single Session by Mistake</h4>
-      </div>
-      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-        If you intend to take both January and April attempts, check both session boxes or ensure you mark your calendar to register for Session 2 in February.
-      </p>
-    </div>
-
-    <div class="p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20">
-      <div class="flex items-center gap-2 mb-1.5">
-        <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300">Mistake 6</span>
-        <h4 class="font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm">Payment Debit without Confirmation Page Generation</h4>
-      </div>
-      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-        A bank SMS confirming debit does <em>not</em> mean your application is complete. Unless you see the green "Confirmation Page Generated" tick mark, your application remains unsubmitted.
-      </p>
-    </div>
-
-    <div class="p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20">
-      <div class="flex items-center gap-2 mb-1.5">
-        <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300">Mistake 7</span>
-        <h4 class="font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm">Waiting for the Last 48 Hours</h4>
-      </div>
-      <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-        On the final two days before November 22, the NTA server handles hundreds of concurrent requests per second, leading to gateway timeouts and failed payments. Complete your registration at least 7 days before the deadline.
-      </p>
-    </div>
-  </div>
-</div>
-
-<hr class="my-8 border-slate-200 dark:border-slate-800" />
-
-<div class="my-8">
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mb-2 pb-2 border-b border-slate-200 dark:border-slate-800">
-    Eligibility Criteria & The 75% Board Rule
-  </h2>
-  <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-6">
-    Before paying your examination fee, ensure you satisfy all core eligibility conditions:
-  </p>
-
-  <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-    <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-      <div class="w-8 h-8 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 font-bold flex items-center justify-center text-sm mb-3">
-        🎂
-      </div>
-      <h3 class="font-bold text-sm text-slate-900 dark:text-slate-100 mb-2">1. Age Limit</h3>
-      <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-        There is <strong class="text-slate-900 dark:text-slate-100">no upper age limit</strong> for candidates appearing in JEE (Main) 2027. Any candidate who has passed Class 12 or equivalent examination can appear regardless of age.
-      </p>
-    </div>
-
-    <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-      <div class="w-8 h-8 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 font-bold flex items-center justify-center text-sm mb-3">
-        🎓
-      </div>
-      <h3 class="font-bold text-sm text-slate-900 dark:text-slate-100 mb-2">2. Year of Appearance (10+2)</h3>
-      <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-        Candidates must have passed Class 12 in <strong class="text-slate-900 dark:text-slate-100">2025, 2026</strong>, or be currently appearing in <strong class="text-slate-900 dark:text-slate-100">2027</strong>. Candidates who passed in 2024 or earlier are not eligible.
-      </p>
-    </div>
-
-    <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-      <div class="w-8 h-8 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 font-bold flex items-center justify-center text-sm mb-3">
-        📊
-      </div>
-      <h3 class="font-bold text-sm text-slate-900 dark:text-slate-100 mb-2">3. The 75% Admission Criteria</h3>
-      <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-        Admission to B.Tech / B.Arch seats in NITs, IIITs, and CFTIs requires minimum <strong class="text-slate-900 dark:text-slate-100">75% aggregate marks</strong> in Class 12 (65% for SC/ST) OR ranking within the <strong class="text-slate-900 dark:text-slate-100">Top 20 Percentile</strong> of your school board.
-      </p>
-    </div>
-  </div>
-</div>
-
-<hr class="my-8 border-slate-200 dark:border-slate-800" />
-
-<div class="my-8">
-  <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mb-2 pb-2 border-b border-slate-200 dark:border-slate-800">
-    Session 1 vs Session 2 Strategy: Should You Apply for Both?
-  </h2>
-  <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-6">
-    We strongly recommend registering for <strong>both Session 1 and Session 2</strong>:
-  </p>
-
-  <div class="space-y-3">
-    <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
-      <span class="w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-600 dark:text-blue-300 font-black text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
-      <div>
-        <h4 class="font-bold text-slate-900 dark:text-slate-100 text-xs sm:text-sm">No Negative Score Retention</h4>
-        <p class="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
-          NTA only considers your <strong>best NTA percentile score</strong> out of the two attempts when preparing the final All India Rank (AIR) merit list. A lower score in one session will never degrade your rank.
-        </p>
-      </div>
-    </div>
-
-    <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
-      <span class="w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-600 dark:text-blue-300 font-black text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
-      <div>
-        <h4 class="font-bold text-slate-900 dark:text-slate-100 text-xs sm:text-sm">First-Attempt Advantage</h4>
-        <p class="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
-          Session 1 (January) historically features lower competition per shift because many Class 12 candidates are preoccupied with school pre-boards. Achieving a 99+ percentile in January allows you to dedicate February and March entirely to CBSE Board preparation and JEE Advanced.
-        </p>
-      </div>
-    </div>
-
-    <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
-      <span class="w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-600 dark:text-blue-300 font-black text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
-      <div>
-        <h4 class="font-bold text-slate-900 dark:text-slate-100 text-xs sm:text-sm">Experience with the CBT Environment</h4>
-        <p class="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
-          Practicing with our <a href="/tools/mock-test-timer/" class="text-blue-600 dark:text-blue-400 font-semibold hover:underline">Mock Test Simulator</a> and experiencing the real January CBT shift eliminates exam-hall anxiety for the April attempt.
-        </p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="my-8 p-6 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-700 text-white shadow-xl flex flex-col sm:flex-row items-center justify-between gap-4">
-  <div>
-    <h3 class="text-base sm:text-lg font-black font-display">Stay Updated on Live NTA Circulars & Answer Key Releases</h3>
-    <p class="text-xs text-blue-100 mt-1 max-w-xl">
-      Join over 45,000+ serious JEE aspirants receiving instant official notification alerts, shift-wise difficulty audits, and marks vs percentile projections.
-    </p>
-  </div>
-  <div class="flex items-center gap-2 shrink-0">
-    <a
-      href="https://t.me/indiantimers"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="px-4 py-2.5 rounded-xl font-bold text-xs bg-white text-blue-700 hover:bg-blue-50 transition-all shadow-md flex items-center gap-1.5"
-    >
-      <span>Join Telegram</span>
-      <span>→</span>
-    </a>
-  </div>
-</div>
-    `,
+    "relatedArticleSlugs": [
+      "jee-main-2027-dates-notification-guide",
+      "exam-calendar-2027-india",
+      "pomodoro-technique-for-competitive-exams"
+    ],
+    "faqs": [
+      {
+        "question": "What is the official website for JEE Main 2027 application form?",
+        "answer": "The sole official portal for JEE (Main) 2027 registration is https://jeemain.nta.nic.in (or via the NTA parent site https://nta.ac.in). Candidates must strictly avoid fake third-party lookalike portals."
+      },
+      {
+        "question": "What is the last date to apply for JEE Main 2027 Session 1?",
+        "answer": "The last date to submit the online application form is November 22, 2026 (up to 11:50 PM IST). Fee payment can also be completed until 11:50 PM on November 22, 2026."
+      },
+      {
+        "question": "What is the application fee for General category male and female candidates?",
+        "answer": "For a single paper (B.E./B.Tech or B.Arch or B.Planning) appearing in India: Male General candidates pay ₹1,000, while Female General candidates pay ₹800. For combined multiple papers, Male General is ₹2,000 and Female is ₹1,600."
+      },
+      {
+        "question": "Is Aadhaar authentication mandatory for JEE Main 2027 registration?",
+        "answer": "While Aadhaar authentication is the fastest method, candidates without Aadhaar can also register using DigiLocker, ABC ID / APAAR ID, Indian Passport, or PAN Card. Candidates registering through non-Aadhaar modes must report 1 hour earlier at the exam centre for biometric verification."
+      },
+      {
+        "question": "Can I apply for both Session 1 and Session 2 right now?",
+        "answer": "Yes. Candidates can apply and pay for both Session 1 (January 2027) and Session 2 (April 2027) simultaneously during this window, or apply for Session 2 separately when its fresh window opens in February."
+      },
+      {
+        "question": "What happens if my payment was deducted but the Confirmation Page did not generate?",
+        "answer": "Do not panic. Bank reconciliation typically takes 24 to 48 hours. If the status remains pending, pay again before the deadline. The failed duplicate deduction is automatically refunded by NTA to the source bank account after reconciliation."
+      },
+      {
+        "question": "Is the 75% board eligibility criteria mandatory for JEE Main 2027?",
+        "answer": "Yes. For admission to NITs, IIITs, and CFTIs via JoSAA/CSAB, candidates must score at least 75% aggregate marks in Class 12 (65% for SC/ST) OR rank in the top 20 percentile of their respective qualifying school board."
+      }
+    ],
+    "content": "\n<div class=\"p-5 rounded-2xl bg-gradient-to-r from-emerald-500/10 via-teal-500/10 to-indigo-500/10 border border-emerald-500/30 dark:border-emerald-500/40 my-6 shadow-sm\">\n  <div class=\"flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-bold text-xs uppercase tracking-wider mb-1\">\n    <span class=\"w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping\"></span>\n    OFFICIAL NTA CIRCULAR ACTIVE · OCTOBER 2026\n  </div>\n  <h3 class=\"text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display\">\n    JEE (Main) 2027 Session 1 Application Form Portal is Now Live!\n  </h3>\n  <p class=\"text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4\">\n    The National Testing Agency (NTA) has officially released the Information Bulletin and opened the online application window for <strong>JEE (Main) 2027 Session 1 (January Examination)</strong>. Over 1.4 million engineering aspirants across India and abroad are eligible to register for admissions to premier National Institutes of Technology (NITs), Indian Institutes of Information Technology (IIITs), Centrally Funded Technical Institutes (CFTIs), and qualify for JEE (Advanced) 2027.\n  </p>\n  <div class=\"flex flex-wrap items-center gap-3\">\n    <a\n      href=\"https://jeemain.nta.nic.in/\"\n      target=\"_blank\"\n      rel=\"noopener noreferrer\"\n      class=\"inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#18181B] dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-md\"\n    >\n      <span>🚀 Open Official Application Portal (jeemain.nta.nic.in)</span>\n      <span>→</span>\n    </a>\n    <a\n      href=\"/exams/jee-main-2027-session-1/\"\n      class=\"inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-emerald-600 text-white font-bold text-xs hover:bg-emerald-700 transition-all shadow-xs\"\n    >\n      <span>⏱️ Track Live Shift Countdown</span>\n    </a>\n  </div>\n</div>\n\n<div class=\"my-8 p-6 rounded-2xl bg-slate-900 text-white border border-slate-800 shadow-xl space-y-4\">\n  <div class=\"flex items-center justify-between border-b border-slate-800 pb-3\">\n    <div class=\"flex items-center gap-2 text-xs font-bold text-slate-300\">\n      <span class=\"text-base\">⚡</span>\n      <span>INDIANTIMERS STUDENT SUITE · 100% FREE ESSENTIAL JEE TOOLS</span>\n    </div>\n    <span class=\"text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/40\">\n      Instant Access\n    </span>\n  </div>\n  <p class=\"text-xs text-slate-300 leading-relaxed\">\n    While completing your registration, bookmark these curated precision focus tools designed specifically for JEE Main aspirants:\n  </p>\n  <div class=\"grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 pt-1\">\n    <a href=\"/exams/jee-main-2027-session-1/\" class=\"p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-[#D4FF4F] transition-all group\">\n      <div class=\"text-[10px] font-mono text-[#D4FF4F] uppercase font-bold\">Shift Timer</div>\n      <div class=\"text-xs font-bold text-white group-hover:text-[#D4FF4F] transition-colors mt-0.5\">Live JEE Countdown Clock →</div>\n      <div class=\"text-[11px] text-slate-400 mt-1\">Exact second-by-second countdown to January testing shifts.</div>\n    </a>\n    <a href=\"/tools/marks-vs-percentile/\" class=\"p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-indigo-400 transition-all group\">\n      <div class=\"text-[10px] font-mono text-indigo-400 uppercase font-bold\">AIR Calculator</div>\n      <div class=\"text-xs font-bold text-white group-hover:text-indigo-400 transition-colors mt-0.5\">Marks vs Percentile & Rank →</div>\n      <div class=\"text-[11px] text-slate-400 mt-1\">Instant NTA percentile & predicted All India Rank from mock scores.</div>\n    </a>\n    <a href=\"/tools/college-predictor/\" class=\"p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-emerald-400 transition-all group\">\n      <div class=\"text-[10px] font-mono text-emerald-400 uppercase font-bold\">JoSAA Cutoffs</div>\n      <div class=\"text-xs font-bold text-white group-hover:text-emerald-400 transition-colors mt-0.5\">NIT & IIIT College Predictor →</div>\n      <div class=\"text-[11px] text-slate-400 mt-1\">Explore eligible B.Tech branches across top NITs, IIITs & CFTIs.</div>\n    </a>\n    <a href=\"/tools/mock-test-timer/\" class=\"p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-amber-400 transition-all group\">\n      <div class=\"text-[10px] font-mono text-amber-400 uppercase font-bold\">CBT Simulator</div>\n      <div class=\"text-xs font-bold text-white group-hover:text-amber-400 transition-colors mt-0.5\">180-Minute Full Mock Timer →</div>\n      <div class=\"text-[11px] text-slate-400 mt-1\">Simulate 3-hour exam hall pacing with official audio bells.</div>\n    </a>\n    <a href=\"/tools/pomodoro-timer/\" class=\"p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-rose-400 transition-all group\">\n      <div class=\"text-[10px] font-mono text-rose-400 uppercase font-bold\">Deep Study</div>\n      <div class=\"text-xs font-bold text-white group-hover:text-rose-400 transition-colors mt-0.5\">50/10 JEE Focus Pomodoro →</div>\n      <div class=\"text-[11px] text-slate-400 mt-1\">Scientifically optimized problem-solving intervals for Physics & Math.</div>\n    </a>\n    <a href=\"/calendar/2027/\" class=\"p-3 rounded-xl bg-slate-800/90 border border-slate-700 hover:border-cyan-400 transition-all group\">\n      <div class=\"text-[10px] font-mono text-cyan-400 uppercase font-bold\">Master Calendar</div>\n      <div class=\"text-xs font-bold text-white group-hover:text-cyan-400 transition-colors mt-0.5\">2027 Indian Exam Calendar →</div>\n      <div class=\"text-[11px] text-slate-400 mt-1\">Cross-check board exams with BITSAT, VITEEE & Advanced.</div>\n    </a>\n  </div>\n</div>\n\n## Official Timeline: JEE Main 2027 Session 1 Key Deadlines\n\nThe National Testing Agency enforces strict cut-off timestamps for registration, payment verification, and city slip releases. Missing the deadline by even one minute results in disqualification for Session 1. Below is the verified schedule:\n\n<div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xs\">\n  <table class=\"w-full text-left text-xs sm:text-sm border-collapse\">\n    <thead>\n      <tr class=\"bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700\">\n        <th class=\"p-3.5 font-bold\">Examination Milestone / Event</th>\n        <th class=\"p-3.5 font-bold\">Official Date / Timeline</th>\n        <th class=\"p-3.5 font-bold\">Cut-off Deadline</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-200 dark:divide-slate-800 text-slate-700 dark:text-slate-300\">\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50\">\n        <td class=\"p-3.5 font-semibold\">Online Submission of Application Form</td>\n        <td class=\"p-3.5\">October 24, 2026 to November 22, 2026</td>\n        <td class=\"p-3.5 font-mono font-bold text-rose-600 dark:text-rose-400\">Up to 11:50 PM IST</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20\">\n        <td class=\"p-3.5 font-semibold\">Last Date for Successful Fee Payment</td>\n        <td class=\"p-3.5\">November 22, 2026</td>\n        <td class=\"p-3.5 font-mono font-bold text-rose-600 dark:text-rose-400\">Up to 11:50 PM IST</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50\">\n        <td class=\"p-3.5 font-semibold\">Application Form Correction Window</td>\n        <td class=\"p-3.5\">November 27 to November 29, 2026</td>\n        <td class=\"p-3.5 font-mono font-bold text-slate-600 dark:text-slate-400\">Up to 11:50 PM IST</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20\">\n        <td class=\"p-3.5 font-semibold\">Advance City Intimation Slip Release</td>\n        <td class=\"p-3.5\">First / Second Week of January 2027</td>\n        <td class=\"p-3.5 font-mono\">jeemain.nta.nic.in</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50\">\n        <td class=\"p-3.5 font-semibold\">Downloading of Admit Cards from NTA Portal</td>\n        <td class=\"p-3.5\">3 Days before actual exam shift date</td>\n        <td class=\"p-3.5 font-mono font-bold text-indigo-600 dark:text-indigo-400\">Candidate Login</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20\">\n        <td class=\"p-3.5 font-semibold\">Dates of Examination (Session 1 CBT)</td>\n        <td class=\"p-3.5 font-bold text-emerald-600 dark:text-emerald-400\">January 20, 21, 22, 23, 24, and 28, 2027</td>\n        <td class=\"p-3.5 font-mono font-bold\">Shift 1 & Shift 2</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50\">\n        <td class=\"p-3.5 font-semibold\">Declaration of Session 1 NTA Percentile Score</td>\n        <td class=\"p-3.5\">By Mid-February 2027</td>\n        <td class=\"p-3.5 font-mono\">Scorecard on NTA Portal</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n## Official Fee Structure Table (Category & Gender Breakdown)\n\nThe National Testing Agency has published the official fee matrix for both Indian test centres and Foreign examination cities. Candidates can pay online through Net Banking, Credit Card, Debit Card, or UPI. \n\n<div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md\">\n  <table class=\"w-full text-left text-xs sm:text-sm border-collapse\">\n    <thead>\n      <tr class=\"bg-slate-900 text-white border-b border-slate-700\">\n        <th class=\"p-3.5 font-bold\">Course(s) / Paper(s)<br/><span class=\"text-[10px] font-normal text-slate-300\">पाठ्यक्रम / परीक्षा पत्र</span></th>\n        <th class=\"p-3.5 font-bold\">Category / PwD / PwBD<br/><span class=\"text-[10px] font-normal text-slate-300\">श्रेणी / दिव्यांगजन व्यक्ति</span></th>\n        <th class=\"p-3.5 font-bold\">Gender<br/><span class=\"text-[10px] font-normal text-slate-300\">लिंग</span></th>\n        <th class=\"p-3.5 font-bold\">Fee Per Session (In India)<br/><span class=\"text-[10px] font-normal text-slate-300\">भारत में उपस्थित होने वाले (₹)</span></th>\n        <th class=\"p-3.5 font-bold\">Fee Per Session (Outside India)<br/><span class=\"text-[10px] font-normal text-slate-300\">भारत के बाहर उपस्थित होने वाले (₹)</span></th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-200 dark:divide-slate-800 text-slate-800 dark:text-slate-200\">\n      <!-- Group 1: Single Paper -->\n      <tr class=\"bg-indigo-50/40 dark:bg-indigo-950/20 font-bold\">\n        <td rowspan=\"7\" class=\"p-3.5 align-top border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900\">\n          <div class=\"font-bold text-slate-900 dark:text-white\">Paper 1: B.E./B. Tech</div>\n          <div class=\"text-[11px] text-slate-500 font-normal\">or</div>\n          <div class=\"font-bold text-slate-900 dark:text-white\">Paper 2A: B. Arch</div>\n          <div class=\"text-[11px] text-slate-500 font-normal\">or</div>\n          <div class=\"font-bold text-slate-900 dark:text-white\">Paper 2B: B.Planning</div>\n          <span class=\"inline-block mt-2 px-2 py-0.5 rounded text-[10px] bg-indigo-100 text-indigo-800 dark:bg-indigo-900 dark:text-indigo-200\">Single Paper</span>\n        </td>\n        <td rowspan=\"2\" class=\"p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800\">General</td>\n        <td class=\"p-3.5\">Male</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 1,000</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 5,000</td>\n      </tr>\n      <tr class=\"bg-indigo-50/40 dark:bg-indigo-950/20\">\n        <td class=\"p-3.5\">Female</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 800</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 4,000</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50\">\n        <td rowspan=\"2\" class=\"p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800\">Gen-EWS / OBC(NCL)</td>\n        <td class=\"p-3.5\">Male</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 900</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 4,500</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50\">\n        <td class=\"p-3.5\">Female</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 800</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 4,000</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20\">\n        <td rowspan=\"2\" class=\"p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800\">SC / ST / PwD / PwBD</td>\n        <td class=\"p-3.5\">Male</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 500</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 2,500</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20\">\n        <td class=\"p-3.5\">Female</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 500</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 2,500</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50\">\n        <td class=\"p-3.5 font-semibold border-r border-slate-200 dark:border-slate-800\">Third Gender</td>\n        <td class=\"p-3.5\">All</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 500</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 2,500</td>\n      </tr>\n\n      <!-- Group 2: Combined Multiple Papers -->\n      <tr class=\"border-t-2 border-slate-300 dark:border-slate-700 bg-amber-50/40 dark:bg-amber-950/20 font-bold\">\n        <td rowspan=\"5\" class=\"p-3.5 align-top border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900\">\n          <div class=\"font-bold text-slate-900 dark:text-white\">Paper 1: B.E./B. Tech & Paper 2A: B. Arch</div>\n          <div class=\"text-[11px] text-slate-500 font-normal\">or</div>\n          <div class=\"font-bold text-slate-900 dark:text-white\">Paper 1: B.E./B. Tech & Paper 2B: B. Planning</div>\n          <div class=\"text-[11px] text-slate-500 font-normal\">or</div>\n          <div class=\"font-bold text-slate-900 dark:text-white\">Paper 1: B.E./B.Tech, Paper 2A: B. Arch & Paper 2B: B.Planning</div>\n          <div class=\"text-[11px] text-slate-500 font-normal\">or</div>\n          <div class=\"font-bold text-slate-900 dark:text-white\">Paper 2A: B. Arch & Paper 2B: B.Planning</div>\n          <span class=\"inline-block mt-2 px-2 py-0.5 rounded text-[10px] bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-200\">Combined Papers</span>\n        </td>\n        <td rowspan=\"2\" class=\"p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800\">General / Gen-EWS / OBC(NCL)</td>\n        <td class=\"p-3.5\">Male</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 2,000</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 10,000</td>\n      </tr>\n      <tr class=\"bg-amber-50/40 dark:bg-amber-950/20\">\n        <td class=\"p-3.5\">Female</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 1,600</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 8,000</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50\">\n        <td rowspan=\"2\" class=\"p-3.5 align-top font-semibold border-r border-slate-200 dark:border-slate-800\">SC / ST / PwD / PwBD</td>\n        <td class=\"p-3.5\">Male</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 1,000</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 5,000</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50\">\n        <td class=\"p-3.5\">Female</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 1,000</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 5,000</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/50 bg-slate-50/50 dark:bg-slate-800/20\">\n        <td class=\"p-3.5 font-semibold border-r border-slate-200 dark:border-slate-800\">Third Gender</td>\n        <td class=\"p-3.5\">All</td>\n        <td class=\"p-3.5 font-mono font-bold text-emerald-600 dark:text-emerald-400\">₹ 1,000</td>\n        <td class=\"p-3.5 font-mono font-bold\">₹ 5,000</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<div class=\"my-6 p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 flex items-start gap-3\">\n  <span class=\"text-xl shrink-0\">⚠️</span>\n  <div class=\"text-xs sm:text-sm text-amber-900 dark:text-amber-200\">\n    <strong class=\"font-bold\">Important Fee Policy Note:</strong> The examination fee once paid is non-refundable under any circumstances. Payment processing charges and Goods and Services Tax (GST) are applicable over and above the examination fee as per prevailing government tax schedules.\n  </div>\n</div>\n\n<hr class=\"my-8 border-slate-200 dark:border-slate-800\" />\n\n<div class=\"my-8\">\n  <h2 class=\"text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mb-2 pb-2 border-b border-slate-200 dark:border-slate-800\">\n    Step-by-Step Guide: How to Fill JEE Main 2027 Application Form\n  </h2>\n  <p class=\"text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-6\">\n    To avoid server timeout or document rejection, follow this exact step-by-step procedure verified from the official NTA Information Bulletin:\n  </p>\n\n  <div class=\"space-y-4\">\n    <!-- Step 1 Card -->\n    <div class=\"p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs\">\n      <div class=\"flex flex-wrap items-center justify-between gap-2 mb-4\">\n        <div class=\"flex items-center gap-3\">\n          <span class=\"w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs\">1</span>\n          <h3 class=\"text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100\">Step 1: Authentication & New Registration</h3>\n        </div>\n        <a\n          href=\"https://jeemain.nta.nic.in/\"\n          target=\"_blank\"\n          rel=\"noopener noreferrer\"\n          class=\"inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-50 dark:bg-blue-950 text-blue-600 dark:text-blue-400 hover:bg-blue-100 dark:hover:bg-blue-900/50 border border-blue-200 dark:border-blue-800 transition-colors\"\n        >\n          <span>Official Portal: jeemain.nta.nic.in</span>\n          <span>↗</span>\n        </a>\n      </div>\n\n      <div class=\"space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300\">\n        <div class=\"flex items-start gap-2.5\">\n          <span class=\"w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5\">1</span>\n          <p>Visit the verified portal <a href=\"https://jeemain.nta.nic.in/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 dark:text-blue-400 font-bold hover:underline\">jeemain.nta.nic.in</a> and click on the tab titled <strong>\"Online Application Form for JEE (Main) 2027 – Session 1\"</strong>.</p>\n        </div>\n\n        <div class=\"flex items-start gap-2.5\">\n          <span class=\"w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5\">2</span>\n          <div class=\"w-full\">\n            <p class=\"mb-2\">Click <strong>\"New Candidate Registration\"</strong> and choose your primary digital identification mode:</p>\n            <div class=\"grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs\">\n              <div class=\"p-2.5 rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800\">\n                <span class=\"block font-bold text-blue-700 dark:text-blue-300 mb-0.5\">Option A (Recommended)</span>\n                <span class=\"text-slate-600 dark:text-slate-400\">Login via <strong>DigiLocker</strong> or <strong>ABC ID / APAAR ID</strong> for fast auto-verification.</span>\n              </div>\n              <div class=\"p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700\">\n                <span class=\"block font-bold text-slate-900 dark:text-slate-100 mb-0.5\">Option B</span>\n                <span class=\"text-slate-600 dark:text-slate-400\">Login via <strong>Aadhaar Number</strong> (requires instant biometric mobile OTP).</span>\n              </div>\n              <div class=\"p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700\">\n                <span class=\"block font-bold text-slate-900 dark:text-slate-100 mb-0.5\">Option C</span>\n                <span class=\"text-slate-600 dark:text-slate-400\">Login via Indian Passport, Non-Indian Passport, or PAN Card.</span>\n              </div>\n            </div>\n          </div>\n        </div>\n\n        <div class=\"flex items-start gap-2.5\">\n          <span class=\"w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5\">3</span>\n          <p>Input candidate details: <strong>Candidate Name</strong>, <strong>Father's Name</strong>, <strong>Mother's Name</strong>, <strong>Date of Birth</strong>, <strong>Mobile Number</strong>, and <strong>Active Personal Email ID</strong>.</p>\n        </div>\n\n        <div class=\"flex items-start gap-2.5\">\n          <span class=\"w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5\">4</span>\n          <p>Create a secure password (8–13 characters with at least one uppercase, lowercase, numeric, and special character) and select a security question.</p>\n        </div>\n\n        <div class=\"flex items-start gap-2.5\">\n          <span class=\"w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5\">5</span>\n          <p>Submit registration to generate your unique <strong class=\"text-indigo-600 dark:text-indigo-400\">12-digit Application Number</strong>. Note it down safely.</p>\n        </div>\n      </div>\n    </div>\n\n    <!-- Step 2 Card -->\n    <div class=\"p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs\">\n      <div class=\"flex items-center gap-3 mb-4\">\n        <span class=\"w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs\">2</span>\n        <h3 class=\"text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100\">Step 2: Filling Academic Details & Paper Selection</h3>\n      </div>\n      <div class=\"space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300\">\n        <div class=\"flex items-start gap-2.5\">\n          <span class=\"w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5\">1</span>\n          <p>Log in to candidate portal using your newly generated <strong>Application Number</strong> and <strong>Password</strong>.</p>\n        </div>\n        <div class=\"flex items-start gap-2.5\">\n          <span class=\"w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5\">2</span>\n          <p><strong>Category & Domicile:</strong> Select your category (General, Gen-EWS, OBC-NCL, SC, ST) and State of Eligibility (where you appeared or are appearing for Class 12 exams).</p>\n        </div>\n        <div class=\"flex items-start gap-2.5\">\n          <span class=\"w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5\">3</span>\n          <p><strong>Paper Selection:</strong> Choose <strong>Paper 1 (B.E./B.Tech)</strong>, <strong>Paper 2A (B.Arch)</strong>, <strong>Paper 2B (B.Planning)</strong>, or combined papers depending on your engineering or architectural goals.</p>\n        </div>\n        <div class=\"flex items-start gap-2.5\">\n          <span class=\"w-5 h-5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5\">4</span>\n          <p><strong>Medium of Question Paper:</strong> Select from 13 available languages (English, Hindi, Assamese, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu, Urdu).</p>\n        </div>\n      </div>\n    </div>\n\n    <!-- Step 3 Card -->\n    <div class=\"p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs\">\n      <div class=\"flex items-center gap-3 mb-4\">\n        <span class=\"w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs\">3</span>\n        <h3 class=\"text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100\">Step 3: Exam City Selection (Strategic Rule)</h3>\n      </div>\n      <div class=\"space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300\">\n        <p>You must select <strong>4 exam cities in order of priority</strong> strictly from your State of Permanent Address or State of Present Address.</p>\n        <div class=\"p-3.5 rounded-xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200 text-xs\">\n          <strong class=\"font-bold\">Strategic Tip:</strong> Choose cities with direct rail or highway connectivity. NTA almost always allocates your Priority 1 city choice if you register early in the application window.\n        </div>\n      </div>\n    </div>\n\n    <!-- Step 4 Card -->\n    <div class=\"p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs\">\n      <div class=\"flex items-center gap-3 mb-4\">\n        <span class=\"w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs\">4</span>\n        <h3 class=\"text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100\">Step 4: Uploading Scanned Documents (Strict Dimensions)</h3>\n      </div>\n      <p class=\"text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-4\">\n        NTA's automated document verification system will instantly reject images that do not meet these parameters:\n      </p>\n      <div class=\"grid grid-cols-1 md:grid-cols-3 gap-3\">\n        <div class=\"p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40\">\n          <div class=\"font-bold text-slate-900 dark:text-slate-100 text-xs mb-1.5 flex items-center gap-1.5\">\n            <span>📷</span> Recent Passport Photo\n          </div>\n          <ul class=\"text-[11px] text-slate-600 dark:text-slate-400 space-y-1\">\n            <li>• Format: <strong class=\"text-slate-800 dark:text-slate-200\">JPG / JPEG</strong></li>\n            <li>• Size: <strong class=\"text-slate-800 dark:text-slate-200\">10 KB to 200 KB</strong></li>\n            <li>• Specs: Clearly visible face (80% coverage, ears visible), pure white background, no sunglasses or caps.</li>\n          </ul>\n        </div>\n        <div class=\"p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40\">\n          <div class=\"font-bold text-slate-900 dark:text-slate-100 text-xs mb-1.5 flex items-center gap-1.5\">\n            <span>✍️</span> Candidate Signature\n          </div>\n          <ul class=\"text-[11px] text-slate-600 dark:text-slate-400 space-y-1\">\n            <li>• Format: <strong class=\"text-slate-800 dark:text-slate-200\">JPG / JPEG</strong></li>\n            <li>• Size: <strong class=\"text-slate-800 dark:text-slate-200\">4 KB to 30 KB</strong></li>\n            <li>• Specs: Drawn with blue/black ink on unruled white paper. Never upload in ALL CAPITAL letters.</li>\n          </ul>\n        </div>\n        <div class=\"p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40\">\n          <div class=\"font-bold text-slate-900 dark:text-slate-100 text-xs mb-1.5 flex items-center gap-1.5\">\n            <span>📄</span> Category / PwD Certificate\n          </div>\n          <ul class=\"text-[11px] text-slate-600 dark:text-slate-400 space-y-1\">\n            <li>• Format: <strong class=\"text-slate-800 dark:text-slate-200\">PDF</strong></li>\n            <li>• Size: <strong class=\"text-slate-800 dark:text-slate-200\">50 KB to 300 KB</strong></li>\n            <li>• Specs: Clearly legible scanned copy of certificate issued by competent authority (if applicable).</li>\n          </ul>\n        </div>\n      </div>\n    </div>\n\n    <!-- Step 5 Card -->\n    <div class=\"p-5 sm:p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs\">\n      <div class=\"flex items-center gap-3 mb-4\">\n        <span class=\"w-8 h-8 rounded-xl bg-blue-600 text-white font-black text-sm flex items-center justify-center shrink-0 shadow-xs\">5</span>\n        <h3 class=\"text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100\">Step 5: Online Fee Payment & Confirmation Page</h3>\n      </div>\n      <div class=\"space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300\">\n        <p>1. Review the summary page thoroughly before the final submit.</p>\n        <p>2. Select your payment gateway (SBI, HDFC, Canara Bank, ICICI) and pay via UPI, Net Banking, or Debit Card.</p>\n        <div class=\"p-3.5 rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800 text-blue-900 dark:text-blue-200 text-xs\">\n          <strong class=\"font-bold\">Crucial Step:</strong> Once the transaction is successful, download and print at least <strong>4 copies of the Confirmation Page</strong>. This page is mandatory during JoSAA counselling and verification.\n        </div>\n      </div>\n    </div>\n  </div>\n</div>\n\n<hr class=\"my-8 border-slate-200 dark:border-slate-800\" />\n\n<div class=\"my-8\">\n  <h2 class=\"text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mb-2 pb-2 border-b border-slate-200 dark:border-slate-800\">\n    7 Fatal Mistakes That Cause Application Rejection\n  </h2>\n  <p class=\"text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-6\">\n    Every year, over 25,000 students face form rejection or examination center cancellation due to preventable procedural errors:\n  </p>\n\n  <div class=\"space-y-3\">\n    <div class=\"p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20\">\n      <div class=\"flex items-center gap-2 mb-1.5\">\n        <span class=\"px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300\">Mistake 1</span>\n        <h4 class=\"font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm\">Aadhaar vs Class 10 Certificate Name Discrepancy</h4>\n      </div>\n      <p class=\"text-xs text-slate-700 dark:text-slate-300 leading-relaxed\">\n        Your name and Date of Birth on the NTA form must match your Class 10 Board certificate <em>letter-for-letter</em>. If your Aadhaar card has spelling differences or missing surnames, update Aadhaar before applying or submit an official gazetted name affidavit.\n      </p>\n    </div>\n\n    <div class=\"p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20\">\n      <div class=\"flex items-center gap-2 mb-1.5\">\n        <span class=\"px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300\">Mistake 2</span>\n        <h4 class=\"font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm\">Outdated OBC-NCL or Gen-EWS Certificates</h4>\n      </div>\n      <p class=\"text-xs text-slate-700 dark:text-slate-300 leading-relaxed\">\n        Central institutes (NITs/IIITs) require category certificates issued in the current financial year (on or after April 1, 2026). State OBC certificates that are not on the Central OBC List are treated as General.\n      </p>\n    </div>\n\n    <div class=\"p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20\">\n      <div class=\"flex items-center gap-2 mb-1.5\">\n        <span class=\"px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300\">Mistake 3</span>\n        <h4 class=\"font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm\">Casual Selfies / Filtered Photos</h4>\n      </div>\n      <p class=\"text-xs text-slate-700 dark:text-slate-300 leading-relaxed\">\n        Photos taken against domestic walls, dark backgrounds, or featuring spectacle glare are flagged by AI auditing. Always use a professional studio photograph with a clean white background.\n      </p>\n    </div>\n\n    <div class=\"p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20\">\n      <div class=\"flex items-center gap-2 mb-1.5\">\n        <span class=\"px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300\">Mistake 4</span>\n        <h4 class=\"font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm\">Providing Coaching Center or Cyber Café Mobile Number</h4>\n      </div>\n      <p class=\"text-xs text-slate-700 dark:text-slate-300 leading-relaxed\">\n        All crucial NTA communications, OTPs for correction windows, city slip alerts, and response sheets are sent exclusively to your registered mobile and email. Always use your personal or parent's permanent mobile number.\n      </p>\n    </div>\n\n    <div class=\"p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20\">\n      <div class=\"flex items-center gap-2 mb-1.5\">\n        <span class=\"px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300\">Mistake 5</span>\n        <h4 class=\"font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm\">Selecting Single Session by Mistake</h4>\n      </div>\n      <p class=\"text-xs text-slate-700 dark:text-slate-300 leading-relaxed\">\n        If you intend to take both January and April attempts, check both session boxes or ensure you mark your calendar to register for Session 2 in February.\n      </p>\n    </div>\n\n    <div class=\"p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20\">\n      <div class=\"flex items-center gap-2 mb-1.5\">\n        <span class=\"px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300\">Mistake 6</span>\n        <h4 class=\"font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm\">Payment Debit without Confirmation Page Generation</h4>\n      </div>\n      <p class=\"text-xs text-slate-700 dark:text-slate-300 leading-relaxed\">\n        A bank SMS confirming debit does <em>not</em> mean your application is complete. Unless you see the green \"Confirmation Page Generated\" tick mark, your application remains unsubmitted.\n      </p>\n    </div>\n\n    <div class=\"p-4 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/50 dark:bg-rose-950/20\">\n      <div class=\"flex items-center gap-2 mb-1.5\">\n        <span class=\"px-2 py-0.5 rounded text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300\">Mistake 7</span>\n        <h4 class=\"font-bold text-rose-900 dark:text-rose-200 text-xs sm:text-sm\">Waiting for the Last 48 Hours</h4>\n      </div>\n      <p class=\"text-xs text-slate-700 dark:text-slate-300 leading-relaxed\">\n        On the final two days before November 22, the NTA server handles hundreds of concurrent requests per second, leading to gateway timeouts and failed payments. Complete your registration at least 7 days before the deadline.\n      </p>\n    </div>\n  </div>\n</div>\n\n<hr class=\"my-8 border-slate-200 dark:border-slate-800\" />\n\n<div class=\"my-8\">\n  <h2 class=\"text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mb-2 pb-2 border-b border-slate-200 dark:border-slate-800\">\n    Eligibility Criteria & The 75% Board Rule\n  </h2>\n  <p class=\"text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-6\">\n    Before paying your examination fee, ensure you satisfy all core eligibility conditions:\n  </p>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4\">\n    <div class=\"p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800\">\n      <div class=\"w-8 h-8 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 font-bold flex items-center justify-center text-sm mb-3\">\n        🎂\n      </div>\n      <h3 class=\"font-bold text-sm text-slate-900 dark:text-slate-100 mb-2\">1. Age Limit</h3>\n      <p class=\"text-xs text-slate-600 dark:text-slate-400 leading-relaxed\">\n        There is <strong class=\"text-slate-900 dark:text-slate-100\">no upper age limit</strong> for candidates appearing in JEE (Main) 2027. Any candidate who has passed Class 12 or equivalent examination can appear regardless of age.\n      </p>\n    </div>\n\n    <div class=\"p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800\">\n      <div class=\"w-8 h-8 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 font-bold flex items-center justify-center text-sm mb-3\">\n        🎓\n      </div>\n      <h3 class=\"font-bold text-sm text-slate-900 dark:text-slate-100 mb-2\">2. Year of Appearance (10+2)</h3>\n      <p class=\"text-xs text-slate-600 dark:text-slate-400 leading-relaxed\">\n        Candidates must have passed Class 12 in <strong class=\"text-slate-900 dark:text-slate-100\">2025, 2026</strong>, or be currently appearing in <strong class=\"text-slate-900 dark:text-slate-100\">2027</strong>. Candidates who passed in 2024 or earlier are not eligible.\n      </p>\n    </div>\n\n    <div class=\"p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800\">\n      <div class=\"w-8 h-8 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 font-bold flex items-center justify-center text-sm mb-3\">\n        📊\n      </div>\n      <h3 class=\"font-bold text-sm text-slate-900 dark:text-slate-100 mb-2\">3. The 75% Admission Criteria</h3>\n      <p class=\"text-xs text-slate-600 dark:text-slate-400 leading-relaxed\">\n        Admission to B.Tech / B.Arch seats in NITs, IIITs, and CFTIs requires minimum <strong class=\"text-slate-900 dark:text-slate-100\">75% aggregate marks</strong> in Class 12 (65% for SC/ST) OR ranking within the <strong class=\"text-slate-900 dark:text-slate-100\">Top 20 Percentile</strong> of your school board.\n      </p>\n    </div>\n  </div>\n</div>\n\n<hr class=\"my-8 border-slate-200 dark:border-slate-800\" />\n\n<div class=\"my-8\">\n  <h2 class=\"text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mb-2 pb-2 border-b border-slate-200 dark:border-slate-800\">\n    Session 1 vs Session 2 Strategy: Should You Apply for Both?\n  </h2>\n  <p class=\"text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-6\">\n    We strongly recommend registering for <strong>both Session 1 and Session 2</strong>:\n  </p>\n\n  <div class=\"space-y-3\">\n    <div class=\"p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3\">\n      <span class=\"w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-600 dark:text-blue-300 font-black text-xs flex items-center justify-center shrink-0 mt-0.5\">✓</span>\n      <div>\n        <h4 class=\"font-bold text-slate-900 dark:text-slate-100 text-xs sm:text-sm\">No Negative Score Retention</h4>\n        <p class=\"text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed\">\n          NTA only considers your <strong>best NTA percentile score</strong> out of the two attempts when preparing the final All India Rank (AIR) merit list. A lower score in one session will never degrade your rank.\n        </p>\n      </div>\n    </div>\n\n    <div class=\"p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3\">\n      <span class=\"w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-600 dark:text-blue-300 font-black text-xs flex items-center justify-center shrink-0 mt-0.5\">✓</span>\n      <div>\n        <h4 class=\"font-bold text-slate-900 dark:text-slate-100 text-xs sm:text-sm\">First-Attempt Advantage</h4>\n        <p class=\"text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed\">\n          Session 1 (January) historically features lower competition per shift because many Class 12 candidates are preoccupied with school pre-boards. Achieving a 99+ percentile in January allows you to dedicate February and March entirely to CBSE Board preparation and JEE Advanced.\n        </p>\n      </div>\n    </div>\n\n    <div class=\"p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3\">\n      <span class=\"w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-600 dark:text-blue-300 font-black text-xs flex items-center justify-center shrink-0 mt-0.5\">✓</span>\n      <div>\n        <h4 class=\"font-bold text-slate-900 dark:text-slate-100 text-xs sm:text-sm\">Experience with the CBT Environment</h4>\n        <p class=\"text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed\">\n          Practicing with our <a href=\"/tools/mock-test-timer/\" class=\"text-blue-600 dark:text-blue-400 font-semibold hover:underline\">Mock Test Simulator</a> and experiencing the real January CBT shift eliminates exam-hall anxiety for the April attempt.\n        </p>\n      </div>\n    </div>\n  </div>\n</div>\n\n<div class=\"my-8 p-6 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-700 text-white shadow-xl flex flex-col sm:flex-row items-center justify-between gap-4\">\n  <div>\n    <h3 class=\"text-base sm:text-lg font-black font-display\">Stay Updated on Live NTA Circulars & Answer Key Releases</h3>\n    <p class=\"text-xs text-blue-100 mt-1 max-w-xl\">\n      Join over 45,000+ serious JEE aspirants receiving instant official notification alerts, shift-wise difficulty audits, and marks vs percentile projections.\n    </p>\n  </div>\n  <div class=\"flex items-center gap-2 shrink-0\">\n    <a\n      href=\"https://t.me/indiantimers\"\n      target=\"_blank\"\n      rel=\"noopener noreferrer\"\n      class=\"px-4 py-2.5 rounded-xl font-bold text-xs bg-white text-blue-700 hover:bg-blue-50 transition-all shadow-md flex items-center gap-1.5\"\n    >\n      <span>Join Telegram</span>\n      <span>→</span>\n    </a>\n  </div>\n</div>\n    "
   },
   {
-    slug: 'exam-calendar-2027-india',
-    title: 'Indian Examination Calendar 2027: Official vs Tentative Schedule Analysis',
-    subtitle: 'A comprehensive audit of national entrance windows, conducting body notification timelines, and critical date distinctions.',
-    category: 'Exam Schedule',
-    readTime: '7 min read',
-    publishDate: '2026-10-15',
-    updatedDate: '2026-10-19',
-    author: {
-      name: 'IndianTimers Research Team',
-      role: 'Examination Schedule Analysts',
+    "slug": "exam-calendar-2027-india",
+    "title": "Indian Examination Calendar 2027: National Entrance, Board & Government Exam Master Schedule",
+    "subtitle": "A definitive month-by-month audit of national entrance windows, conducting body notification timelines, official date provenance, and clash management.",
+    "category": "Exam Schedule",
+    "readTime": "12 min read",
+    "publishDate": "2026-10-15",
+    "updatedDate": "2026-11-06",
+    "author": {
+      "name": "IndianTimers Research Team",
+      "role": "Senior Academic Schedule Analysts"
     },
-    summary: 'Every year, millions of Indian aspirants plan preparation around examination calendars. We break down which 2027 dates are officially confirmed by UPSC and CBSE, and which are tentative projections.',
-    relatedExamIds: ['upsc-cse-prelims-2027', 'cbse-class-10-board-2027', 'neet-ug-2027', 'jee-main-2027-session-1'],
-    relatedArticleSlugs: ['how-to-plan-study-time-around-exam-countdown', 'neet-ug-2027-exam-date-countdown-guide'],
-    content: `
-## Why Date Status Distinction Matters for Students
-
-In Indian competitive entrance exams, planning mistakes carry heavy consequences. Misinterpreting an unconfirmed social media rumor as an official date can lead to premature burnout or delayed revision schedules.
-
-At **IndianTimers**, we categorize schedules into three actionable categories:
-
-1. **Official Confirmed**: Backed by a signed circular from the conducting body (e.g., UPSC Annual Calendar 2027 or CBSE Board circulars).
-2. **Tentative (Annual Calendar)**: Listed in preliminary administrative calendars but subject to administrative or election adjustments.
-3. **Expected / Date Not Announced**: Based on historical precedent before the conducting body issues an official notification.
-
----
-
-## 2027 High-Impact Examination Schedule Overview
-
-### 1. UPSC Civil Services Examination 2027
-- **Official Prelims Date**: May 23, 2027 (Sunday)
-- **Official Mains Date**: Commencing September 17, 2027 (5 Days)
-- **Notification Release**: January 20, 2027
-- **Audit Citation**: UPSC Annual Programme of Examinations / RTs 2027, Item No. 8.
-
-### 2. Central Board of Secondary Education (CBSE)
-- **Class 10 Commencement**: February 15, 2027
-- **Class 12 Commencement**: February 15, 2027
-- **Policy Standard**: CBSE policy permanently fixes February 15 as the commencement date for annual secondary examinations.
-
-### 3. Engineering & Medical Entrance Cycles (NTA)
-- **JEE Main 2027 Session 1**: Officially Confirmed. Registration active on jeemain.nta.nic.in (Oct 24 to Nov 22, 2026). Exam scheduled for January 20–28, 2027.
-- **NEET UG 2027**: Tentative schedule aligns with the first Sunday of May (May 2, 2027), subject to final NTA notification.
-
----
-
-## Recommended Strategy for Students
-
-- **Never rely on unverified social media handles**: Bookmark only official portals (.gov.in or .ac.in).
-- **Plan in 3-week revision buffers**: Always assume the earliest possible tentative date so any schedule extension acts as bonus mock time.
-    `,
+    "summary": "Every year, over 15 million Indian aspirants plan preparation around competitive examination calendars. We break down which 2027 dates are officially gazetted by UPSC, CBSE, and NTA, providing an exhaustive month-by-month roadmap from January to December 2027 with direct circular citations and clash mitigation strategies.",
+    "relatedExamIds": [
+      "upsc-cse-prelims-2027",
+      "cbse-class-10-board-2027",
+      "cbse-class-12-board-2027",
+      "neet-ug-2027",
+      "jee-main-2027-session-1",
+      "gate-2027",
+      "cat-2027",
+      "clat-2028"
+    ],
+    "relatedArticleSlugs": [
+      "how-to-plan-study-time-around-exam-countdown",
+      "neet-ug-2027-exam-date-countdown-guide",
+      "jee-main-2027-dates-notification-guide"
+    ],
+    "faqs": [
+      {
+        "question": "Which national examinations in 2027 have officially confirmed dates?",
+        "answer": "As of November 2026, the UPSC Civil Services Preliminary Examination (May 23, 2027) and Mains (September 17, 2027) are officially confirmed via the UPSC Annual Programme of Examinations. CBSE Class 10 and 12 examinations are confirmed to commence on February 15, 2027 under permanent board policy. JEE Main 2027 Session 1 is officially scheduled for January 2027 by the NTA."
+      },
+      {
+        "question": "How should students handle dates marked as tentative or expected?",
+        "answer": "Always treat the earliest projected date on annual calendar cycles as your target deadline. Planning your syllabus completion against the earliest tentative date creates an automatic 2 to 3-week revision buffer if administrative adjustments push the exam window forward."
+      },
+      {
+        "question": "What is the standard procedure if a state entrance exam clashes with a national entrance date?",
+        "answer": "National conducting authorities like NTA and UPSC do not reschedule for regional exams. However, state exam authorities (such as WBJEEB, COMEDK, or MHT-CET) actively monitor national schedules and routinely issue revised dates whenever their exam overlaps with JEE Main, NEET UG, or UPSC Prelims."
+      },
+      {
+        "question": "When will the official NTA National Entrance Calendar for 2027 be released?",
+        "answer": "The National Testing Agency typically publishes its comprehensive annual academic schedule covering JEE Main, NEET UG, and CUET across September and October on nta.ac.in and exams.nta.ac.in."
+      },
+      {
+        "question": "Are school board practical exams accounted for in competitive entrance schedules?",
+        "answer": "Yes. State and Central boards organize practical examinations and internal assessments between January 1 and mid-February, specifically designed to conclude before JEE Main Session 1 and theory board exams commence."
+      },
+      {
+        "question": "Where can aspirants verify official notices to avoid social media fake circulars?",
+        "answer": "Only consult official top-level government domains ending in .gov.in, .nic.in, or .ac.in (such as upsc.gov.in, cbse.gov.in, nta.ac.in, and jeemain.nta.nic.in). Never rely on screenshots circulated on messaging apps without checking the official portal notice board."
+      }
+    ],
+    "content": "\n<div class=\"p-5 rounded-2xl bg-gradient-to-r from-blue-500/10 via-indigo-500/10 to-purple-500/10 border border-blue-500/30 dark:border-blue-500/40 my-6 shadow-sm\">\n  <div class=\"flex items-center gap-2 text-blue-700 dark:text-blue-400 font-bold text-xs uppercase tracking-wider mb-1\">\n    <span class=\"w-2.5 h-2.5 rounded-full bg-blue-500 animate-pulse\"></span>\n    OFFICIAL AUDIT REPORT · UPDATED ACADEMIC CYCLE 2027\n  </div>\n  <h3 class=\"text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display\">\n    Master Guide to India's 2027 Competitive & Board Examination Cycles\n  </h3>\n  <p class=\"text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4\">\n    In India's hyper-competitive education ecosystem, over 1.5 crore students sit for entrance, scholarship, recruitment, and board examinations annually. Misinterpreting speculative social media rumors as verified dates leads to disastrous preparation pacing. This master report establishes verified timelines, audit provenance, and strategic clash mitigation protocols across every major testing body.\n  </p>\n  <div class=\"flex flex-wrap items-center gap-3\">\n    <a href=\"/calendar/2027/\" class=\"inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-blue-600 text-white font-bold text-xs hover:bg-blue-700 transition-all shadow-xs\">\n      <span>📅 Interactive 2027 Exam Calendar</span>\n    </a>\n    <a href=\"/exams/\" class=\"inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-xs\">\n      <span>⏱️ Browse All Exam Countdowns</span>\n    </a>\n  </div>\n</div>\n\n## Understanding Date Provenance: The 4-Tier Classification Standard\n\nNot all dates circulating online carry equal authority. At **IndianTimers**, every single examination date is audited and tagged under a rigorous 4-tier verification protocol to protect students from misinformation:\n\n1. **Official Confirmed (Green Shield)**: The examination date has been formally gazetted or released through a signed public notification by the conducting authority (such as the UPSC Annual Programme of Examinations or official NTA Information Bulletin). These dates are legally binding barring exceptional national emergencies.\n2. **Tentative / Annual Calendar (Amber Shield)**: The conducting body has announced a provisional testing window in its annual administrative calendar (e.g., standard May first-Sunday scheduling for medical entrances), but the specific subject-wise shift timetable remains pending.\n3. **Expected Schedule (Blue Clock)**: Projections modeled on multi-year institutional precedent, academic session synchronization, and gazetted notifications from preceding cycles.\n4. **Date Not Announced (Gray Badge)**: Notification cycles that have not yet commenced. We strictly avoid fabricating speculative countdowns for unreleased notifications.\n\n---\n\n## Month-by-Month Master Breakdown: Academic Year 2027\n\nTo build an airtight academic roadmap, students and educators must visualize how national entrance cycles intersect with school curriculum deadlines. Below is the comprehensive month-by-month examination deployment matrix for 2027:\n\n### Q1: January to March 2027 (The Winter Climax & Board Season)\n\n<div class=\"overflow-x-auto my-6\">\n  <table class=\"w-full text-left text-xs border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden\">\n    <thead class=\"bg-slate-100 dark:bg-slate-800/80 text-slate-900 dark:text-slate-100 font-bold border-b border-slate-200 dark:border-slate-800\">\n      <tr>\n        <th class=\"p-3\">Examination</th>\n        <th class=\"p-3\">Conducting Body</th>\n        <th class=\"p-3\">Testing Window</th>\n        <th class=\"p-3\">Status Provenance</th>\n        <th class=\"p-3\">Quick Link</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300\">\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">JEE Main 2027 (Session 1)</td>\n        <td class=\"p-3\">NTA</td>\n        <td class=\"p-3\">January 20 – January 28, 2027</td>\n        <td class=\"p-3\"><span class=\"px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300\">Official Confirmed</span></td>\n        <td class=\"p-3\"><a href=\"/exams/jee-main-2027-session-1/\" class=\"text-blue-600 dark:text-blue-400 font-bold hover:underline\">Countdown →</a></td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">GATE 2027</td>\n        <td class=\"p-3\">IIT Organizing Body</td>\n        <td class=\"p-3\">February 6, 7, 13 & 14, 2027</td>\n        <td class=\"p-3\"><span class=\"px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300\">Tentative Calendar</span></td>\n        <td class=\"p-3\"><a href=\"/exams/gate-2027/\" class=\"text-blue-600 dark:text-blue-400 font-bold hover:underline\">Countdown →</a></td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">CBSE Class 10 & 12 Boards</td>\n        <td class=\"p-3\">CBSE</td>\n        <td class=\"p-3\">Commencing February 15, 2027</td>\n        <td class=\"p-3\"><span class=\"px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300\">Official Policy</span></td>\n        <td class=\"p-3\"><a href=\"/exams/cbse-class-12-board-2027/\" class=\"text-blue-600 dark:text-blue-400 font-bold hover:underline\">Countdown →</a></td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">CUET PG 2027</td>\n        <td class=\"p-3\">NTA</td>\n        <td class=\"p-3\">Mid March 2027</td>\n        <td class=\"p-3\"><span class=\"px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300\">Expected</span></td>\n        <td class=\"p-3\"><a href=\"/exams/\" class=\"text-blue-600 dark:text-blue-400 font-bold hover:underline\">View Hub →</a></td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\nThe first quarter of the year is characterized by the high-stakes synchronization of **Class 12 Pre-Boards**, **JEE Main Session 1**, and **CBSE Theory Papers**. Students must note that NTA strategically organizes JEE Main Session 1 in late January specifically to ensure engineering aspirants finish their first computer-based attempt before CBSE theory exams begin on February 15.\n\n---\n\n### Q2: April to June 2027 (The Peak National Entrance Season)\n\nThe second quarter represents the single densest concentration of competitive examinations anywhere in the world. Over 60 lakh students sit for admissions across medicine, engineering, civil services, and law:\n\n* **April (Spring Windows)**:\n  * **JEE Main 2027 Session 2**: Early April 2027. This represents the final opportunity for students to improve their NTA percentile rank for NIT/IIIT admissions.\n  * **NDA & NA Examination (I) 2027**: Administered by UPSC in mid-April for defence aspirants.\n  * **State Engineering Entrances**: MHT-CET, WBJEE, KCET, and GUJCET conduct their primary testing across mid and late April.\n* **May (Mega Entrance Window)**:\n  * **NEET (UG) 2027**: Scheduled on the first Sunday of May (May 2, 2027). With over 24 lakh registrations, NEET remains India's largest single-day pen-and-paper or CBT entrance.\n  * **UPSC Civil Services (Preliminary) 2027**: Confirmed for **May 23, 2027 (Sunday)** by the UPSC Annual Examination Programme.\n  * **CUET UG 2027**: Administered by NTA in hybrid/CBT format across late May for undergraduate admissions to Central Universities (DU, BHU, JNU, etc.).\n* **June (Advanced & Premier Entrances)**:\n  * **JEE (Advanced) 2027**: Administered by the designated Indian Institute of Technology on the last Sunday of May or first Sunday of June for the top 2.5 lakh qualifiers of JEE Main.\n  * **AIIMS INI-CET (July Session)**: Premier postgraduate medical entrance conducted by AIIMS New Delhi.\n  * **BITSAT 2027 (Session 1 & 2)**: Online computer-based test for Birla Institute of Technology & Science campuses.\n\n---\n\n### Q3 & Q4: July to December 2027 (Counselling, Recruitment & Postgraduate Entrances)\n\nThe second half of the calendar shifts from school-leaver entrances to national counselling allocations and premier postgraduate tests:\n\n* **July – August**:\n  * **JoSAA & CSAB Counselling**: Centralized online seat allocation for IITs, NITs, IIITs, and GFTIs spanning 5 to 6 rounds.\n  * **MCC All India Quota (AIQ) NEET Counselling**: Round 1, Round 2, Mop-up, and Stray vacancy seat allotment for 15% All India Quota and 100% Deemed/Central universities.\n* **September**:\n  * **UPSC Civil Services (Mains) 2027**: Officially confirmed to commence on **September 17, 2027**, spanning 5 intensive descriptive testing days across two consecutive weekends.\n* **November – December**:\n  * **CAT 2027 (Common Admission Test)**: Conducted on the last Sunday of November across 3 computer-based shifts by the organizing IIM for admissions to the 21 Indian Institutes of Management.\n  * **CLAT 2028**: Organized by the Consortium of National Law Universities in early December for undergraduate and postgraduate law admissions.\n  * **XAT 2028 Registration & SNAP Tests**: Private management entrance testing windows for XLRI Jamshedpur and Symbiosis institutes.\n\n---\n\n## Critical Clash Mitigation: How to Handle Overlapping Dates\n\nA major anxiety for Indian students is the risk of conflicting examination dates. Follow these battle-tested principles to manage calendar friction:\n\n<div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-6\">\n  <div class=\"p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800\">\n    <div class=\"flex items-center gap-2 mb-2 text-indigo-600 dark:text-indigo-400 font-bold text-sm\">\n      <span>⚖️</span> 1. National vs State Priority Rule\n    </div>\n    <p class=\"text-xs text-slate-600 dark:text-slate-400 leading-relaxed\">\n      National statutory bodies (NTA, UPSC, IIT NCB) never reschedule examinations for regional or private state tests. However, state examination boards (such as WBJEE, KEAM, or KCET) deliberately monitor national schedules and proactively push their dates if an overlap occurs. Monitor state board circulars first when a conflict arises.\n    </p>\n  </div>\n  <div class=\"p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800\">\n    <div class=\"flex items-center gap-2 mb-2 text-indigo-600 dark:text-indigo-400 font-bold text-sm\">\n      <span>🛡️</span> 2. The 3-Week Revision Buffer Rule\n    </div>\n    <p class=\"text-xs text-slate-600 dark:text-slate-400 leading-relaxed\">\n      Always establish your syllabus completion deadline against the <strong>earliest tentative date</strong> on the calendar. For instance, if NEET UG is projected for May 2, finish all primary chapter revisions by April 10. If the conducting authority announces a later date, the additional days function as bonus full-length mock simulation time rather than panic-driven catch-up.\n    </p>\n  </div>\n</div>\n\n---\n\n## Actionable Strategy: Reverse Planning From the Countdown\n\nKnowing the exam date is only 10% of the battle; the remaining 90% is structuring daily focus hours to peak on that exact morning. Use our specialized tools to automate your prep architecture:\n\n1. **Pin High-Priority Target Exams**: Navigate to our [Examination Directory](/exams/) and star your target exams to synchronize your [Personal Student Dashboard](/dashboard/).\n2. **Simulate Official Shift Durations**: Train your mind to resist cognitive exhaustion during the exact 180-minute (JEE/NEET) or 120-minute (UPSC/GATE) testing blocks using our [Mock Test Simulator](/tools/mock-test-timer/).\n3. **Guard Screen Awake Time**: Our timers feature built-in Screen Wake Lock technology, ensuring your device display never sleeps during full-length paper solving.\n    "
   },
   {
-    slug: 'neet-ug-2027-exam-date-countdown-guide',
-    title: 'NEET UG 2027 Exam Date, Notification Timeline & Countdown Strategy',
-    subtitle: 'How to structure your Biology, Physics, and Chemistry revision as the 200-minute examination approaches.',
-    category: 'Exam Schedule',
-    readTime: '8 min read',
-    publishDate: '2026-10-16',
-    updatedDate: '2026-10-18',
-    author: {
-      name: 'IndianTimers Medical Prep Desk',
-      role: 'Curriculum & Test Analyst',
+    "slug": "neet-ug-2027-exam-date-countdown-guide",
+    "title": "NEET UG 2027 Exam Date, Official NTA Schedule, Paper Pattern & High-Yield Preparation Strategy",
+    "subtitle": "A complete breakdown of the 720-marks revised structure, 180-minute afternoon shift, NCERT line-by-line strategy, and live countdown tracking.",
+    "category": "Exam Schedule",
+    "readTime": "13 min read",
+    "publishDate": "2026-10-16",
+    "updatedDate": "2026-11-06",
+    "author": {
+      "name": "IndianTimers Medical Prep Desk",
+      "role": "Curriculum & Test Analyst"
     },
-    summary: 'Detailed timeline of the NTA NEET UG 2027 application cycle, CBT interface tips, and how to utilize the 200-minute mock test timer.',
-    relatedExamIds: ['neet-ug-2027', 'ini-cet-may-2027'],
-    relatedArticleSlugs: ['pomodoro-technique-for-competitive-exams', 'how-to-plan-study-time-around-exam-countdown'],
-    content: `
-## NEET UG 2027: Key Timeline Milestones
-
-The National Eligibility cum Entrance Test (NEET UG) is India's sole qualifying entrance for MBBS and BDS programs across all institutions, including AIIMS and JIPMER.
-
-### Tentative Schedule Breakdown
-- **Information Bulletin Release**: First week of February 2027
-- **Online Application Form Window**: February to March 2027
-- **Admit Card Release**: Late April 2027
-- **Examination Date**: First Sunday of May 2027 (02:00 PM to 05:00 PM IST)
-
----
-
-## The 180-Minute / 180-Question Exam Structure
-
-The revised NEET pattern features **180 minutes (3 hours)** for 180 compulsory questions, with optional Section B questions removed:
-- **Physics**: 45 Compulsory Questions (180 Marks)
-- **Chemistry**: 45 Compulsory Questions (180 Marks)
-- **Biology (Botany & Zoology)**: 90 Compulsory Questions (360 Marks)
-
----
-
-## Time Allocation Recommendations
-
-1. **Biology (90 Questions)**: 45–50 minutes. Because NCERT questions are largely factual, solving questions swiftly is achievable.
-2. **Chemistry (45 Questions)**: 45–50 minutes. Tackle Organic & Inorganic swiftly, reserving time for Physical numerical calculations.
-3. **Physics (45 Questions)**: 60–65 minutes. Requires extensive multi-step computations and unit conversions.
-4. **CBT Review & Double-Check Buffer**: 15–20 minutes. Use digital flagging ('Mark for Review') during the exam and revisit flagged questions before submitting.
-    `,
+    "summary": "Everything medical aspirants need to know about NEET (UG) 2027: the projected May 2027 first-Sunday date, official notification timeline on neet.nta.nic.in, 720-mark pattern changes, subject-wise strategy across Physics, Chemistry, and Biology, and afternoon shift biological clock conditioning.",
+    "relatedExamIds": [
+      "neet-ug-2027",
+      "neet-pg-2027",
+      "ini-cet-may-2027",
+      "cuet-ug-2027"
+    ],
+    "relatedArticleSlugs": [
+      "pomodoro-technique-for-competitive-exams",
+      "how-to-plan-study-time-around-exam-countdown",
+      "exam-calendar-2027-india"
+    ],
+    "faqs": [
+      {
+        "question": "What is the tentative exam date for NEET UG 2027?",
+        "answer": "NEET (UG) 2027 is tentatively scheduled for the first Sunday of May (May 2, 2027). The National Testing Agency historically conducts the national medical entrance on the first Sunday of May between 02:00 PM and 05:00 PM (IST)."
+      },
+      {
+        "question": "What is the revised question pattern and duration for NEET 2027?",
+        "answer": "The exam comprises 180 compulsory multiple-choice questions (Physics: 45, Chemistry: 45, Biology: 90) for a total of 720 marks. The test duration is 180 minutes (3 hours). Each correct answer awards +4 marks, while incorrect responses incur a -1 mark penalty."
+      },
+      {
+        "question": "When will the official NEET UG 2027 registration form be released?",
+        "answer": "The National Testing Agency typically releases the Information Bulletin and opens online registration in the first or second week of February 2027 on exams.nta.ac.in/NEET and neet.nta.nic.in."
+      },
+      {
+        "question": "Is NCERT sufficient for scoring 680+ in NEET 2027?",
+        "answer": "For Biology, NCERT is responsible for 95%+ of questions directly. For Inorganic and Organic Chemistry, NCERT is 100% indispensable. For Physical Chemistry and Physics, NCERT concepts must be supplemented with intensive numerical problem solving from previous year question papers (PYQs)."
+      },
+      {
+        "question": "What is the mandatory dress code for the NEET exam day?",
+        "answer": "Candidates must wear light-coloured clothes with half sleeves (long sleeves are prohibited). Slippers and sandals with low heels are allowed; shoes, boots, metallic jewelry, watches, and smart devices are strictly prohibited inside the examination center."
+      },
+      {
+        "question": "Why is afternoon biological clock training crucial for NEET aspirants?",
+        "answer": "Because NEET UG is conducted between 02:00 PM and 05:00 PM IST, the human body naturally experiences a post-lunch circadian dip. Aspirants who practice full-length 3-hour mocks strictly during this afternoon window condition their brains for peak alertness on exam day."
+      }
+    ],
+    "content": "\n<div class=\"p-5 rounded-2xl bg-gradient-to-r from-emerald-500/10 via-teal-500/10 to-cyan-500/10 border border-emerald-500/30 dark:border-emerald-500/40 my-6 shadow-sm\">\n  <div class=\"flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-bold text-xs uppercase tracking-wider mb-1\">\n    <span class=\"w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping\"></span>\n    NTA MEDICAL ENTRANCE COMPREHENSIVE DOSSIER · NEET 2027\n  </div>\n  <h3 class=\"text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display\">\n    Mastering NEET (UG) 2027: Timeline, Pattern & 700+ Score Blueprint\n  </h3>\n  <p class=\"text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4\">\n    The National Eligibility cum Entrance Test (Undergraduate) is the exclusive gateway for admission to MBBS, BDS, BAMS, BHMS, and BSMS seats in premier medical institutions across India, including AIIMS New Delhi, JIPMER, and Central Universities. Over 24 lakh candidates compete for approximately 1.08 lakh MBBS seats, making precision timing and syllabus execution the difference between securing an All India Quota government seat and missing the cutoff.\n  </p>\n  <div class=\"flex flex-wrap items-center gap-3\">\n    <a href=\"/exams/neet-ug-2027/\" class=\"inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-600 text-white font-bold text-xs hover:bg-emerald-700 transition-all shadow-md\">\n      <span>⏱️ Track Live NEET UG 2027 Countdown</span>\n      <span>→</span>\n    </a>\n    <a href=\"/tools/mock-test-timer/\" class=\"inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#18181B] dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-xs\">\n      <span>🎯 Launch 3-Hour NEET Mock Simulator</span>\n    </a>\n  </div>\n</div>\n\n## NEET UG 2027: Projected Calendar & Notification Milestones\n\nThe National Testing Agency adheres to a predictable administrative cycle for the national undergraduate medical entrance. The master milestone timeline is outlined below:\n\n<div class=\"overflow-x-auto my-6\">\n  <table class=\"w-full text-left text-xs border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden\">\n    <thead class=\"bg-slate-100 dark:bg-slate-800/80 text-slate-900 dark:text-slate-100 font-bold border-b border-slate-200 dark:border-slate-800\">\n      <tr>\n        <th class=\"p-3\">Event Milestone</th>\n        <th class=\"p-3\">Projected Timeline</th>\n        <th class=\"p-3\">Official Verification Portal</th>\n        <th class=\"p-3\">Operational Notes</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300\">\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Information Bulletin Release</td>\n        <td class=\"p-3\">First Week of February 2027</td>\n        <td class=\"p-3\">neet.nta.nic.in</td>\n        <td class=\"p-3\">Releases eligibility criteria, tie-breaking rules, and city list.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Application Form Window</td>\n        <td class=\"p-3\">February 9 – March 9, 2027</td>\n        <td class=\"p-3\">exams.nta.ac.in/NEET</td>\n        <td class=\"p-3\">Requires Aadhaar / DigiLocker / Passport authentication.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">City Intimation Slip</td>\n        <td class=\"p-3\">Third Week of April 2027</td>\n        <td class=\"p-3\">neet.nta.nic.in</td>\n        <td class=\"p-3\">Informs allocated testing city prior to hall ticket release.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Admit Card Download</td>\n        <td class=\"p-3\">April 29, 2027</td>\n        <td class=\"p-3\">neet.nta.nic.in</td>\n        <td class=\"p-3\">Mandatory document with proforma photo paste requirement.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-bold text-emerald-600 dark:text-emerald-400\">NEET Examination Day</td>\n        <td class=\"p-3 font-bold text-slate-900 dark:text-slate-100\">May 2, 2027 (Sunday)</td>\n        <td class=\"p-3\">All India Centers</td>\n        <td class=\"p-3 font-bold\">Single Shift: 02:00 PM to 05:00 PM IST (3 Hours).</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Official Result & All India Ranks</td>\n        <td class=\"p-3\">Mid June 2027</td>\n        <td class=\"p-3\">neet.nta.nic.in</td>\n        <td class=\"p-3\">Percentile scores and AIR scorecard generation.</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n---\n\n## The 720-Marks Examination Architecture & Marking Scheme\n\nThe NEET examination pattern consists of 180 compulsory questions distributed across Physics, Chemistry, and Biology (Botany + Zoology). The previous optional Section B format has been phased out, returning to a streamlined structure:\n\n* **Physics (45 Questions · 180 Marks)**: Evaluates conceptual fundamentals, numerical application, vector algebra, kinematics, thermodynamics, electrodynamics, optics, and modern physics.\n* **Chemistry (45 Questions · 180 Marks)**: Equitably split between Physical Chemistry (numerical stoichiometric and equilibrium calculations), Inorganic Chemistry (periodic trends, coordination compounds, p-block elements), and Organic Chemistry (reaction mechanisms, name reactions, biomolecules).\n* **Biology (90 Questions · 360 Marks)**: Botany (45 Questions) and Zoology (45 Questions). Constitutes exactly 50% of the entire paper weightage.\n\n### The Scoring Matrix & Negative Marking Penalty\n* **Correct Response**: **+4 Marks**\n* **Incorrect Response**: **-1 Mark** (Negative marking deduction)\n* **Unattempted Question**: **0 Marks**\n\n> **The Negative Marking Mathematical Trap**: An incorrect answer does not cost you 1 mark; it costs you **5 marks** (the 4 marks you failed to win plus the 1 mark penalty). Attempting blind guesses on 10 doubtful questions can drop your aggregate score by 50 marks — plummeting your All India Rank by over 40,000 positions!\n\n---\n\n## Subject-Wise High-Yield Preparation Strategy\n\n### 1. Biology (Target: 350+ / 360)\nBiology is the make-or-break foundation of your MBBS seat. Scoring below 340 in Biology makes securing a top government medical college mathematically improbable:\n* **NCERT Line-by-Line Mastery**: Every single diagram, scientist biography at the beginning of units, and summary paragraph at the end of chapters contains potential MCQ statements.\n* **Active Recall Flashcards**: Build visual flashcards for morphology examples, animal kingdom classifications, genetic crosses, and hormonal feedback loops.\n* **Speed Target**: Solve 90 Biology questions within **45 to 50 minutes**. Saving 40 minutes in Biology creates the essential calculation buffer required for numerical physics.\n\n### 2. Chemistry (Target: 160+ / 180)\n* **Inorganic Chemistry**: Read NCERT textbook tables, anomalous periodic properties, and colored precipitate trends repeatedly. Zero external coaching material is required if NCERT lines are committed to memory.\n* **Organic Chemistry**: Maintain a dedicated *Reaction Mechanism & Name Reaction Register*. Master electrophilic and nucleophilic substitution mechanisms (SN1, SN2, E1, E2) and reagent functions (e.g., LiAlH4, NaBH4, PCC, Grignard reagents).\n* **Physical Chemistry**: Compile a concise 10-page formula sheet. Solve 100+ standard numerical problems each in Thermodynamics, Equilibrium, Electrochemistry, and Chemical Kinetics.\n\n### 3. Physics (Target: 150+ / 180)\nPhysics is the ultimate rank-decider among serious medical aspirants:\n* **High-Weightage Core Units**: Prioritize Modern Physics (Dual Nature, Atoms, Nuclei, Semiconductors) which yield 8 to 10 straightforward formula-based questions.\n* **Kinematics & Mechanics**: Master free-body diagrams (FBD), conservation of momentum, and rotational inertia before attempting complex composite problems.\n* **Error Diary Protocol**: Maintain a physical notebook logging every physics numerical you solved incorrectly during mock tests. Categorize errors into: *Calculation Error*, *Formula Misrecollection*, or *Conceptual Gap*. Review this notebook every Sunday.\n\n---\n\n## Circadian Rhythm Optimization: The 2:00 PM to 5:00 PM Protocol\n\nThe single greatest competitive edge in NEET preparation is **circadian alignment**:\n\n```\n01:00 PM                02:00 PM                             05:00 PM\n───┬───────────────────────┼────────────────────────────────────┼──────────\n   │ Light hydration only   │ 3-Hour Uninterrupted Focus Window   │ Mock Test\n   │ No heavy lunch carb    │ NEET Peak Cognitive Performance    │ Auditing\n```\n\nBecause NEET UG is administered in the afternoon (02:00 PM to 05:00 PM), students who routinely study late at night and nap in the afternoon suffer severe cognitive sluggishness on exam day. For the final 120 days of your countdown:\n1. **Never sleep between 1:00 PM and 5:00 PM**.\n2. Avoid heavy carbohydrate meals (rice/roti overload) before 1:00 PM to eliminate postprandial somnolence.\n3. Every Sunday, take a full-length 180-minute mock test strictly from 02:00 PM to 05:00 PM using our [Mock Test Simulator](/tools/mock-test-timer/).\n4. Check your real-time countdown every morning on our [NEET UG 2027 Live Countdown Tracker](/exams/neet-ug-2027/) to maintain intentional revision velocity.\n    "
   },
   {
-    slug: 'jee-main-2027-dates-notification-guide',
-    title: 'JEE Main 2027 Session Dates, Eligibility & Notification Process',
-    subtitle: 'A complete overview of the two-session structure, percentile calculation, and shift timing management.',
-    category: 'Exam Schedule',
-    readTime: '7 min read',
-    publishDate: '2026-10-14',
-    updatedDate: '2026-10-17',
-    author: {
-      name: 'IndianTimers Engineering Desk',
-      role: 'IIT-JEE Academic Specialist',
+    "slug": "jee-main-2027-dates-notification-guide",
+    "title": "JEE Main 2027 Session Dates, 75% Board Rule, NTA Percentile Normalization & Preparation Blueprint",
+    "subtitle": "An exhaustive analysis of the two-session exam framework, shift-wise percentile calculation, CBT interface mechanics, and high-weightage topics.",
+    "category": "Exam Schedule",
+    "readTime": "13 min read",
+    "publishDate": "2026-10-14",
+    "updatedDate": "2026-11-06",
+    "author": {
+      "name": "IndianTimers Engineering Desk",
+      "role": "Senior IIT-JEE Academic Specialist"
     },
-    summary: 'Everything engineering aspirants need to know regarding JEE Main Session 1 and Session 2 testing windows, 75% board criteria, and CBT computer interface pacing.',
-    relatedExamIds: ['jee-main-2027-session-1', 'jee-main-2027-session-2', 'jee-advanced-2027'],
-    relatedArticleSlugs: ['exam-calendar-2027-india', 'how-to-plan-study-time-around-exam-countdown'],
-    content: `
-## Understanding the Two-Session JEE Main Framework
-
-The National Testing Agency administers JEE Main in two separate windows:
-1. **Session 1 (Winter Window)**: Officially Confirmed (January 20–28, 2027 · Registration Active)
-2. **Session 2 (Spring Window)**: Early April 2027 (Tentative)
-
-Appearing in both sessions is optional but highly recommended. The candidate's **best NTA percentile score** across the two sessions is retained for the All India Rank (AIR) calculation.
-
----
-
-## Paper 1 (B.E. / B.Tech) Pattern
-- **Total Marks**: 300 Marks
-- **Total Questions**: 75 Questions (25 each in Mathematics, Physics, Chemistry)
-- **Compulsory Sections**: Both Section A (MCQs) and Section B (Numerical Value Questions) feature negative marking (-1 mark for wrong answers).
-- **Shift Timings**: Shift 1 (09:00 AM – 12:00 PM) and Shift 2 (03:00 PM – 06:00 PM).
-
----
-
-## Key Tactical Advice
-- **Adapt to CBT Screen Navigation**: Use our [Mock Test Simulator](/tools/mock-test-timer/) to simulate 180-minute full screen concentration.
-- **Balance Math Speed**: Mathematics papers in recent years have featured lengthy algebraic calculations. Prioritize high-weightage topics like Vectors, 3D Geometry, and Calculus.
-    `,
+    "summary": "Comprehensive analysis of the Joint Entrance Examination (Main) 2027: Session 1 (January) and Session 2 (April) schedules, NTA mathematical percentile normalization formula, 75% Class 12 board criteria, CBT screen interface navigation, and shift-wise scoring tactics for NITs, IIITs, and JEE Advanced qualification.",
+    "relatedExamIds": [
+      "jee-main-2027-session-1",
+      "jee-main-2027-session-2",
+      "jee-advanced-2027",
+      "gate-2027"
+    ],
+    "relatedArticleSlugs": [
+      "jee-main-2027-registration-form-released-apply-online-link-fees-guide",
+      "exam-calendar-2027-india",
+      "pomodoro-technique-for-competitive-exams"
+    ],
+    "faqs": [
+      {
+        "question": "What are the official dates for JEE Main 2027 Session 1 and Session 2?",
+        "answer": "JEE Main 2027 Session 1 is officially scheduled for January 20 to January 28, 2027, with registrations active on jeemain.nta.nic.in. Session 2 will be conducted in early April 2027, with a dedicated fresh application window opening in February."
+      },
+      {
+        "question": "How does NTA calculate the final All India Rank (AIR) across two sessions?",
+        "answer": "If a candidate appears in both January and April sessions, NTA retains their best NTA percentile score across all attempts for the final All India Rank calculation. Your lower score is completely discarded and never negatively impacts your merit position."
+      },
+      {
+        "question": "What is the NTA Percentile Normalization formula?",
+        "answer": "NTA Percentile = (100 x Number of candidates who appeared in the session with raw marks equal to or less than the candidate) / (Total number of candidates who appeared in that session). This ensures candidates in tougher shifts are not penalized compared to easier shifts."
+      },
+      {
+        "question": "Is the 75% Class 12 marks rule applicable for JEE Main 2027?",
+        "answer": "Yes. While candidates can appear in JEE Main without a minimum percentage, admission to B.Tech seats across NITs, IIITs, and CFTIs through JoSAA counselling mandates at least 75% aggregate marks in Class 12 (65% for SC/ST) OR ranking in the Top 20 Percentile of your qualifying board."
+      },
+      {
+        "question": "Are there negative marks in Section B (Numerical Questions) of JEE Main?",
+        "answer": "Yes. NTA applies negative marking across both Section A (MCQs) and Section B (Numerical Value Questions). For every correct response, +4 marks are awarded; for every incorrect answer, -1 mark is deducted."
+      },
+      {
+        "question": "Why is Session 1 (January) considered the highest-return attempt?",
+        "answer": "Session 1 historically features lower cutoffs per percentile because many Class 12 aspirants are under-prepared or distracted by pre-board examinations. Achieving a 99+ percentile in January secures your NIT admission early, freeing you to focus entirely on JEE Advanced from February onwards."
+      }
+    ],
+    "content": "\n<div class=\"p-5 rounded-2xl bg-gradient-to-r from-blue-500/10 via-indigo-500/10 to-violet-500/10 border border-blue-500/30 dark:border-blue-500/40 my-6 shadow-sm\">\n  <div class=\"flex items-center gap-2 text-indigo-700 dark:text-indigo-400 font-bold text-xs uppercase tracking-wider mb-1\">\n    <span class=\"w-2.5 h-2.5 rounded-full bg-indigo-500 animate-pulse\"></span>\n    NTA ENGINEERING ADMISSION FRAMEWORK · IIT-JEE ARCHITECTURE\n  </div>\n  <h3 class=\"text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display\">\n    JEE Main 2027: Session Scheduling, Percentile Mechanics & Strategic Blueprint\n  </h3>\n  <p class=\"text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4\">\n    The Joint Entrance Examination (Main) serves as India's premier engineering gateway, filtering over 14 lakh aspirants for admissions to 32 National Institutes of Technology (NITs), 26 Indian Institutes of Information Technology (IIITs), 38 Centrally Funded Technical Institutes (CFTIs), and screening the top 2,50,000 qualifiers eligible for JEE (Advanced) 2027. Understanding the algorithmic mechanics of NTA's percentile normalization and session distribution is critical for peak strategic scoring.\n  </p>\n  <div class=\"flex flex-wrap items-center gap-3\">\n    <a href=\"/exams/jee-main-2027-session-1/\" class=\"inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-indigo-600 text-white font-bold text-xs hover:bg-indigo-700 transition-all shadow-md\">\n      <span>⏱️ Track JEE Main Session 1 Countdown</span>\n      <span>→</span>\n    </a>\n    <a href=\"/tools/marks-vs-percentile/\" class=\"inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#18181B] dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-xs\">\n      <span>📊 Marks vs Percentile Calculator</span>\n    </a>\n  </div>\n</div>\n\n## The Two-Session Structure: Operational Calendar & Registration\n\nNTA conducts JEE Main across two distinct testing windows to grant candidates second-chance optimization without losing an academic year:\n\n* **Session 1 (Winter Window · January 2027)**:\n  * Application Window: Active October 24 to November 22, 2026 on jeemain.nta.nic.in.\n  * Examination Dates: January 20 – January 28, 2027.\n  * Shift Timings: Morning Shift (09:00 AM – 12:00 PM) and Afternoon Shift (03:00 PM – 06:00 PM IST).\n* **Session 2 (Spring Window · April 2027)**:\n  * Fresh Application Window: Mid-February to mid-March 2027.\n  * Examination Dates: April 1 – April 10, 2027.\n  * Shift Timings: Identical 09:00 AM – 12:00 PM and 03:00 PM – 06:00 PM shifts.\n\n### Why You Must Treat Session 1 as Your Final Examination\nMany coaching students mistakenly treat January as a \"trial run.\" This is a severe strategic miscalculation:\n1. **Lower Competition Density**: In Session 1, nearly 40% of Class 12 candidates are distracted by school practicals and pre-boards, leading to significantly lower raw marks required for a 99+ percentile compared to April.\n2. **Post-January Freedom**: Locking in a 99.2+ percentile in January eliminates all college-seat anxiety. You can spend February and March scoring 90%+ in CBSE Boards and dedicate April/May entirely to multi-concept problems for **JEE Advanced**.\n\n---\n\n## Paper 1 (B.E. / B.Tech) Blueprint & Negative Marking Structure\n\nPaper 1 consists of 75 compulsory questions worth 300 maximum marks, distributed equally across three subjects:\n\n<div class=\"overflow-x-auto my-6\">\n  <table class=\"w-full text-left text-xs border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden\">\n    <thead class=\"bg-slate-100 dark:bg-slate-800/80 text-slate-900 dark:text-slate-100 font-bold border-b border-slate-200 dark:border-slate-800\">\n      <tr>\n        <th class=\"p-3\">Subject</th>\n        <th class=\"p-3\">Section A (MCQs)</th>\n        <th class=\"p-3\">Section B (Numerical Value)</th>\n        <th class=\"p-3\">Total Questions</th>\n        <th class=\"p-3\">Maximum Marks</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300\">\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Mathematics</td>\n        <td class=\"p-3\">20 Compulsory MCQs</td>\n        <td class=\"p-3\">5 Numerical Questions</td>\n        <td class=\"p-3\">25 Questions</td>\n        <td class=\"p-3\">100 Marks</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Physics</td>\n        <td class=\"p-3\">20 Compulsory MCQs</td>\n        <td class=\"p-3\">5 Numerical Questions</td>\n        <td class=\"p-3\">25 Questions</td>\n        <td class=\"p-3\">100 Marks</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Chemistry</td>\n        <td class=\"p-3\">20 Compulsory MCQs</td>\n        <td class=\"p-3\">5 Numerical Questions</td>\n        <td class=\"p-3\">25 Questions</td>\n        <td class=\"p-3\">100 Marks</td>\n      </tr>\n      <tr class=\"bg-slate-100/60 dark:bg-slate-800/60 font-bold\">\n        <td class=\"p-3 text-indigo-600 dark:text-indigo-400\">Total Paper 1</td>\n        <td class=\"p-3\">60 MCQs</td>\n        <td class=\"p-3\">15 Numerical Questions</td>\n        <td class=\"p-3\">75 Questions</td>\n        <td class=\"p-3\">300 Marks</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n### Marking Rules\n* **Correct Answer**: **+4 Marks**\n* **Incorrect Answer**: **-1 Mark** (Applied to both Section A MCQs and Section B Numerical questions)\n* **Unattempted / Marked for Review**: **0 Marks**\n\n---\n\n## How NTA Normalization & Percentile Calculation Works\n\nBecause JEE Main is administered across 10 to 12 separate testing shifts, raw difficulty inevitably fluctuates. NTA resolves this using **Mathematical Normalization**:\n\n$$\text{NTA Percentile} = \frac{100 \times \text{No. of candidates in the shift with raw score } le T}{\text{Total candidates who appeared in that specific shift}}$$\n\nWhere $T$ is the raw marks scored by the candidate.\n\n### Key Implications of the Formula:\n1. **Raw marks cannot be compared across shifts**: Scoring 180 in a brutally difficult shift (e.g., January 27 Shift 1) might yield a **99.3 percentile**, whereas scoring 180 in an easy shift might only yield a **97.5 percentile**.\n2. **Tie-Breaking Protocol**: When two candidates achieve identical aggregate percentile scores, ties are resolved in descending order:\n   * Higher Percentile in **Mathematics**\n   * Higher Percentile in **Physics**\n   * Higher Percentile in **Chemistry**\n   * Candidate with less ratio of negative marks to positive responses\n   * Older candidate by Date of Birth\n\n---\n\n## The 75% Class 12 Admission Criteria (JoSAA Mandate)\n\nA critical rule that catches thousands of engineering aspirants by surprise is the **JoSAA Admission Eligibility Standard**:\n* **NIT / IIIT / CFTI Admission**: Candidates must secure at least **75% aggregate marks** in their Class 12 Board examination (65% for SC, ST, and PwD categories) **OR** rank within the **Top 20 Percentile** of successful candidates in their respective qualifying board.\n* **Subjects Counted in the 75% Calculation**:\n  1. Physics\n  2. Chemistry\n  3. Mathematics\n  4. One Language subject\n  5. Any fifth elective subject with the highest score\n\n> Candidates who qualify JEE Main with a 99.5 percentile but score 74.6% in CBSE Class 12 Boards are legally disqualified from JoSAA seat allocation in NITs and IIITs. Never compromise your board preparations.\n\n---\n\n## Computer-Based Test (CBT) Interface Tactics\n\nNavigating the NTA computer screen effectively preserves 15 to 20 minutes on exam day:\n* **The Question Palette States**:\n  * ⚪ Gray: Not visited yet\n  * 🔴 Red: Visited but not answered\n  * 🟢 Green: Answered and submitted\n  * 🟣 Purple: Marked for Review (Will **NOT** be evaluated)\n  * 🟣+🟢 Purple with Green Circle: Answered and Marked for Review (**WILL BE EVALUATED** for marking)\n* **Screen Wake Lock & Fullscreen Simulation**: Practice online full-length mocks using our [Aesthetic Mock Test Timer](/tools/mock-test-timer/) with native fullscreen mode and audio alerts to eliminate exam-hall interface disorientation.\n    "
   },
   {
-    slug: 'cbse-board-exam-2027-schedule-guide',
-    title: 'CBSE Class 10 & 12 Board Exam 2027: Schedule Guidance & 15-Minute Reading Rule',
-    subtitle: 'Navigating the official February 15 commencement date, sample papers, and answer booklet presentation.',
-    category: 'Exam Schedule',
-    readTime: '6 min read',
-    publishDate: '2026-10-12',
-    updatedDate: '2026-10-18',
-    author: {
-      name: 'IndianTimers School Board Desk',
-      role: 'Secondary Education Lead',
+    "slug": "cbse-board-exam-2027-schedule-guide",
+    "title": "CBSE Class 10 & 12 Board Exam 2027: Official Date Sheet, 15-Minute Reading Rule & Answer Sheet Presentation",
+    "subtitle": "Navigating the permanent February 15 commencement policy, step-marking rubrics, competency-based questions, and practicals.",
+    "category": "Exam Schedule",
+    "readTime": "11 min read",
+    "publishDate": "2026-10-12",
+    "updatedDate": "2026-11-06",
+    "author": {
+      "name": "IndianTimers School Board Desk",
+      "role": "Secondary & Higher Secondary Education Lead"
     },
-    summary: 'Guide for CBSE Class 10 and 12 students on date sheet release cycles, 10:15 AM question paper reading strategies, and marking scheme nuances.',
-    relatedExamIds: ['cbse-class-10-board-2027', 'cbse-class-12-board-2027'],
-    relatedArticleSlugs: ['exam-calendar-2027-india'],
-    content: `
-## Official Policy: February 15 Commencement
-
-CBSE circular policy establishes February 15 as the permanent start date for Class X and Class XII examinations. Major academic subjects are sequenced from mid-February through March.
-
-### Daily Exam Day Timeline
-- **10:00 AM**: Mandatory entry into examination hall.
-- **10:15 AM**: Question paper distribution for the mandatory 15-minute silent reading period.
-- **10:30 AM**: Writing commences strictly.
-- **01:30 PM**: Examination concludes.
-
----
-
-## Maximizing the 15-Minute Reading Period
-
-Never attempt to read every single question superficially. Instead:
-1. **Section Selection**: In Sections with internal choices (e.g. choice between two 5-mark physics derivations), decide immediately which option you will attempt.
-2. **Case Study Pre-viewing**: Read the data tables and scenario context in competency-based questions.
-3. **Calm Mental Focus**: Settle breathing and check that all paper pages are properly printed.
-    `,
+    "summary": "A complete handbook for CBSE Class 10 and Class 12 students preparing for the 2027 Board Examinations: official February 15 start date policy, date sheet release cycle on cbse.gov.in, mastering the mandatory 10:15 AM to 10:30 AM reading period, step-marking evaluation rubrics, and balancing entrance exam preparation.",
+    "relatedExamIds": [
+      "cbse-class-10-board-2027",
+      "cbse-class-12-board-2027",
+      "jee-main-2027-session-1",
+      "neet-ug-2027"
+    ],
+    "relatedArticleSlugs": [
+      "exam-calendar-2027-india",
+      "how-to-plan-study-time-around-exam-countdown"
+    ],
+    "faqs": [
+      {
+        "question": "When will CBSE Class 10 and 12 Board Exams 2027 start?",
+        "answer": "Under permanent CBSE circular policy, annual Class 10 and Class 12 theory examinations commence on February 15, 2027. Major academic core subjects are scheduled between mid-February and late March."
+      },
+      {
+        "question": "When is the official CBSE Date Sheet 2027 released?",
+        "answer": "The Central Board of Secondary Education historically publishes the finalized subject-wise date sheet PDF in late November or early December on cbse.gov.in."
+      },
+      {
+        "question": "What is the mandatory 15-minute question paper reading period?",
+        "answer": "Question papers are distributed strictly at 10:15 AM, while answer booklets cannot be written in until 10:30 AM. This mandatory 15-minute silent window is designed for candidates to inspect paper printing, choose internal option questions, and plan question sequence."
+      },
+      {
+        "question": "How does step-marking work in CBSE Class 12 evaluation?",
+        "answer": "CBSE evaluators follow strict marking schemes where marks are allotted for each step: formula statement (0.5 mark), substitution of given values with proper units (1 mark), mathematical simplification (1 mark), and final answer with correct SI units (0.5 mark). Even if your final calculation is wrong, correct initial steps win partial credit."
+      },
+      {
+        "question": "What percentage of the CBSE 2027 paper consists of Competency-Based Questions?",
+        "answer": "In alignment with the National Education Policy (NEP 2020), at least 50% of the question paper for Class 10 and Class 12 consists of competency-focused questions (case studies, source-based data analysis, and assertion-reasoning MCQs)."
+      },
+      {
+        "question": "When are CBSE winter and practical examinations conducted?",
+        "answer": "Practical examinations, project evaluations, and internal assessments are conducted between January 1 and mid-February 2027 under external examiners appointed by CBSE."
+      }
+    ],
+    "content": "\n<div class=\"p-5 rounded-2xl bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-rose-500/10 border border-amber-500/30 dark:border-amber-500/40 my-6 shadow-sm\">\n  <div class=\"flex items-center gap-2 text-amber-700 dark:text-amber-400 font-bold text-xs uppercase tracking-wider mb-1\">\n    <span class=\"w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse\"></span>\n    CENTRAL BOARD OF SECONDARY EDUCATION · OFFICIAL 2027 BLUEPRINT\n  </div>\n  <h3 class=\"text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display\">\n    CBSE Board Exams 2027: Schedule Protocol, Step-Marking & 95%+ Mastery\n  </h3>\n  <p class=\"text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4\">\n    The Central Board of Secondary Education (CBSE) administers annual examinations for over 38 lakh students across Class 10 and Class 12 in India and 26 foreign countries. With the full implementation of NEP 2020 competency-based testing and the strict 75% admission criteria for premier engineering and medical institutions, scoring 90%+ in board exams requires deliberate answer presentation and time management.\n  </p>\n  <div class=\"flex flex-wrap items-center gap-3\">\n    <a href=\"/exams/cbse-class-12-board-2027/\" class=\"inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-600 text-white font-bold text-xs hover:bg-amber-700 transition-all shadow-md\">\n      <span>⏱️ Track Class 12 Board Countdown</span>\n      <span>→</span>\n    </a>\n    <a href=\"/exams/cbse-class-10-board-2027/\" class=\"inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-xs\">\n      <span>⏱️ Class 10 Board Countdown</span>\n    </a>\n  </div>\n</div>\n\n## The Official Permanent Commencement Policy: February 15\n\nFollowing official circular notifications, CBSE has established **February 15 as the permanent fixed commencement date** for secondary (Class X) and senior secondary (Class XII) board examinations:\n* **Vocational & Minor Subjects**: February 15 to February 24, 2027.\n* **Core Academic Subjects**: February 25 to late March 2027 (including Physics, Chemistry, Mathematics, Biology, English Core, Accountancy, Economics, Business Studies, History, and Political Science).\n\n### The Daily Examination Timeline\nEvery examination day follows an exact minute-by-minute protocol across all affiliated centers:\n\n```\n10:00 AM                  10:15 AM               10:30 AM                 01:30 PM\n────┼────────────────────────┼──────────────────────┼────────────────────────┼─────\n    │ Exam Hall Entry Closes │ Question Paper Read  │ Answer Writing Starts  │ Pen Down\n    │ No entry permitted     │ Mandatory 15 mins    │ 3-Hour Exam Duration   │ Submission\n```\n\n---\n\n## Mastering the 15-Minute Reading Period (10:15 AM – 10:30 AM)\n\nThe 15-minute silent reading period is the single most under-utilized scoring advantage in CBSE board exams. Candidates who rush into writing without a strategy frequently run out of time on long-answer questions. Follow this exact 3-step reading protocol:\n\n### 1. The Internal Choice Decision\nIn sections containing optional questions (e.g., choice between two 5-mark Physics derivations or two English long-answer essays), **decide immediately which question you will attempt**. Never defer this decision to writing time, which introduces hesitation mid-exam.\n\n### 2. Case-Study Data Inspection\nSection E in Mathematics, Physics, and Biology contains complex 4-mark competency-based case studies. Read the background scenario, graphs, and tabular values carefully during the reading window so your brain processes the underlying formulas in the background.\n\n### 3. Verification of Printed Sheets\nCheck that your question paper contains the complete number of printed pages listed on the title sheet and matches the subject code on your admit card.\n\n---\n\n## The Evaluator's Rubric: How CBSE Step-Marking Actually Works\n\nCBSE board examiners grade hundreds of answer booklets daily following a standardized **Marking Scheme Document** provided by the Board. Understanding how marks are partitioned is essential for maximizing your score:\n\n<div class=\"overflow-x-auto my-6\">\n  <table class=\"w-full text-left text-xs border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden\">\n    <thead class=\"bg-slate-100 dark:bg-slate-800/80 text-slate-900 dark:text-slate-100 font-bold border-b border-slate-200 dark:border-slate-800\">\n      <tr>\n        <th class=\"p-3\">Solution Component</th>\n        <th class=\"p-3\">Typical Marks Allotment</th>\n        <th class=\"p-3\">Evaluator Expectation</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300\">\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Formula & Law Statement</td>\n        <td class=\"p-3 font-bold text-blue-600 dark:text-blue-400\">0.5 – 1.0 Mark</td>\n        <td class=\"p-3\">Explicitly state standard formula (e.g., Gauss Law, de Broglie relation) before plugging in numbers.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Substitution with Units</td>\n        <td class=\"p-3 font-bold text-blue-600 dark:text-blue-400\">1.0 Mark</td>\n        <td class=\"p-3\">Substitute numerical values strictly converted to standard SI units (m, kg, s).</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Mathematical Steps</td>\n        <td class=\"p-3 font-bold text-blue-600 dark:text-blue-400\">1.0 – 1.5 Marks</td>\n        <td class=\"p-3\">Show intermediate algebra clearly. Do not skip straight from equation to final answer.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Final Answer & Boxed Unit</td>\n        <td class=\"p-3 font-bold text-blue-600 dark:text-blue-400\">0.5 Mark</td>\n        <td class=\"p-3\">Draw a clean rectangle around your final numeric answer with correct physical units (e.g., [F = 2.4 x 10^-3 N]).</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n---\n\n## Answer Sheet Presentation Standards for 95%+ Scorers\n\n1. **Draw a Right-Hand Margin**: Draw a 1-inch pencil margin on the right side of every page for rough calculations, and draw a diagonal line through it when finished.\n2. **Leave 2 Blank Lines Between Answers**: Evaluators must clearly see where Question 14 ends and Question 15 begins.\n3. **Underline Key Technical Terms**: Use a pencil to underline essential terminology (e.g., *semi-conservative replication*, *law of conservation of charge*, *opportunity cost*).\n4. **Draw Diagrams in Pencil Only**: Label ray diagrams and biological structures horizontally with clean straight pointer lines. Never use ink for circuit or biological diagrams.\n    \n\n---\n\n## Subject-Wise Blueprint & High-Yield Chapters (Class 12 Core Subjects)\n\nTo achieve an aggregate score above 95%, candidates must allocate preparation hours proportionate to question paper weightage and historical evaluator marking trends:\n\n### 1. Physics (Theory: 70 Marks · Practicals: 30 Marks)\n* **High-Yield Units**: *Electrostatics & Current Electricity* (16 Marks), *Optics (Ray & Wave)* (18 Marks), *Modern Physics (Dual Nature, Atoms, Nuclei)* (12 Marks), and *Semiconductor Devices* (7 Marks).\n* **Derivation Strategy**: Maintain a standalone 40-page *Derivations Register*. Practice drawing ray diagrams for compound microscopes, astronomical telescopes, and astronomical refraction at spherical surfaces using a sharpened 2B pencil and 15cm ruler.\n* **Competency Questions**: Case study questions routinely target electromagnetic induction (transformers, eddy currents) or wave optics (interference fringe width variations when immersed in liquid).\n\n### 2. Chemistry (Theory: 70 Marks · Practicals: 30 Marks)\n* **Organic Chemistry (33 Marks)**: Name reactions (Aldol Condensation, Cannizzaro, Sandmeyer, Reimer-Tiemann, Kolbe's Reaction) must be practiced with full structural formulas and reaction conditions (temperature, catalyst).\n* **Physical Chemistry (23 Marks)**: Solutions (colligative properties, van 't Hoff factor calculations), Electrochemistry (Nernst equation, Kohlrausch law), and Chemical Kinetics (Arrhenius equation, first-order integrated rate law).\n* **Inorganic Chemistry (14 Marks)**: Coordination Compounds (IUPAC nomenclature, crystal field splitting theory, isomerism) and d- and f-Block Elements.\n\n### 3. Mathematics (Theory: 80 Marks · Internal: 20 Marks)\n* **Calculus Dominance (35 Marks)**: Continuity & Differentiability, Applications of Derivatives, Indefinite & Definite Integrals, and Differential Equations represent almost 45% of total paper marks.\n* **Vectors & 3D Geometry (14 Marks)**: Finding the shortest distance between two skew lines, equation of plane, and vector projections.\n* **Time Target**: Finish Section A (20 MCQs) within 35 minutes to reserve at least 70 minutes for Section D (Long Answer 5-Markers) and Section E (Case Studies).\n\n---\n\n## Practical Examination & External Examiner Viva Protocol\n\nSchool practicals (30 marks in Physics, Chemistry, Biology; 20 marks in Mathematics, Accountancy, Economics) can guarantee full marks if approached methodically:\n1. **Pristine Project File & Lab Manual**: Ensure all experiments, observations, circuit diagrams, and graphs are checked and signed by your subject teacher well before January 1.\n2. **Viva Voce Mastery**: External examiners appointed by CBSE focus their viva queries on the *underlying theory of your specific project* and basic operational laws (e.g., Ohm's law limitations, meter bridge sensitivity, salt analysis acid/basic radical identification).\n3. **Graph Plotting Precision**: Use sharp pencils, choose uniform scales on Cartesian axes, clearly label axes with quantities and SI units, and indicate the line of best fit.\n"
   },
   {
-    slug: 'upsc-cse-2027-calendar-guide',
-    title: 'UPSC 2027 Civil Services Calendar: Prelims, Mains & Strategy',
-    subtitle: 'Analysis of the officially gazetted UPSC Annual Calendar 2027 dates and syllabus milestones.',
-    category: 'Exam Schedule',
-    readTime: '7 min read',
-    publishDate: '2026-10-15',
-    updatedDate: '2026-10-19',
-    author: {
-      name: 'IndianTimers Civil Services Desk',
-      role: 'UPSC Exam Mentor',
+    "slug": "upsc-cse-2027-calendar-guide",
+    "title": "UPSC Civil Services Examination 2027: Gazetted Calendar, Prelims vs CSAT Strategy & Mains Timeline",
+    "subtitle": "An exhaustive roadmap for IAS, IPS, and IFS aspirants: May 23 Prelims, September 17 Mains, the 3-hour noon gap, and CSAT trap.",
+    "category": "Exam Schedule",
+    "readTime": "13 min read",
+    "publishDate": "2026-10-15",
+    "updatedDate": "2026-11-06",
+    "author": {
+      "name": "IndianTimers Civil Services Desk",
+      "role": "Senior UPSC Exam Mentor"
     },
-    summary: 'Detailed examination of the May 23, 2027 Prelims date, CSAT qualifying criteria, the 3-hour noon gap strategy, and Mains scheduling.',
-    relatedExamIds: ['upsc-cse-prelims-2027', 'upsc-cse-mains-2027'],
-    relatedArticleSlugs: ['exam-calendar-2027-india', 'how-to-plan-study-time-around-exam-countdown'],
-    content: `
-## UPSC Annual Calendar 2027 Confirmation
-
-The Union Public Service Commission released its official Annual Programme of Examinations for 2027:
-- **Civil Services (Preliminary) Examination 2027**: May 23, 2027 (Sunday)
-- **Civil Services (Main) Examination 2027**: September 17, 2027 (5 Days duration)
-
----
-
-## Tackling the 3-Hour Noon Gap between GS and CSAT
-
-On Prelims day:
-- **GS Paper 1**: 09:30 AM to 11:30 AM
-- **CSAT Paper 2**: 02:30 PM to 04:30 PM
-
-Between 11:30 AM and 02:30 PM, candidates face 3 hours of downtime in summer heat. 
-- Avoid heavy lunches that trigger afternoon drowsiness during reading comprehension.
-- Never discuss Paper 1 answers with peers outside the center; post-mortems elevate anxiety and degrade CSAT performance.
-- Use our [Mock Test Simulator](/tools/mock-test-timer/) to simulate both papers back-to-back with the real interval.
-    `,
+    "summary": "Everything civil services aspirants must know regarding UPSC CSE 2027: gazetted May 23, 2027 Prelims schedule, navigating the critical 3-hour noon gap between GS 1 and CSAT Paper 2, avoiding the 33% CSAT qualifying elimination trap, 110-day sprint to September 17 Mains, and optional subject management.",
+    "relatedExamIds": [
+      "upsc-cse-prelims-2027",
+      "upsc-cse-mains-2027",
+      "nda-1-2027",
+      "cds-1-2027"
+    ],
+    "relatedArticleSlugs": [
+      "exam-calendar-2027-india",
+      "how-to-plan-study-time-around-exam-countdown"
+    ],
+    "faqs": [
+      {
+        "question": "What is the official date for UPSC Civil Services Prelims 2027?",
+        "answer": "The Union Public Service Commission has officially gazetted May 23, 2027 (Sunday) for the Civil Services (Preliminary) Examination 2027 under Item No. 8 of its Annual Programme of Examinations."
+      },
+      {
+        "question": "When will the UPSC CSE 2027 Mains Examination be conducted?",
+        "answer": "The Civil Services (Main) Examination 2027 is officially scheduled to commence on September 17, 2027 (Friday) and will span 5 days across two weekends."
+      },
+      {
+        "question": "What is the qualifying cutoff for CSAT Paper 2?",
+        "answer": "Candidates must score a minimum of 33% (66 marks out of 200) in CSAT Paper 2. If a candidate scores 140+ in GS Paper 1 but fails to cross 66 marks in CSAT, their GS Paper 1 is discarded and they are disqualified."
+      },
+      {
+        "question": "When will the official UPSC CSE 2027 notification be released?",
+        "answer": "The formal notification will be released on upsc.gov.in on January 20, 2027, with the online application window active on upsconline.nic.in until February 9, 2027."
+      },
+      {
+        "question": "How should aspirants manage the 3-hour gap between Paper 1 and CSAT on Prelims day?",
+        "answer": "Between 11:30 AM and 02:30 PM, avoid post-mortem answer discussions with fellow candidates, consume a light low-glycemic lunch, remain in a cool shaded environment, and review CSAT quantitative formulas to prevent afternoon cognitive burnout."
+      },
+      {
+        "question": "How many months of current affairs are required for UPSC Prelims 2027?",
+        "answer": "A minimum of 18 months of comprehensive current affairs coverage (from November 2025 through April 2027) is recommended, focusing on government schemes, supreme court rulings, international environmental treaties, and science & technology developments."
+      }
+    ],
+    "content": "\n<div class=\"p-5 rounded-2xl bg-gradient-to-r from-red-500/10 via-rose-500/10 to-amber-500/10 border border-red-500/30 dark:border-red-500/40 my-6 shadow-sm\">\n  <div class=\"flex items-center gap-2 text-rose-700 dark:text-rose-400 font-bold text-xs uppercase tracking-wider mb-1\">\n    <span class=\"w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse\"></span>\n    UNION PUBLIC SERVICE COMMISSION · GAZETTED CALENDAR 2027\n  </div>\n  <h3 class=\"text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display\">\n    UPSC Civil Services 2027: Gazetted Roadmap, CSAT Survival & Mains Strategy\n  </h3>\n  <p class=\"text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4\">\n    The UPSC Civil Services Examination (CSE) is widely recognized as one of the most intellectually demanding competitive examinations in the world. Annually, over 10 lakh aspirants apply for approximately 1,000 vacancies across the Indian Administrative Service (IAS), Indian Police Service (IPS), Indian Foreign Service (IFS), and premier Group 'A' central services. Success requires uncompromising discipline, objective elimination instincts, and answer-writing endurance.\n  </p>\n  <div class=\"flex flex-wrap items-center gap-3\">\n    <a href=\"/exams/upsc-cse-prelims-2027/\" class=\"inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-rose-600 text-white font-bold text-xs hover:bg-rose-700 transition-all shadow-md\">\n      <span>⏱️ Track Live UPSC Prelims 2027 Countdown</span>\n      <span>→</span>\n    </a>\n    <a href=\"/exams/upsc-cse-mains-2027/\" class=\"inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-xs\">\n      <span>⏱️ UPSC Mains Countdown</span>\n    </a>\n  </div>\n</div>\n\n## Official UPSC Gazetted Programme: Key Milestones\n\nUnder the official Annual Programme of Examinations published by the Union Public Service Commission, the timeline for CSE 2027 is legally gazetted as follows:\n\n<div class=\"overflow-x-auto my-6\">\n  <table class=\"w-full text-left text-xs border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden\">\n    <thead class=\"bg-slate-100 dark:bg-slate-800/80 text-slate-900 dark:text-slate-100 font-bold border-b border-slate-200 dark:border-slate-800\">\n      <tr>\n        <th class=\"p-3\">Stage / Milestone</th>\n        <th class=\"p-3\">Gazetted Date</th>\n        <th class=\"p-3\">Session Timing</th>\n        <th class=\"p-3\">Official Citation</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300\">\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Formal Notification Release</td>\n        <td class=\"p-3 font-bold\">January 20, 2027</td>\n        <td class=\"p-3\">Online Portal Opens</td>\n        <td class=\"p-3\">upsc.gov.in Notification</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Last Date to Submit Application</td>\n        <td class=\"p-3 font-bold\">February 9, 2027 (06:00 PM)</td>\n        <td class=\"p-3\">OTR Verification Deadline</td>\n        <td class=\"p-3\">upsconline.nic.in</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-bold text-rose-600 dark:text-rose-400\">Civil Services (Prelims) Exam</td>\n        <td class=\"p-3 font-bold text-slate-900 dark:text-slate-100\">May 23, 2027 (Sunday)</td>\n        <td class=\"p-3\">Paper 1: 09:30 AM – 11:30 AM<br/>Paper 2: 02:30 PM – 04:30 PM</td>\n        <td class=\"p-3\">UPSC Calendar Item No. 8</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-bold text-purple-600 dark:text-purple-400\">Civil Services (Mains) Exam</td>\n        <td class=\"p-3 font-bold text-slate-900 dark:text-slate-100\">Commencing Sept 17, 2027</td>\n        <td class=\"p-3\">5 Days Duration (Descriptive)</td>\n        <td class=\"p-3\">UPSC Calendar Item No. 16</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n---\n\n## Surviving the 3-Hour Noon Gap on Prelims Day\n\nOn May 23, 2027, candidates face an intense physical and psychological challenge:\n* **GS Paper 1 (General Studies)**: 09:30 AM to 11:30 AM (100 Questions · 200 Marks)\n* **The Noon Gap**: **11:30 AM to 02:30 PM** (3 Hours in peak North Indian summer heat)\n* **CSAT Paper 2 (Aptitude)**: 02:30 PM to 04:30 PM (80 Questions · 200 Marks)\n\n### The 4 Fatal Errors to Avoid During the Noon Interval:\n1. **The Post-Mortem Trap**: Never stand outside the center checking answer keys or debating questionable history questions with peers. If you feel Paper 1 was unusually difficult, remember: *a tough paper raises cutoffs for no one; it lowers them for everyone*. Premature panic destroys CSAT focus.\n2. **Heavy Glycemic Lunch**: Avoid heavy oil-rich meals, fried snacks, or massive rice platters. Blood redirects to your digestive tract, inducing acute brain fog right at 02:30 PM when Reading Comprehension passages demand laser concentration.\n3. **Heat Exposure**: Find a library, vehicle, or shaded air-conditioned café. Heat exhaustion directly degrades working memory.\n4. **Formula Review**: Spend 30 quiet minutes reviewing mental math shortcuts, probability rules, and syllogism diagrams before entering for Paper 2.\n\n---\n\n## The CSAT Qualifying Trap: Why GS Toppers Get Disqualified\n\nIn recent examination cycles, CSAT Paper 2 has become the primary stumbling block for aspirants from humanities, medical, and even engineering backgrounds:\n* **The Rule**: You must score **33% (66.0 marks out of 200)**.\n* **The Trap**: If you score 135 in GS Paper 1 (easily qualifying the general cutoff) but score 64.5 in CSAT, you are **summarily disqualified**. Your GS paper is rendered irrelevant.\n* **CSAT Question Composition**:\n  * Reading Comprehension: ~27 Questions (Nuanced inference, philosophical passages, critical assumption identification).\n  * Logical Reasoning: ~15 Questions (Arrangements, family trees, direction tests, syllogisms).\n  * Basic Quantitative Numeracy: ~38 Questions (Number system, divisibility, permutations & combinations, percentage ratios).\n\n> **The Tactical Rule**: Practice at least 25 full-length CSAT mock papers from January to May 2027. Never leave CSAT for the last month.\n\n---\n\n## The 110-Day Sprint to Mains (May 24 – September 17)\n\nQualifying Prelims grants you a ticket to the real examination: the 1,750-mark written Mains:\n* **Essay Paper (250 Marks)**: Two 1,000-word philosophical essays written in 180 minutes.\n* **General Studies I, II, III & IV (1,000 Marks)**: 80 questions spanning History/Geography, Polity/Governance, Economy/Environment/Security, and Ethics/Case Studies.\n* **Optional Subject Papers I & II (500 Marks)**: Your chosen academic specialization (PSIR, Sociology, Geography, History, Anthropology, etc.).\n\nBegin daily 3-hour answer writing drills immediately after Prelims day to build the wrist endurance required to write 50,000 words across 5 days of Mains testing.\n    \n\n---\n\n## Historical Prelims Cutoff Trends: Analyzing the Score Dynamics\n\nUnderstanding past qualifying cutoff scores provides realistic score targets for GS Paper 1. Below is the official cutoff trajectory for General Category candidates in UPSC Prelims over recent cycles:\n\n<div class=\"overflow-x-auto my-6\">\n  <table class=\"w-full text-left text-xs border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden\">\n    <thead class=\"bg-slate-100 dark:bg-slate-800/80 text-slate-900 dark:text-slate-100 font-bold border-b border-slate-200 dark:border-slate-800\">\n      <tr>\n        <th class=\"p-3\">Examination Cycle</th>\n        <th class=\"p-3\">General Category Cutoff (Out of 200)</th>\n        <th class=\"p-3\">Qualifying Percentage</th>\n        <th class=\"p-3\">Paper Character & Negative Marking Impact</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300\">\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">UPSC CSE 2024</td>\n        <td class=\"p-3 font-bold text-rose-600\">87.50 Marks</td>\n        <td class=\"p-3\">43.75%</td>\n        <td class=\"p-3\">Return to standard pairing options; moderate analytical difficulty.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">UPSC CSE 2023</td>\n        <td class=\"p-3 font-bold text-rose-600\">75.41 Marks</td>\n        <td class=\"p-3\">37.70%</td>\n        <td class=\"p-3\">Lowest cutoff in modern history; introduction of \"Only one pair / Only two pairs\" elimination neutralizer.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">UPSC CSE 2022</td>\n        <td class=\"p-3 font-bold text-rose-600\">88.22 Marks</td>\n        <td class=\"p-3\">44.11%</td>\n        <td class=\"p-3\">Heavy conceptual focus on Environment treaties and Modern Indian history.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">UPSC CSE 2021</td>\n        <td class=\"p-3 font-bold text-rose-600\">87.54 Marks</td>\n        <td class=\"p-3\">43.77%</td>\n        <td class=\"p-3\">Challenging economic concept questions and constitutional nuances.</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\nThe critical takeaway: **You do not need to score 150 marks to top UPSC Prelims**. Scoring **92 to 98 marks (46% to 49%)** safely clears the General cutoff in virtually every paper scenario. This means an aspirant can comfortably leave 20 to 25 doubtful questions unattempted, preserving accuracy and completely neutralizing negative marking penalty erosion.\n\n---\n\n## Static Foundation vs Current Affairs: The 70:30 Rule\n\nA chronic mistake among first-time UPSC aspirants is spending 4 to 5 hours daily reading newspapers, magazines, and compilations while neglecting core static subjects:\n* **The Reality of UPSC Prelims**: Over 65% to 70% of questions are rooted strictly in **Static Foundation**:\n  * Indian Polity (Constitution, Fundamental Rights, Parliament, Judiciary)\n  * Modern Indian History & Art and Culture\n  * Physical & Indian Geography (Mapping, Monsoon, River basins)\n  * Macroeconomics (Monetary policy, Inflation, Balance of Payments, Fiscal deficit)\n  * Ecology & Biodiversity (National Parks, Wildlife Protection Act, IUCN status)\n* **The 70:30 Study Rule**: Allocate **70% of your daily study hours to standard reference texts** (M. Laxmikanth for Polity, Spectrum for Modern History, Ramesh Singh or Nitin Singhania for Economy, PMF IAS or Shankar for Environment). Limit newspaper reading (*The Hindu* or *The Indian Express*) to **60 to 75 minutes maximum** per day.\n"
   },
   {
-    slug: 'gate-2027-schedule-guide',
-    title: 'GATE 2027 Schedule: Exam Windows, Virtual Calculator & PSU Recruitment',
-    subtitle: 'Navigating February testing weekends, MSQs, NATs, and score validity across 30 engineering disciplines.',
-    category: 'Exam Schedule',
-    readTime: '6 min read',
-    publishDate: '2026-10-11',
-    updatedDate: '2026-10-18',
-    author: {
-      name: 'IndianTimers Engineering Desk',
-      role: 'Postgraduate Entrance Lead',
+    "slug": "gate-2027-schedule-guide",
+    "title": "GATE 2027 Comprehensive Schedule, Virtual Calculator Mastery, Question Types & PSU Recruitment Cutoffs",
+    "subtitle": "Navigating February testing weekends, MSQs without partial marks, NAT calculations, and score validity across 30 engineering disciplines.",
+    "category": "Exam Schedule",
+    "readTime": "12 min read",
+    "publishDate": "2026-10-11",
+    "updatedDate": "2026-11-06",
+    "author": {
+      "name": "IndianTimers Engineering Desk",
+      "role": "Postgraduate Entrance & PSU Specialist"
     },
-    summary: 'Key dates for GATE 2027 organized across early February weekends, virtual calculator tips, and dual paper options.',
-    relatedExamIds: ['gate-2027', 'isro-scientist-2027'],
-    relatedArticleSlugs: ['exam-calendar-2027-india'],
-    content: `
-## GATE 2027 Overview
-
-Organized under the auspices of the National Coordination Board (NCB) by the designated IIT, GATE 2027 tests comprehensive understanding across 30 subject papers.
-
-### Key Milestones
-- **Application Window**: Late August to early October 2026
-- **Examination Dates**: First two weekends of February 2027
-- **Results Announcement**: Mid-March 2027
-- **Scorecard Validity**: 3 Years for M.Tech admissions
-
----
-
-## Virtual Calculator Mastery
-Physical calculators are banned. The on-screen virtual calculator features distinct precedence rules for brackets and trigonometric operations. Practicing calculations through on-screen interfaces during weekly mocks prevents catastrophic calculation delays on exam day.
-    `,
+    "summary": "A complete handbook for GATE 2027 aspirants: early February testing weekends across 30 engineering disciplines, organizing IIT cycle, mastering the onscreen virtual calculator, handling Multiple Select Questions (MSQs) with zero partial credit, and analyzing PSU recruitment cutoffs (ONGC, IOCL, NTPC, PowerGrid) versus M.Tech admissions.",
+    "relatedExamIds": [
+      "gate-2027",
+      "jee-main-2027-session-1",
+      "isro-scientist-2027",
+      "barc-exam-2027"
+    ],
+    "relatedArticleSlugs": [
+      "exam-calendar-2027-india",
+      "pomodoro-technique-for-competitive-exams"
+    ],
+    "faqs": [
+      {
+        "question": "When is GATE 2027 scheduled to be held?",
+        "answer": "GATE 2027 will be conducted across the first two weekends of February 2027 (February 6, 7, 13, and 14, 2027) in morning (09:30 AM – 12:30 PM) and afternoon (02:30 PM – 05:30 PM) shifts."
+      },
+      {
+        "question": "How long is a GATE scorecard valid for M.Tech admissions and PSUs?",
+        "answer": "For M.Tech / Ph.D. admissions at IITs, NITs, and IISc Bangalore, a GATE scorecard remains valid for 3 years from the date of result announcement. However, Public Sector Undertakings (PSUs) strictly accept only current-year GATE scores for direct executive recruitment."
+      },
+      {
+        "question": "Are physical handheld calculators permitted in GATE 2027?",
+        "answer": "No. Physical calculators are strictly banned. Candidates must use an official onscreen Virtual Calculator provided within the computer-based testing interface."
+      },
+      {
+        "question": "What are the three types of questions in GATE 2027?",
+        "answer": "The paper features Multiple Choice Questions (MCQs with -0.33 or -0.66 negative marking), Multiple Select Questions (MSQs with more than one correct option and NO partial credit), and Numerical Answer Type (NAT with numerical keypad input and NO negative marking)."
+      },
+      {
+        "question": "Can an engineering student appear for two test papers in GATE 2027?",
+        "answer": "Yes. Candidates can opt to appear in two papers from the pre-approved combinations list published by the organizing IIT (e.g., Computer Science + Data Science & AI, or Mechanical + Engineering Sciences)."
+      },
+      {
+        "question": "What is the weightage of Engineering Mathematics and General Aptitude?",
+        "answer": "General Aptitude accounts for exactly 15 marks, and Engineering Mathematics accounts for approximately 13 marks across all engineering papers, providing a 28-mark baseline before technical core subjects begin."
+      }
+    ],
+    "content": "\n<div class=\"p-5 rounded-2xl bg-gradient-to-r from-teal-500/10 via-emerald-500/10 to-blue-500/10 border border-teal-500/30 dark:border-teal-500/40 my-6 shadow-sm\">\n  <div class=\"flex items-center gap-2 text-teal-700 dark:text-teal-400 font-bold text-xs uppercase tracking-wider mb-1\">\n    <span class=\"w-2.5 h-2.5 rounded-full bg-teal-500 animate-pulse\"></span>\n    NATIONAL COORDINATION BOARD · GATE 2027 SPECIFICATION\n  </div>\n  <h3 class=\"text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display\">\n    Mastering GATE 2027: Exam Windows, Calculator Rules & PSU Benchmarks\n  </h3>\n  <p class=\"text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4\">\n    The Graduate Aptitude Test in Engineering (GATE) is India's foremost benchmark evaluating comprehensive technical understanding across 30 undergraduate disciplines in engineering, technology, architecture, science, and humanities. Administered jointly by IISc Bangalore and seven premier IITs on behalf of the National Coordination Board, GATE scores open doors to Master of Technology (M.Tech) degrees at IITs and direct Grade 'A' Executive Engineer recruitments in India's Maharatna and Navratna PSUs.\n  </p>\n  <div class=\"flex flex-wrap items-center gap-3\">\n    <a href=\"/exams/gate-2027/\" class=\"inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-teal-600 text-white font-bold text-xs hover:bg-teal-700 transition-all shadow-md\">\n      <span>⏱️ Track Live GATE 2027 Countdown</span>\n      <span>→</span>\n    </a>\n    <a href=\"/tools/mock-test-timer/\" class=\"inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#18181B] dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-xs\">\n      <span>🎯 Launch 180-Minute GATE Simulator</span>\n    </a>\n  </div>\n</div>\n\n## GATE 2027 Testing Calendar & Operating Shifts\n\nThe examination is structured across four weekend sessions in early February to prevent infrastructure congestion across national CBT test nodes:\n\n* **Testing Weekend 1**: Saturday, February 6 & Sunday, February 7, 2027.\n* **Testing Weekend 2**: Saturday, February 13 & Sunday, February 14, 2027.\n* **Daily Shift Schedule**:\n  * **Forenoon Shift (FN)**: 09:30 AM to 12:30 PM IST (3 Hours).\n  * **Afternoon Shift (AN)**: 02:30 PM to 05:30 PM IST (3 Hours).\n\n---\n\n## The 65-Question Architecture & Question Typology\n\nThe GATE question paper consists of 65 questions carrying a maximum of 100 marks, partitioned into three distinct question archetypes:\n\n<div class=\"overflow-x-auto my-6\">\n  <table class=\"w-full text-left text-xs border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden\">\n    <thead class=\"bg-slate-100 dark:bg-slate-800/80 text-slate-900 dark:text-slate-100 font-bold border-b border-slate-200 dark:border-slate-800\">\n      <tr>\n        <th class=\"p-3\">Question Type</th>\n        <th class=\"p-3\">Input Mode</th>\n        <th class=\"p-3\">Marking Scheme</th>\n        <th class=\"p-3\">Negative Marking Penalty</th>\n        <th class=\"p-3\">Strategic Advice</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300\">\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Multiple Choice (MCQ)</td>\n        <td class=\"p-3\">Radio Buttons (1 of 4)</td>\n        <td class=\"p-3\">1 or 2 Marks</td>\n        <td class=\"p-3 text-rose-600 font-bold\">1-Mark: -0.33 Mark<br/>2-Mark: -0.66 Mark</td>\n        <td class=\"p-3\">Use elimination technique; avoid blind guesses.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Multiple Select (MSQ)</td>\n        <td class=\"p-3\">Checkboxes (1 to 4)</td>\n        <td class=\"p-3\">1 or 2 Marks</td>\n        <td class=\"p-3 font-bold text-emerald-600\">ZERO Negative Marking</td>\n        <td class=\"p-3 font-bold text-rose-500\">NO PARTIAL CREDIT. You must select all correct options and none of the incorrect ones.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-slate-900 dark:text-slate-100\">Numerical Answer (NAT)</td>\n        <td class=\"p-3\">Virtual Numeric Keypad</td>\n        <td class=\"p-3\">1 or 2 Marks</td>\n        <td class=\"p-3 font-bold text-emerald-600\">ZERO Negative Marking</td>\n        <td class=\"p-3\">Always round strictly to the decimal places specified in the problem statement.</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n---\n\n## Onscreen Virtual Calculator Mastery: Preventing Lost Marks\n\nPhysical calculators are strictly banned in GATE. Candidates must operate the onscreen **GATE Virtual Scientific Calculator**. This digital interface behaves differently from standard physical Casio or Texas Instruments models:\n1. **Bracket Precedence Rules**: The virtual calculator processes nested parenthesis strictly from inside out. Typing `5 + 3 * 2` executes standard arithmetic order, but complex trigonometric or exponent expressions must be bounded with brackets.\n2. **Trigonometric Default**: Always verify whether the calculator is in **DEG (Degrees)** or **RAD (Radians)** mode. Solving a mechanics problem in radians when degrees were specified guarantees a zero on a 2-mark NAT question.\n3. **Memory Storage (`MS`, `MR`, `M+`)**: Learn to store intermediate multi-digit decimal values into memory rather than jotting truncated numbers on your physical scribble pad. Rounding off mid-calculation causes final answers to fall outside the official NTA acceptance range.\n\n---\n\n## PSU Recruitment Cutoffs vs M.Tech Admissions\n\nCandidates must distinguish between qualifying GATE and achieving a PSU-qualifying rank:\n* **M.Tech Admissions (IIT Bombay, Madras, Delhi, IISc)**: GATE score of **750 to 850+** secures direct admission or interview calls across premier specializations (Machine Learning, VLSI, Thermal, Structural).\n* **PSU Direct Recruitment (IOCL, NTPC, ONGC, PowerGrid, BPCL)**: PSUs shortlist based on **All India Rank (AIR)**. To secure a high-paying Maharatna PSU offer (CTC ₹16–₹24 Lakhs per annum), general category candidates in core branches (ME, CE, EE, CS) typically need an **AIR within the Top 150**.\n    \n\n---\n\n## Branch-Wise High-Weightage Subject Blueprint\n\nTo secure an All India Rank under 100 in GATE 2027, preparation must target the high-density scoring units of your respective technical discipline:\n\n### 1. Computer Science & Information Technology (CS)\n* **Data Structures & Algorithms (15–18 Marks)**: Asymptotic notation, divide-and-conquer, greedy algorithms, dynamic programming, binary search trees, graph traversals (BFS/DFS), and shortest paths (Dijkstra).\n* **Operating Systems & DBMS (14–16 Marks)**: Process synchronization (semaphores, mutexes), deadlock avoidance (Banker's algorithm), virtual memory paging, SQL queries, relational algebra, and B/B+ trees.\n* **Theory of Computation & Compiler Design (12–14 Marks)**: Regular expressions, finite automata, context-free grammars, parsing algorithms (LL/LR), and syntax-directed translation.\n\n### 2. Mechanical Engineering (ME)\n* **Thermodynamics & Heat Transfer (15–18 Marks)**: First and second law cycles (Carnot, Rankine, Otto, Diesel), conduction heat transfer, fins, radiation shape factors, and heat exchangers (LMTD/NTU methods).\n* **Manufacturing & Industrial Engineering (18–20 Marks)**: Metal cutting mechanics (Merchant's circle), casting solidification, welding types, linear programming (simplex method), and inventory models (EOQ).\n* **Fluid Mechanics & Machine Design (14–16 Marks)**: Navier-Stokes basics, boundary layer theory, gear trains, clutches, and fatigue failure theories (Goodman, Soderberg).\n\n### 3. Electrical & Electronics Engineering (EE & EC)\n* **Control Systems (8–10 Marks)**: Block diagram reduction, Routh-Hurwitz stability criterion, Root Locus, Bode plots, and state-space models.\n* **Signals & Systems & Communications (14–16 Marks)**: Fourier transforms, Laplace & Z-transforms, sampling theorem, digital modulation schemes (BPSK, QPSK), and noise analysis.\n* **Network Analysis & Power Systems (16–18 Marks)**: Thevenin/Norton equivalents, transient analysis, fault analysis (symmetrical/unsymmetrical), and load flow studies.\n\n---\n\n## 6-Month vs 1-Year Study Blueprint for GATE\n\n<div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-6\">\n  <div class=\"p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800\">\n    <div class=\"font-bold text-teal-600 dark:text-teal-400 text-sm mb-2 flex items-center gap-1.5\">\n      <span>🚀</span> The 6-Month Fast-Track Sprint\n    </div>\n    <ul class=\"text-xs text-slate-700 dark:text-slate-300 space-y-2\">\n      <li>• <strong>Months 1–3</strong>: Finish General Aptitude, Engineering Maths, and the Top 4 high-weightage technical subjects.</li>\n      <li>• <strong>Month 4</strong>: Cover remaining secondary technical subjects while solving topic-wise PYQs from the last 15 years.</li>\n      <li>• <strong>Months 5–6</strong>: Take 30 full-length online mock tests; master onscreen virtual calculator speed and error logging.</li>\n    </ul>\n  </div>\n  <div class=\"p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800\">\n    <div class=\"font-bold text-teal-600 dark:text-teal-400 text-sm mb-2 flex items-center gap-1.5\">\n      <span>🏛️</span> The 1-Year Deep Mastery Architecture\n    </div>\n    <ul class=\"text-xs text-slate-700 dark:text-slate-300 space-y-2\">\n      <li>• <strong>Months 1–6</strong>: Thorough conceptual study using standard textbooks (e.g., Cormen for Algorithms, Sedra & Smith for Microelectronics).</li>\n      <li>• <strong>Months 7–9</strong>: Comprehensive derivation mastery, short note synthesis, and subject-wise sectional tests.</li>\n      <li>• <strong>Months 10–12</strong>: Full-length national test series, Virtual Calculator speed drills, and ranking benchmarking.</li>\n    </ul>\n  </div>\n</div>\n"
   },
   {
-    slug: 'pomodoro-technique-for-competitive-exams',
-    title: 'How to Adapt the Pomodoro Technique for Indian Competitive Exams',
-    subtitle: 'Why standard 25-minute loops fail for advanced physics and mathematics, and how the 50/10 protocol fixes it.',
-    category: 'Study Strategy',
-    readTime: '6 min read',
-    publishDate: '2026-10-15',
-    updatedDate: '2026-10-18',
-    author: {
-      name: 'IndianTimers Cognitive Focus Lab',
-      role: 'Learning Scientist',
+    "slug": "pomodoro-technique-for-competitive-exams",
+    "title": "Adapting the Pomodoro Technique for Indian Competitive Exams: The 50/10 and 90/20 Deep Work Protocols",
+    "subtitle": "Why standard 25-minute loops fail for advanced physics and mathematics, and how cognitive science optimizes multi-hour focus.",
+    "category": "Study Strategy",
+    "readTime": "11 min read",
+    "publishDate": "2026-10-15",
+    "updatedDate": "2026-11-06",
+    "author": {
+      "name": "IndianTimers Cognitive Focus Lab",
+      "role": "Learning Scientist & Academic Productivity Lead"
     },
-    summary: 'A practical framework adapting the classic Pomodoro loop to high-difficulty Indian examinations requiring sustained 3-hour problem-solving endurance.',
-    relatedExamIds: ['neet-ug-2027', 'jee-main-2027-session-1', 'upsc-cse-prelims-2027'],
-    relatedArticleSlugs: ['how-to-plan-study-time-around-exam-countdown'],
-    content: `
-## The Limitation of Standard 25-Minute Pomodoros
-
-The classic 25-minute Pomodoro was designed for short office tasks. In competitive exams like JEE Advanced, UPSC, or GATE:
-- A single multi-concept physics problem or legal passage can take 8 to 15 minutes to solve.
-- Ringing a bell at 25 minutes forcibly ejects the student from the flow state before deep synthesis occurs.
-
----
-
-## The 50/10 Protocol for Competitive Exams
-
-We recommend adopting a **50-Minute Focus / 10-Minute Recovery** rhythm:
-1. **Minutes 0–5**: Quick problem setup and formula recall.
-2. **Minutes 5–45**: Uninterrupted deep problem solving.
-3. **Minutes 45–50**: Error auditing and formula notebook logging.
-4. **Minutes 50–60 (Break)**: Complete physical step-away (water, stretching, walking).
-
-Our [Pomodoro Focus Timer](/tools/pomodoro-timer/) features this 50/10 Deep Focus Preset ready with one click.
-    `,
+    "summary": "A scientifically grounded framework adapting the classic Pomodoro loop to high-difficulty Indian competitive examinations (JEE, NEET, UPSC, GATE). Learn why the standard 25/5 rhythm interrupts deep problem-solving flow states, how the 50/10 and 90/20 protocols build 3-hour examination endurance, and how to eliminate cognitive task-switching residue.",
+    "relatedExamIds": [
+      "neet-ug-2027",
+      "jee-main-2027-session-1",
+      "upsc-cse-prelims-2027",
+      "gate-2027"
+    ],
+    "relatedArticleSlugs": [
+      "how-to-plan-study-time-around-exam-countdown",
+      "exam-calendar-2027-india"
+    ],
+    "faqs": [
+      {
+        "question": "Why does the standard 25-minute Pomodoro fail for JEE Advanced and UPSC prep?",
+        "answer": "A multi-concept physics problem or comprehensive UPSC essay takes 12 to 20 minutes to mentally structure and solve. An alarm ringing at 25 minutes forcibly ejects the brain from the psychological flow state just as deep cognitive synthesis begins."
+      },
+      {
+        "question": "What is the 50/10 protocol, and who should use it?",
+        "answer": "The 50/10 protocol consists of 50 minutes of uninterrupted problem-solving followed by 10 minutes of complete sensory rest. It is ideally suited for numerical and derivation-heavy subjects like Physics, Mathematics, and Physical Chemistry."
+      },
+      {
+        "question": "What is the 90/20 Ultradian Rhythm protocol?",
+        "answer": "Human neurobiology operates on 90-minute ultradian cycles where alertness peaks and then declines. Studying in 90-minute blocks followed by a 20-minute break mirrors natural cognitive architecture and trains mental stamina for 3-hour exam sessions."
+      },
+      {
+        "question": "What should students do during a 10-minute study break?",
+        "answer": "Engage in low-stimulation physical activities: drink water, stretch, do deep breathing, or take a brief walk. Never check social media, YouTube Shorts, or gaming apps, which trigger dopamine surges and high task-switching residue."
+      },
+      {
+        "question": "How many Pomodoro cycles should an aspirant aim for daily?",
+        "answer": "Serious competitive exam aspirants should target 6 to 8 cycles of 50/10 (equating to 5 to 6.5 hours of true deep work), rather than 12 hours of distracted pseudo-studying."
+      },
+      {
+        "question": "Does listening to music help during Pomodoro study blocks?",
+        "answer": "Lyrical music degrades verbal working memory and reading comprehension. However, continuous low-tempo binaural beats (40Hz gamma waves or 10Hz alpha waves) or steady brown noise can mask environmental distractions without triggering cognitive interference."
+      }
+    ],
+    "content": "\n<div class=\"p-5 rounded-2xl bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-emerald-500/10 border border-amber-500/30 dark:border-amber-500/40 my-6 shadow-sm\">\n  <div class=\"flex items-center gap-2 text-amber-700 dark:text-amber-400 font-bold text-xs uppercase tracking-wider mb-1\">\n    <span class=\"w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse\"></span>\n    COGNITIVE NEUROSCIENCE · FOCUS ENGINE PROTOCOL\n  </div>\n  <h3 class=\"text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display\">\n    The Science of Deep Work: Adapting Focus Loops for Indian Entrance Exams\n  </h3>\n  <p class=\"text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4\">\n    Italian student Francesco Cirillo invented the classic 25-minute Pomodoro technique in the late 1980s for basic office chores and light reading. While effective for simple clerical tasks, attempting to apply rigid 25-minute chunks to Indian competitive examinations (JEE Advanced, NEET, UPSC, or GATE) frequently sabotages complex problem-solving. This guide establishes neuroscientifically verified focus protocols engineered for multi-hour cognitive endurance.\n  </p>\n  <div class=\"flex flex-wrap items-center gap-3\">\n    <a href=\"/tools/pomodoro-timer/\" class=\"inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-600 text-white font-bold text-xs hover:bg-amber-700 transition-all shadow-md\">\n      <span>⏱️ Open IndianTimers Pomodoro Suite</span>\n      <span>→</span>\n    </a>\n    <a href=\"/tools/study-timer/\" class=\"inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#18181B] dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-xs\">\n      <span>📊 Log Deep Work Hours</span>\n    </a>\n  </div>\n</div>\n\n## Why the Classic 25/5 Loop Fails in Competitive Exam Preparation\n\nThe fundamental limitation of the standard 25-minute Pomodoro in high-difficulty exam preparation stems from **Cognitive Flow Latency**:\n\n```\nMinutes 0-10: Problem Parsing & Variable Setup\nMinutes 10-25: Entering Deep Cognitive Flow\n[25:00 ALARM RINGS!] ──> FORCED EJECTION FROM FLOW STATE\nResult: Psychological frustration and fractured analytical reasoning.\n```\n\nIn advanced physics, rotational mechanics, or legal constitutional analysis, simply grasping the problem's multidimensional boundary conditions can consume 8 to 12 minutes. Ringing a bell at minute 25 destroys the analytical momentum before the brain can synthesize the solution.\n\n---\n\n## The Two Advanced Protocols for Competitive Aspirants\n\n### 1. The 50/10 Protocol (The Daily Problem-Solving Engine)\nDesigned specifically for numerical-heavy, derivation-intensive subjects (Physics, Mathematics, Physical Chemistry, and Economics):\n* **00:00 – 05:00**: Clear desk, open target problem set, establish the 50-minute objective (e.g., 15 PYQs from Rotational Motion).\n* **05:00 – 45:00**: Complete digital blackout. Solve questions with undivided concentration.\n* **45:00 – 50:00**: Audit errors, annotate your formula notebook, and log uncompleted questions.\n* **50:00 – 60:00 (Break)**: Step away from the desk entirely. Hydrate, perform eye-relaxation exercises, and avoid all screens.\n\n### 2. The 90/20 Protocol (The Ultradian Rhythm Simulator)\nBased on Dr. Nathaniel Kleitman's research on Basic Rest-Activity Cycles (BRAC), the human brain naturally cycles through peaks of high-frequency alertness followed by troughs of cognitive fatigue roughly every 90 minutes:\n* **The 90-Minute Block**: Mirrors the exact mental stamina required for half of a JEE or NEET paper. Ideal for writing 1,000-word UPSC essays, full reading comprehension drills, or running section-wise mock tests.\n* **The 20-Minute Rest**: Full sensory recharge. Take a brief outdoor walk or practice deep diaphragmatic breathing to clear metabolic adenosine buildup in the prefrontal cortex.\n\n---\n\n## Attention Residue: Why Your Break Activity Dictates Your Score\n\nDr. Sophie Leroy's landmark research at the University of Minnesota identified the phenomenon of **Attention Residue**:\n> When you switch from Task A to Task B, your attention does not immediately follow. A substantial portion of your cognitive capacity remains entangled with Task A, degrading performance on Task B.\n\n<div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-6\">\n  <div class=\"p-5 rounded-2xl bg-rose-50 dark:bg-rose-950/20 border border-rose-200 dark:border-rose-900/60\">\n    <div class=\"flex items-center gap-2 mb-2 text-rose-700 dark:text-rose-400 font-bold text-sm\">\n      <span>❌</span> High-Residue Break (Sabotages Retention)\n    </div>\n    <ul class=\"text-xs text-slate-700 dark:text-slate-300 space-y-2\">\n      <li>• Opening Instagram Reels, YouTube Shorts, or TikTok</li>\n      <li>• Arguing in Telegram study channels or Reddit forums</li>\n      <li>• Checking messaging apps or replying to non-urgent texts</li>\n      <li>• <strong>Neuro-Impact</strong>: Floods dopamine receptors with rapid novel stimuli; destroys memory consolidation from the previous 50 minutes.</li>\n    </ul>\n  </div>\n  <div class=\"p-5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-900/60\">\n    <div class=\"flex items-center gap-2 mb-2 text-emerald-700 dark:text-emerald-400 font-bold text-sm\">\n      <span>✅</span> Zero-Residue Break (Restores Cognition)\n    </div>\n    <ul class=\"text-xs text-slate-700 dark:text-slate-300 space-y-2\">\n      <li>• Drinking 300ml of cold water to combat mental dehydration</li>\n      <li>• Practicing the 20-20-20 eye rule (look at an object 20 feet away for 20 seconds)</li>\n      <li>• Light stretching or brisk pacing around the room</li>\n      <li>• <strong>Neuro-Impact</strong>: Activates the Default Mode Network (DMN), allowing the hippocampus to synthesize learned concepts into long-term memory.</li>\n    </ul>\n  </div>\n</div>\n\n---\n\n## Tracking True Deep Work vs Distracted Seat-Time\n\nA fatal mistake among aspirants is conflating **Seat Time** with **Cognitive Output**:\n* Sitting at a study desk for 12 hours while constantly checking phone notifications yields less than 2 hours of genuine deep work.\n* Executing **6 disciplined 50/10 cycles** yields 5 hours of pristine analytical output — outperforming 95% of candidates.\n* Utilize our [Personal Student Dashboard](/dashboard/) to track your daily completed Pomodoro cycles, measure focus trends over 30 days, and maintain momentum towards your countdown milestone.\n    \n\n---\n\n## Dopamine Detox: Rewiring the Neurobiology of Distraction\n\nModern competitive aspirants face a barrier unknown to previous generations: **Engineered Algorithmic Distraction**:\n* Every swipe on short-form video algorithms triggers an acute dopamine spike in the nucleus accumbens.\n* Over weeks, this elevates the baseline dopamine threshold required for engagement. Consequently, sitting with a standard physics textbook or legal document feels intolerably dull, triggering compulsive phone checks every 4 to 7 minutes.\n\n### The 72-Hour Study Dopamine Reset Protocol\nTo recondition your brain for sustained focus during 50/10 Pomodoro loops:\n1. **Physical Device Quarantine**: During study blocks, place your smartphone in another room or inside a drawer. Out-of-sight devices reduce cognitive friction by 70%.\n2. **Greyscale Display Toggle**: Set your smartphone display to greyscale (monochrome). Stripping vibrant colors renders app icons biologically unrewarding to the visual cortex.\n3. **Notification Blackout**: Permanently disable lock-screen banners and sound chimes for social, shopping, and entertainment applications.\n4. **Friction Architecture**: Log out of web browsers on your study laptop and use site-blockers to lock down non-academic domains during designated study hours.\n\n---\n\n## Sleep Architecture & Memory Consolidation (The 90-Minute REM Cycle)\n\nStudying for 10 hours without proper sleep architecture is biologically futile. Sleep is not passive downtime; it is an active neurobiological process where short-term hippocampal memories are transferred into the durable neocortex:\n* **Slow-Wave Deep Sleep (Stage 3 & 4)**: Clears metabolic waste products (beta-amyloid) from cerebrospinal fluid and restores physical stamina.\n* **Rapid Eye Movement (REM) Sleep**: Synthesizes complex conceptual connections, mathematical intuition, and creative problem-solving paradigms.\n* **The 7.5-Hour Sleep Mandate**: Because human sleep cycles occur in 90-minute blocks, sleeping for 7.5 hours allows you to complete exactly 5 full sleep cycles. Cutting sleep to 4.5 hours cuts your REM sleep by over 60%, drastically degrading your formula retention on mock test days.\n"
   },
   {
-    slug: 'how-to-plan-study-time-around-exam-countdown',
-    title: 'Reverse Timeline Planning: Building Schedules from an Exam Countdown',
-    subtitle: 'Transform remaining calendar days into actionable syllabus completion milestones and mock phases.',
-    category: 'Planning',
-    readTime: '7 min read',
-    publishDate: '2026-10-14',
-    updatedDate: '2026-10-18',
-    author: {
-      name: 'IndianTimers Strategy Team',
-      role: 'Academic Productivity Lead',
+    "slug": "how-to-plan-study-time-around-exam-countdown",
+    "title": "Reverse Timeline Planning: How to Transform an Exam Countdown into a High-Yield Daily Study Schedule",
+    "subtitle": "A step-by-step methodology to partition your remaining calendar days into Syllabus Coverage, Active Recall, and Simulation phases.",
+    "category": "Planning",
+    "readTime": "11 min read",
+    "publishDate": "2026-10-14",
+    "updatedDate": "2026-11-06",
+    "author": {
+      "name": "IndianTimers Strategy Team",
+      "role": "Academic Productivity Lead"
     },
-    summary: 'A step-by-step methodology to partition your remaining exam countdown days into Syllabus Coverage, Active Recall, and Simulation phases.',
-    relatedExamIds: ['neet-ug-2027', 'jee-main-2027-session-1', 'cbse-class-12-board-2027'],
-    relatedArticleSlugs: ['pomodoro-technique-for-competitive-exams', 'exam-calendar-2027-india'],
-    content: `
-## Why Countdowns Motivate When Paired with Reverse Timelines
-
-Seeing "142 Days Left" on a countdown creates anxiety unless every day is mapped to a concrete milestone.
-
-Reverse planning starts at **Exam Day (Day 0)** and works backwards:
-
----
-
-## The 3-Phase Countdown Model
-
-### Phase 3: Final Simulation & Biological Adaptation (Last 30 Days)
-- **Goal**: Exam-hall endurance and biological rhythm alignment.
-- Run full-length mock papers strictly at the official exam time (e.g. 02:00 PM to 05:00 PM for NEET).
-- No new topics; purely error notebook review.
-
-### Phase 2: Active Recall & PYQ Drills (Days -90 to -30)
-- **Goal**: Solving previous 10 years papers topic-by-topic.
-- Transition from reading textbooks to active question practice.
-
-### Phase 1: Comprehensive Syllabus Coverage (Days -180 to -90)
-- **Goal**: Completing fundamental syllabus theory and NCERT exercises.
-- Track daily focus hours using our [Personal Dashboard](/dashboard/).
-    `,
-  },
+    "summary": "Watching an exam countdown tick downward creates anxiety unless every remaining day is anchored to concrete syllabus deliverables. We break down the proven 3-phase reverse planning framework: Foundation Coverage, Active Recall & PYQ Mastery, and Exam-Hall Circadian Simulation, complete with error notebook management and burnout prevention tactics.",
+    "relatedExamIds": [
+      "neet-ug-2027",
+      "jee-main-2027-session-1",
+      "cbse-class-12-board-2027",
+      "upsc-cse-prelims-2027"
+    ],
+    "relatedArticleSlugs": [
+      "pomodoro-technique-for-competitive-exams",
+      "exam-calendar-2027-india"
+    ],
+    "faqs": [
+      {
+        "question": "What is Reverse Timeline Planning?",
+        "answer": "Reverse timeline planning is a scheduling methodology that begins at Exam Day (Day 0) and works backward to the present day, partitioning remaining calendar weeks into distinct functional phases (Simulation, PYQ Drills, and Foundation Coverage) rather than planning forward without finite limits."
+      },
+      {
+        "question": "What are the 3 phases of an exam countdown?",
+        "answer": "Phase 1: Comprehensive Syllabus Foundation (Days -180 to -90); Phase 2: Active Recall & 10-Year PYQ Topic Drills (Days -90 to -30); Phase 3: Hall Simulation, Error Log Auditing & Circadian Alignment (Final 30 Days)."
+      },
+      {
+        "question": "When should a student stop studying new chapters before the exam?",
+        "answer": "Strictly 30 days before exam day. Introducing new topics in the final month generates anxiety and crowds out vital revision and full-length mock simulation time."
+      },
+      {
+        "question": "What is an Error Notebook (Mistake Journal)?",
+        "answer": "A dedicated physical register where a student logs every question solved incorrectly during mock tests or daily practice, recording the root cause (calculation slip, formula misrecollection, or concept misunderstanding) and reviewing it weekly."
+      },
+      {
+        "question": "How should aspirants handle days when burnout strikes?",
+        "answer": "Adopt the Non-Zero Day rule: when severe burnout strikes, reduce targets to 1 or 2 high-yield Pomodoro sessions (e.g., reviewing formula sheets or passive vocabulary) rather than quitting completely. Maintaining minimum cognitive continuity prevents multi-day slumps."
+      },
+      {
+        "question": "How often should full-length mock tests be attempted?",
+        "answer": "During Phase 2 (Days -90 to -30), attempt one full-length mock per week. In Phase 3 (final 30 days), increase frequency to two or three mocks per week, always timed strictly during the official exam session hours."
+      }
+    ],
+    "content": "\n<div class=\"p-5 rounded-2xl bg-gradient-to-r from-violet-500/10 via-purple-500/10 to-indigo-500/10 border border-violet-500/30 dark:border-violet-500/40 my-6 shadow-sm\">\n  <div class=\"flex items-center gap-2 text-violet-700 dark:text-violet-400 font-bold text-xs uppercase tracking-wider mb-1\">\n    <span class=\"w-2.5 h-2.5 rounded-full bg-violet-500 animate-pulse\"></span>\n    ACADEMIC PRODUCTIVITY ENGINE · REVERSE TIMELINE ARCHITECTURE\n  </div>\n  <h3 class=\"text-base sm:text-lg font-black text-slate-900 dark:text-white mt-1 mb-2 font-display\">\n    Transforming Countdown Panic into Tactical Execution\n  </h3>\n  <p class=\"text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4\">\n    Seeing a live countdown timer ticking down to \"124 Days Left\" can either provoke paralyzing panic or stimulate laser-sharp focus. The difference lies entirely in whether those remaining 124 days are anchored to an actionable mathematical roadmap. When every morning starts with a predefined syllabus milestone, the countdown clock shifts from an intimidating deadline into an empowering visual progress meter.\n  </p>\n  <div class=\"flex flex-wrap items-center gap-3\">\n    <a href=\"/exams/\" class=\"inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-violet-600 text-white font-bold text-xs hover:bg-violet-700 transition-all shadow-md\">\n      <span>⏱️ Select Your Exam Countdown</span>\n      <span>→</span>\n    </a>\n    <a href=\"/dashboard/\" class=\"inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-[#18181B] dark:bg-white text-white dark:text-slate-900 font-bold text-xs hover:scale-105 transition-all shadow-xs\">\n      <span>📊 Open Personal Dashboard</span>\n    </a>\n  </div>\n</div>\n\n## The Failure of Forward Planning\n\nTraditional forward planning starts from today: *\"I will study Chapter 1 this week, Chapter 2 next week...\"* This approach fails because it lacks finite boundary pressure:\n* If Chapter 2 takes longer than expected, the schedule simply slips.\n* Weeks slip into months, and students arrive at the final 30 days with 40% of the syllabus unread and zero full-length mock simulation under their belt.\n\n### The Reverse Timeline Solution\nReverse planning anchors to **Exam Day (Day 0)** and works backward to the present day:\n\n```\n[Day -180] ──────> [Day -90] ──────> [Day -30] ──────> [Exam Day 0]\n PHASE 1:           PHASE 2:          PHASE 3:          PEAK PERFORMANCE\n Foundation        Active Recall &   Circadian Hall    Execution\n Coverage          PYQ Drills        Simulation\n```\n\n---\n\n## The 3-Phase Reverse Planning Model\n\n### Phase 1: Comprehensive Syllabus Foundation (Days -180 to -90)\n* **Primary Objective**: Cover 100% of the prescribed curriculum theory, NCERT derivations, and fundamental illustrative problems.\n* **Daily Metric**: 70% Theory & Concept Building / 30% Question Practice.\n* **Milestone Benchmark**: Finish every single chapter at least once by Day -90. No unread chapters should enter the final three months.\n\n### Phase 2: Active Recall & 10-Year PYQ Topic Drills (Days -90 to -30)\n* **Primary Objective**: Shift from passive textbook reading to aggressive active retrieval.\n* **Daily Metric**: 25% Quick Revision / 75% Timed Question Practice.\n* **Topic-Wise PYQ Mastery**: Solve the previous 10 years of official examination papers topic by topic under timed conditions.\n* **Weekly Mock**: Run one full-length timed mock paper every weekend using our [Mock Test Simulator](/tools/mock-test-timer/).\n\n### Phase 3: Hall Simulation, Error Log Auditing & Circadian Alignment (Final 30 Days)\n* **Primary Objective**: Exam-hall endurance, biological rhythm alignment, and psychological conditioning.\n* **Strict Rule**: **Zero new topics**. Introducing new chapters in the final 30 days triggers acute anxiety and crowds out vital revision time.\n* **Mock Frequency**: Two to three full-length mock tests per week, administered strictly during the official examination shift hours (e.g., 02:00 PM to 05:00 PM for NEET; 09:00 AM to 12:00 PM for JEE Main Shift 1).\n* **Error Diary Review**: Dedicate 2 hours daily exclusively to reviewing mistakes logged in your Error Notebook.\n\n---\n\n## The Error Notebook (Mistake Journal): The Top 1% Secret\n\nThe single greatest differentiator between average rankers and top 1% percentile achievers is how they handle incorrect answers:\n\n<div class=\"overflow-x-auto my-6\">\n  <table class=\"w-full text-left text-xs border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden\">\n    <thead class=\"bg-slate-100 dark:bg-slate-800/80 text-slate-900 dark:text-slate-100 font-bold border-b border-slate-200 dark:border-slate-800\">\n      <tr>\n        <th class=\"p-3\">Error Classification</th>\n        <th class=\"p-3\">Root Psychological Cause</th>\n        <th class=\"p-3\">Actionable Corrective Protocol</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300\">\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-rose-600 dark:text-rose-400\">Calculation / Reading Slip</td>\n        <td class=\"p-3\">Rushing; misreading \"correct\" as \"incorrect\"; sign errors (+/-).</td>\n        <td class=\"p-3\">Circle negative words in question stems with a pencil. Write intermediate algebra steps clearly.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-amber-600 dark:text-amber-400\">Formula Misrecollection</td>\n        <td class=\"p-3\">Passive rereading rather than active recall drills.</td>\n        <td class=\"p-3\">Write the forgotten formula 10 times in your Error Notebook and review it daily during morning recall blocks.</td>\n      </tr>\n      <tr class=\"hover:bg-slate-50 dark:hover:bg-slate-800/40\">\n        <td class=\"p-3 font-semibold text-blue-600 dark:text-blue-400\">Conceptual Blindspot</td>\n        <td class=\"p-3\">Superficial understanding of core underlying theory.</td>\n        <td class=\"p-3\">Immediately revisit standard textbook theory or lecture notes for that exact sub-topic before attempting similar problems.</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n---\n\n## Burnout Prevention: The 80/20 Non-Zero Day Rule\n\nConsistent 6-hour daily execution across 180 days vastly outperforms erratic 14-hour cramming sessions followed by 4 days of paralyzed burnout:\n1. **The Non-Zero Day Rule**: On days when illness, family events, or mental exhaustion strike, do not let your daily score drop to zero. Spend 45 minutes reviewing formula sheets, solving 5 easy questions, or reading an editorial guide. Preserving unbroken momentum protects self-efficacy.\n2. **Weekly Mental Offload**: Dedicate Sunday evenings to complete cognitive detachment. Spend time with family, enjoy nature, or engage in light exercise. Your brain consolidates complex neural patterns during restorative rest.\n3. **Synchronize Your Target Exams**: Add your target exams to your [Personal Dashboard](/dashboard/) to keep your remaining days, hours, and daily Pomodoro focus sessions synchronized in one place.\n    \n\n---\n\n## The Weekly Velocity & Syllabus Burndown Protocol\n\nTo prevent syllabus drift, adopt the agile **Syllabus Burndown Methodology**:\n* At the beginning of each calendar month, list every remaining chapter as a discrete \"work unit.\"\n* Maintain a visual burndown chart on your study wall or track it on your [Personal Student Dashboard](/dashboard/).\n* Every Sunday night, run a 30-minute retrospective:\n  1. *How many target Pomodoro focus hours were completed vs planned?*\n  2. *How many chapters were transitioned from \"Understood\" to \"Mastered via 10-Year PYQs\"?*\n  3. *What was the exact accuracy percentage on Sunday's full-length mock simulation?*\n\n### The 3-Subject Daily Rotation Principle\nStudying a single subject for 10 hours straight induces acute cognitive saturation (diminishing marginal returns):\n* **Morning Block (08:00 AM – 12:00 PM)**: *High Cognitive Load Subject* (Mathematics or Physics). Analytical problem-solving is sharpest when prefrontal neurotransmitters are fresh.\n* **Afternoon Block (02:00 PM – 05:00 PM)**: *Exam Shift Simulation Subject* (Timed full mock or intense numerical question sets matching your real exam shift).\n* **Evening / Night Block (06:30 PM – 09:30 PM)**: *Retention & Conceptual Subject* (Inorganic Chemistry, Biology, Indian Polity, or Modern History).\n* **Final 30 Minutes**: Review your Error Notebook and map out tomorrow's exact Pomodoro deliverables before going to sleep.\n"
+  }
 ];
