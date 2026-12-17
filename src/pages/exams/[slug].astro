@@ -4,7 +4,6 @@ import CountdownCard from '../../components/CountdownCard';
 import { EXAM_REGISTRY, toDirectoryExam } from '../../data/exams';
 import { siteConfig } from '../../config/site';
 import { getGoogleCalendarUrl } from '../../utils/calendar';
-import { getDetailedExamContent } from '../../utils/examContent';
 import { getExamJsonLd } from '../../utils/examSchema';
 import type { ExamRecord } from '../../types/exam';
 
@@ -20,11 +19,18 @@ interface Props {
 }
 
 const { exam } = Astro.props;
-const detailedContent = getDetailedExamContent(exam);
+const official = exam.dateStatus === 'official';
+const dateLabel = official ? 'Published date' : 'Planning estimate';
+const target = new Intl.DateTimeFormat('en-IN', {
+  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata',
+}).format(new Date(exam.dates.examDate));
+const description = official
+  ? `${exam.shortName} starts on ${target}. Check the schedule, countdown and updates from ${exam.conductingAuthority}.`
+  : `${exam.shortName} planning estimate for ${target}. This date is unconfirmed. Check ${exam.conductingAuthority} for updates.`;
 
 // Related exams lookup
 const relatedExams = EXAM_REGISTRY.filter((e) =>
-  exam.relatedExamIds.includes(e.id)
+  exam.relatedExamIds?.includes(e.id)
 );
 
 const breadcrumbs = [
@@ -35,31 +41,13 @@ const breadcrumbs = [
 
 const googleCalUrl = getGoogleCalendarUrl(exam, siteConfig.url);
 
-// JSON-LD structured data for Exam Page (Google Search Console compliant with Event, description, image, performer, offers)
-const examJsonLd = getExamJsonLd(exam, siteConfig.url);
-
-// Combine all FAQs for Rich Snippets
-const allFaqs = [...(exam.faqs || []), ...detailedContent.additionalFaqs];
-
-const faqJsonLd = allFaqs.length > 0 ? {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: allFaqs.map((faq) => ({
-    '@type': 'Question',
-    name: faq.question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: faq.answer,
-    },
-  })),
-} : null;
-
-const schemas = faqJsonLd ? [examJsonLd, faqJsonLd] : [examJsonLd];
+const allFaqs = exam.faqs ?? [];
+const schemas = [getExamJsonLd(exam, siteConfig.url)];
 ---
 
 <BaseLayout
-  title={`${exam.shortName} Countdown: Exam Date, Schedule & Timing | IndianTimers`}
-  description={`Accurate live countdown to ${exam.shortName} (${exam.dates.examDate}). Verified status: ${exam.dateStatus}. Official notification, session timings, and mock timers.`}
+  title={`${exam.shortName} ${official ? 'Exam Date' : 'Expected Date'} & Countdown | IndianTimers`}
+  description={description}
   canonicalUrl={`${siteConfig.url}/exams/${exam.slug}/`}
   breadcrumbs={breadcrumbs}
   schema={schemas}
@@ -81,12 +69,12 @@ const schemas = faqJsonLd ? [examJsonLd, faqJsonLd] : [examJsonLd];
       {exam.dateStatus === 'official' ? (
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black bg-[#D4FF4F] text-[#111406] shadow-xs">
           <span class="w-2 h-2 rounded-full bg-[#111406] animate-pulse"></span>
-          Official Confirmed Schedule
+          Published schedule
         </span>
       ) : exam.dateStatus === 'tentative' ? (
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900 dark:bg-amber-950/80 dark:text-amber-300 border border-amber-300/40">
           <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-          Tentative Official Calendar Schedule
+          Tentative date
         </span>
       ) : (
         <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
@@ -105,6 +93,11 @@ const schemas = faqJsonLd ? [examJsonLd, faqJsonLd] : [examJsonLd];
 
     <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
       {exam.shortDescription}
+    </p>
+    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+      <strong>{dateLabel} · <time datetime={exam.dates.examDate}>{target}</time></strong>
+      {official ? ' Check your admit card for your assigned date and shift.' : ' This target is unconfirmed. Check the latest notice before making travel or application plans.'}
+      {' '}<a class="underline underline-offset-2" href={exam.officialSourceUrl}>Check the authority website ↗</a>
     </p>
   </div>
 
@@ -173,7 +166,7 @@ const schemas = faqJsonLd ? [examJsonLd, faqJsonLd] : [examJsonLd];
             <svg class="w-3.5 h-3.5 text-[#D4FF4F] dark:text-[#18181B]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
               <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
             </svg>
-            Add to Google Calendar
+            {official ? 'Save date' : 'Save tentative date'} to Google Calendar
           </a>
 
           <button
@@ -189,229 +182,35 @@ const schemas = faqJsonLd ? [examJsonLd, faqJsonLd] : [examJsonLd];
         </div>
 
         <div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
-          <span>Verified on: <strong class="text-slate-800 dark:text-slate-200">{exam.lastVerified}</strong></span>
+          <span>Record updated: <strong class="text-slate-800 dark:text-slate-200">{exam.lastVerified}</strong></span>
         </div>
       </div>
 
-      {/* Official Notification & Audit Provenance Box */}
-      <div class="p-6 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs text-xs">
-        <div class="flex items-center gap-2 mb-2">
-          <span class="w-2 h-2 rounded-full bg-[#D4FF4F]"></span>
-          <h3 class="font-bold text-sm text-slate-900 dark:text-white">
-            Official Circular Citation & Provenance
-          </h3>
-        </div>
-        <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
-          This examination schedule is published pursuant to: <strong class="text-slate-900 dark:text-white">"{exam.sourceNotificationTitle}"</strong> issued by {exam.conductingAuthority}.
-        </p>
-        <div class="flex flex-wrap items-center gap-3 pt-3 border-t border-black/[0.05] dark:border-white/[0.05]">
-          <a
-            href={exam.officialSourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn-ghost btn-sm text-xs font-bold"
-          >
-            Open Official Circular Portal ↗
+      <section class="p-6 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs text-sm">
+        <h2 class="font-bold text-lg mb-3">{exam.shortName} schedule and preparation</h2>
+        {exam.detailedOverview && <p class="leading-relaxed mb-4">{exam.detailedOverview}</p>}
+        {exam.preparationTips?.length && (
+          <ul class="space-y-2 list-disc pl-5 mb-5 leading-relaxed">
+            {exam.preparationTips.map((tip) => <li>{tip}</li>)}
+          </ul>
+        )}
+        <div class="border-t border-black/10 dark:border-white/10 pt-4 space-y-2">
+          <h3 class="font-bold">Where to check for changes</h3>
+          <a class="block underline underline-offset-4" href={exam.officialSourceUrl}>
+            {official && exam.officialSourceUrl.endsWith('.pdf')
+              ? exam.sourceNotificationTitle : exam.conductingAuthority} ↗
           </a>
-          <a
-            href={exam.officialWebsite}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn-ghost btn-sm text-xs font-semibold text-slate-600 dark:text-slate-300"
-          >
-            Conducting Authority Portal ↗
-          </a>
+          {exam.officialWebsite !== exam.officialSourceUrl && (
+            <a class="block underline underline-offset-4" href={exam.officialWebsite}>
+              {new URL(exam.officialWebsite).hostname} ↗
+            </a>
+          )}
+          {['nda-1-2027', 'cds-1-2027'].includes(exam.id) && (
+            <a class="block underline underline-offset-4" href="https://www.upsc.gov.in/exam-notification/">UPSC notices and application deadlines ↗</a>
+          )}
+          {!official && <p class="text-xs">The source link is for checking updates. It does not confirm the date on this timer.</p>}
         </div>
-      </div>
-
-      {/* 1. In-Depth About & Overview */}
-      <div class="p-6 sm:p-8 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
-        <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mb-3 font-display">
-          About {exam.name}
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
-          {exam.detailedOverview}
-        </p>
-        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Administered annually by {exam.conductingAuthority}, this examination serves as a critical national gateway for students seeking admission and career appointment across premier Indian institutions. Maintaining an accurate, drift-free second-by-second countdown is essential for candidates to budget revision phases, track registration windows, and build circadian rhythm synchronization for their scheduled test shift.
-        </p>
-      </div>
-
-      {/* 2. Comprehensive Examination Pattern & Marking Scheme */}
-      <div class="p-6 sm:p-8 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
-        <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mb-4 font-display">
-          {exam.shortName} Examination Pattern & Marking Scheme
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-          Understanding the examination architecture and scoring blueprint enables candidates to avoid negative marking penalties, calibrate section-by-section time budgets, and maximize composite percentile ranks.
-        </p>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs mb-6">
-          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
-            <span class="text-slate-500 dark:text-slate-400 block mb-1">Testing Mode:</span>
-            <strong class="text-slate-900 dark:text-white">{detailedContent.pattern.mode}</strong>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
-            <span class="text-slate-500 dark:text-slate-400 block mb-1">Total Questions:</span>
-            <strong class="text-slate-900 dark:text-white">{detailedContent.pattern.totalQuestions}</strong>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
-            <span class="text-slate-500 dark:text-slate-400 block mb-1">Total Marks:</span>
-            <strong class="text-slate-900 dark:text-white">{detailedContent.pattern.totalMarks}</strong>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
-            <span class="text-slate-500 dark:text-slate-400 block mb-1">Official Test Duration:</span>
-            <strong class="text-slate-900 dark:text-white">{detailedContent.pattern.durationText}</strong>
-          </div>
-        </div>
-
-        <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/40 text-xs mb-6">
-          <h4 class="font-bold text-amber-900 dark:text-amber-300 mb-1">Scoring & Negative Marking Rules</h4>
-          <p class="text-amber-800 dark:text-amber-200 leading-relaxed">
-            {detailedContent.pattern.markingScheme}
-          </p>
-        </div>
-
-        <div class="space-y-2 text-xs text-slate-600 dark:text-slate-400">
-          <p>• <strong>Medium of Examination:</strong> {detailedContent.pattern.medium}</p>
-          <p>• <strong>Shift Timing Breakdown:</strong> {detailedContent.pattern.shifts}</p>
-        </div>
-      </div>
-
-      {/* 3. Subject Breakdown & High-Yield Topic Weightage */}
-      <div class="p-6 sm:p-8 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
-        <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mb-4 font-display">
-          Curriculum Breakdown & High-Yield Section Weightage
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-          Analyze historical question distribution and topic weightage to prioritize syllabus coverage effectively:
-        </p>
-
-        <div class="space-y-6">
-          {detailedContent.sections.map((sec) => (
-            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/80">
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                <h3 class="text-sm font-bold text-slate-900 dark:text-white">{sec.name}</h3>
-                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[#18181B] dark:bg-white text-white dark:text-[#111406]">
-                  {sec.weightage}
-                </span>
-              </div>
-              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
-                {sec.strategy}
-              </p>
-              <div class="text-xs">
-                <span class="font-bold text-slate-700 dark:text-slate-300 block mb-1">High-Frequency Topics:</span>
-                <div class="flex flex-wrap gap-1.5">
-                  {sec.keyTopics.map((topic) => (
-                    <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-[11px]">
-                      {topic}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* 4. Phase-by-Phase Preparation Timetable & Countdown Strategy */}
-      <div class="p-6 sm:p-8 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
-        <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mb-4 font-display">
-          Phase-by-Phase Countdown Strategy & Revision Timetable
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-          Structure your daily study routine into progressive milestones mapped against the countdown deadline:
-        </p>
-
-        <div class="space-y-6">
-          {detailedContent.phases.map((phase, idx) => (
-            <div class="border-l-2 border-[#18181B] dark:border-[#D4FF4F] pl-4 sm:pl-6 space-y-2">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="text-xs font-black uppercase tracking-wider text-slate-400">Stage 0{idx + 1}</span>
-                <span class="text-xs font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">{phase.timeframe}</span>
-              </div>
-              <h3 class="text-sm font-bold text-slate-900 dark:text-white">{phase.title}</h3>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">{phase.focus}</p>
-              <ul class="space-y-1 text-xs text-slate-600 dark:text-slate-300 list-disc list-inside pt-1">
-                {phase.deliverables.map((item) => (
-                  <li>{item}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* 5. Exam Day Center Guidelines & Code of Conduct */}
-      <div class="p-6 sm:p-8 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
-        <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mb-4 font-display">
-          Official Examination Day Code of Conduct & Guidelines
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-          Adhere strictly to official conducting authority instructions to prevent disqualification or reporting delays:
-        </p>
-
-        <div class="space-y-5 text-xs">
-          <div>
-            <h3 class="font-bold text-slate-900 dark:text-white mb-2">Mandatory Documents to Carry</h3>
-            <ul class="space-y-1.5 text-slate-600 dark:text-slate-300 list-disc list-inside">
-              {detailedContent.examDayGuidelines.mandatoryDocuments.map((doc) => (
-                <li>{doc}</li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="font-bold text-rose-600 dark:text-rose-400 mb-2">Strictly Prohibited Items</h3>
-            <ul class="space-y-1.5 text-slate-600 dark:text-slate-300 list-disc list-inside">
-              {detailedContent.examDayGuidelines.prohibitedItems.map((item) => (
-                <li>{item}</li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="font-bold text-slate-900 dark:text-white mb-2">Prescribed Dress Code Advisory</h3>
-            <ul class="space-y-1.5 text-slate-600 dark:text-slate-300 list-disc list-inside">
-              {detailedContent.examDayGuidelines.dressCode.map((rule) => (
-                <li>{rule}</li>
-              ))}
-            </ul>
-          </div>
-
-          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
-            <strong class="text-slate-900 dark:text-white block mb-1">Center Entry & Reporting Protocol:</strong>
-            <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
-              {detailedContent.examDayGuidelines.reportingProtocol}
-            </p>
-          </div>
-        </div>
-      </div>
-
-      {/* 6. Eligibility & Admit Card Protocols */}
-      <div class="p-6 sm:p-8 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
-        <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mb-4 font-display">
-          Eligibility Standards & Admit Card Verification
-        </h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs">
-          <div>
-            <h3 class="font-bold text-slate-900 dark:text-white mb-3">Eligibility & Qualifying Criteria</h3>
-            <ul class="space-y-2 text-slate-600 dark:text-slate-300 list-disc list-inside">
-              {detailedContent.eligibilitySummary.map((elig) => (
-                <li>{elig}</li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h3 class="font-bold text-slate-900 dark:text-white mb-3">Admit Card Protocol</h3>
-            <ul class="space-y-2 text-slate-600 dark:text-slate-300 list-disc list-inside">
-              {detailedContent.admitCardProtocol.map((rule) => (
-                <li>{rule}</li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </div>
+      </section>
     </div>
 
     {/* Right Sidebar: Timeline Milestones + Study Tools */}
@@ -419,47 +218,47 @@ const schemas = faqJsonLd ? [examJsonLd, faqJsonLd] : [examJsonLd];
       {/* Important Dates Table */}
       <div class="p-6 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
         <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4 pb-2 border-b border-black/[0.05] dark:border-white/[0.05]">
-          Critical Schedule Milestones
+          {official ? 'Schedule' : 'Estimated target'}
         </h3>
 
         <div class="space-y-3 text-xs">
           <div class="flex items-center justify-between py-1">
-            <span class="text-slate-500 dark:text-slate-400">Exam Date:</span>
+            <span class="text-slate-500 dark:text-slate-400">{official ? 'Exam date' : 'Target date'}</span>
             <span class="font-bold text-slate-900 dark:text-white">{exam.dates.examDate}</span>
           </div>
-          {exam.dates.examEndDate && (
+          {official && exam.dates.examEndDate && (
             <div class="flex items-center justify-between py-1">
-              <span class="text-slate-500 dark:text-slate-400">Concluding Date:</span>
+              <span class="text-slate-500 dark:text-slate-400">Last listed date</span>
               <span class="font-bold text-slate-900 dark:text-white">{exam.dates.examEndDate}</span>
             </div>
           )}
-          {exam.startTime && (
+          {official && exam.startTime && (
             <div class="flex items-center justify-between py-1">
-              <span class="text-slate-500 dark:text-slate-400">Session Timing:</span>
+              <span class="text-slate-500 dark:text-slate-400">Timer window (IST)</span>
               <span class="font-semibold text-slate-800 dark:text-slate-200">
                 {exam.startTime} - {exam.endTime || 'Closing'} IST
               </span>
             </div>
           )}
-          {exam.dates.registrationStart && (
+          {official && exam.dates.registrationStart && (
             <div class="flex items-center justify-between py-1">
               <span class="text-slate-500 dark:text-slate-400">Registration Opens:</span>
               <span class="font-medium text-slate-700 dark:text-slate-300">{exam.dates.registrationStart}</span>
             </div>
           )}
-          {exam.dates.registrationEnd && (
+          {official && exam.dates.registrationEnd && (
             <div class="flex items-center justify-between py-1">
-              <span class="text-slate-500 dark:text-slate-400">Registration Closes:</span>
+              <span class="text-slate-500 dark:text-slate-400">{exam.id.startsWith('jee-main-') ? 'Regular deadline' : 'Registration closes'}</span>
               <span class="font-medium text-slate-700 dark:text-slate-300">{exam.dates.registrationEnd}</span>
             </div>
           )}
-          {exam.dates.admitCardRelease && (
+          {official && exam.dates.admitCardRelease && (
             <div class="flex items-center justify-between py-1">
               <span class="text-slate-500 dark:text-slate-400">Admit Card:</span>
               <span class="font-medium text-slate-700 dark:text-slate-300">{exam.dates.admitCardRelease}</span>
             </div>
           )}
-          {exam.dates.resultDate && (
+          {official && exam.dates.resultDate && (
             <div class="flex items-center justify-between py-1">
               <span class="text-slate-500 dark:text-slate-400">Expected Result:</span>
               <span class="font-medium text-slate-700 dark:text-slate-300">{exam.dates.resultDate}</span>
@@ -486,7 +285,7 @@ const schemas = faqJsonLd ? [examJsonLd, faqJsonLd] : [examJsonLd];
               Mock Test Pacing Simulator →
             </span>
             <span class="text-[11px] text-slate-500 dark:text-slate-400">
-              Run official {exam.durationMinutes || 180} minute test simulation with time-per-question timer.
+              Choose a duration and practise pacing each question.
             </span>
           </a>
 
@@ -517,7 +316,7 @@ const schemas = faqJsonLd ? [examJsonLd, faqJsonLd] : [examJsonLd];
                   href={`/exams/${re.slug}/`}
                   class="text-slate-700 dark:text-slate-300 hover:text-black dark:hover:text-[#D4FF4F] font-medium block"
                 >
-                  {re.shortName} <span class="text-slate-400">({re.dates.examDate})</span>
+                  {re.shortName} <span class="text-slate-400">({re.dateStatus === 'official' ? '' : 'est. '}{re.dates.examDate})</span>
                 </a>
               </li>
             ))}

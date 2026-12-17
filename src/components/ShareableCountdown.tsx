@@ -54,7 +54,7 @@ export default function ShareableCountdown() {
         setTime(found.startTime || '14:00');
         setTimezone(found.timezone || 'Asia/Kolkata');
         setCategory(found.category.replace(/-/g, ' '));
-        setIsOfficial(found.dateStatus === 'official' || found.dateStatus === 'tentative');
+        setIsOfficial(found.dateStatus === 'official');
         setOfficialExam(found);
         setParamsLoaded(true);
         return;
@@ -89,7 +89,7 @@ export default function ShareableCountdown() {
     setTime(defaultExam.startTime || '14:00');
     setTimezone(defaultExam.timezone);
     setCategory(defaultExam.category.replace(/-/g, ' '));
-    setIsOfficial(true);
+    setIsOfficial(defaultExam.dateStatus === 'official');
     setOfficialExam(defaultExam);
     setParamsLoaded(true);
   }, []);
@@ -185,7 +185,7 @@ export default function ShareableCountdown() {
             </span>
           ) : (
             <span className="px-3 py-1 rounded-full text-xs font-bold bg-purple-100 text-purple-900 dark:bg-purple-950/60 dark:text-purple-300">
-              Personal / Custom Target
+              {officialExam ? 'Planning estimate' : 'Personal / Custom Target'}
             </span>
           )}
         </div>
@@ -298,11 +298,11 @@ export default function ShareableCountdown() {
         <div>
           {isOfficial ? (
             <p>
-              This is a verified national examination schedule benchmark. Official notifications and circulars are validated against authentic conducting authorities before publication.
+              Check your individual date and reporting time with the examination authority.
             </p>
           ) : (
             <p>
-              <strong>Notice:</strong> This is a custom target created by a user for personal study tracking. It is not an officially gazetted government examination notification.
+              {officialExam ? 'This date is an estimate. Check the authority website for confirmation.' : 'This is a personal study target.'}
             </p>
           )}
         </div>

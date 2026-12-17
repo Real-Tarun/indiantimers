@@ -108,7 +108,7 @@ export default function ExamDirectory({ initialExams, initialCategory = 'all' }:
             >
               <option value="all">All Statuses</option>
               <option value="official">Official Confirmed</option>
-              <option value="tentative">Tentative (Calendar)</option>
+              <option value="tentative">Tentative (estimate)</option>
               <option value="not_announced">Date Not Announced</option>
             </select>
 
@@ -160,7 +160,7 @@ export default function ExamDirectory({ initialExams, initialCategory = 'all' }:
       {/* Results Header */}
       <div className="flex items-center justify-between mb-5">
         <p className="text-xs font-bold text-slate-500 dark:text-slate-400">
-          Showing <span className="text-slate-900 dark:text-white font-extrabold">{filteredExams.length}</span> verified examination countdowns
+          Showing <span className="text-slate-900 dark:text-white font-extrabold">{filteredExams.length}</span> exam countdowns
         </p>
       </div>
 

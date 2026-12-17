@@ -4,31 +4,24 @@ import type { ExamRecord } from '../types/exam';
  * Formats date as YYYYMMDDTHHmmssZ for ICS
  */
 function toICSDateTime(dateStr: string, timeStr?: string): string {
-  const cleanDate = dateStr.replace(/-/g, '');
-  if (!timeStr) {
-    return `${cleanDate}T090000Z`;
-  }
-  const [h, m] = timeStr.split(':');
-  // convert IST approx to UTC for ICS standard
-  const istHour = parseInt(h, 10);
-  const istMin = parseInt(m, 10);
-  let totalMin = istHour * 60 + istMin - 330; // - 5h 30m
-  if (totalMin < 0) totalMin += 1440;
-  const utcHour = Math.floor(totalMin / 60).toString().padStart(2, '0');
-  const utcMin = (totalMin % 60).toString().padStart(2, '0');
+  const instant = new Date(`${dateStr}T${timeStr || '09:00'}:00+05:30`);
+  return instant.toISOString().slice(0, 19).replace(/[-:]/g, '') + 'Z';
+}
 
-  return `${cleanDate}T${utcHour}${utcMin}00Z`;
+// Save a reminder for the first sitting, never a continuous multi-day booking.
+function calendarEntry(exam: ExamRecord) {
+  const confirmed = exam.dateStatus === 'official';
+  const title = `${exam.shortName} Examination${confirmed ? '' : ' (tentative)'}`;
+  const start = toICSDateTime(exam.dates.examDate, exam.startTime);
+  const end = toICSDateTime(exam.dates.examDate, exam.endTime || '17:00');
+  return { title, start, end: end > start ? end : undefined, confirmed };
 }
 
 /**
  * Generates an RFC 5545 compliant .ics file content
  */
 export function generateICS(exam: ExamRecord, siteUrl: string): string {
-  const dtStart = toICSDateTime(exam.dates.examDate, exam.startTime);
-  const dtEnd = toICSDateTime(
-    exam.dates.examEndDate || exam.dates.examDate,
-    exam.endTime || exam.startTime ? '13:00' : '17:00'
-  );
+  const entry = calendarEntry(exam);
   const dtStamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
   const url = `${siteUrl}/exams/${exam.slug}/`;
 
@@ -36,8 +29,8 @@ export function generateICS(exam: ExamRecord, siteUrl: string): string {
     `Examination: ${exam.name}`,
     `Conducting Body: ${exam.conductingAuthority}`,
     `Date Status: ${exam.dateStatus.toUpperCase()}`,
-    `Official Notification: ${exam.officialSourceUrl}`,
-    `Verified Schedule: ${url}`,
+    `Authority link: ${exam.officialSourceUrl}`,
+    `Countdown: ${url}`,
   ].join('\\n');
 
   return [
@@ -49,12 +42,12 @@ export function generateICS(exam: ExamRecord, siteUrl: string): string {
     'BEGIN:VEVENT',
     `UID:indiantimers-${exam.id}@indiantimers.com`,
     `DTSTAMP:${dtStamp}`,
-    `DTSTART:${dtStart}`,
-    `DTEND:${dtEnd}`,
-    `SUMMARY:${exam.shortName} Examination`,
+    `DTSTART:${entry.start}`,
+    ...(entry.end ? [`DTEND:${entry.end}`] : []),
+    `SUMMARY:${entry.title}`,
     `DESCRIPTION:${description}`,
     `URL:${url}`,
-    'STATUS:CONFIRMED',
+    entry.confirmed ? 'STATUS:CONFIRMED' : 'STATUS:TENTATIVE',
     'END:VEVENT',
     'END:VCALENDAR',
   ].join('\r\n');
@@ -79,16 +72,12 @@ export function downloadICS(exam: ExamRecord, siteUrl: string) {
  * Builds Google Calendar web intent URL
  */
 export function getGoogleCalendarUrl(exam: ExamRecord, siteUrl: string): string {
-  const dtStart = toICSDateTime(exam.dates.examDate, exam.startTime);
-  const dtEnd = toICSDateTime(
-    exam.dates.examEndDate || exam.dates.examDate,
-    exam.endTime || '13:00'
-  );
-  const title = encodeURIComponent(`${exam.shortName} Examination`);
+  const entry = calendarEntry(exam);
+  const title = encodeURIComponent(entry.title);
   const details = encodeURIComponent(
-    `Examination: ${exam.name}\nStatus: ${exam.dateStatus}\nOfficial Portal: ${exam.officialWebsite}\nVerified on IndianTimers: ${siteUrl}/exams/${exam.slug}/`
+    `Examination: ${exam.name}\nStatus: ${exam.dateStatus}\nOfficial Portal: ${exam.officialWebsite}\nIndianTimers: ${siteUrl}/exams/${exam.slug}/`
   );
-  const datesParam = `${dtStart}/${dtEnd}`;
+  const datesParam = `${entry.start}/${entry.end ?? entry.start}`;
 
   return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${datesParam}&details=${details}&location=India`;
 }

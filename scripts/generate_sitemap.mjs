@@ -50,14 +50,15 @@ ${formatUrlBlock(`${siteUrl}/calendar/2027/`, calendarLastmod, 'weekly', '0.9')}
 ${formatUrlBlock(`${siteUrl}/my-exams/`, toolsLastmod, 'weekly', '0.9')}
 
   <!-- 2. Interactive Study & Focus Tools -->
+${formatUrlBlock(`${siteUrl}/tools/college-predictor/`, '2026-10-23', 'weekly', '0.8')}
 ${formatUrlBlock(`${siteUrl}/tools/marks-vs-percentile/`, '2026-10-23', 'daily', '0.95')}
 ${formatUrlBlock(`${siteUrl}/tools/age-eligibility-calculator/`, '2026-10-23', 'weekly', '0.9')}
 ${formatUrlBlock(`${siteUrl}/tools/mock-test-timer/`, toolsLastmod, 'weekly', '0.9')}
 ${formatUrlBlock(`${siteUrl}/tools/pomodoro-timer/`, toolsLastmod, 'weekly', '0.9')}
 ${formatUrlBlock(`${siteUrl}/tools/countdown/embed/`, toolsLastmod, 'weekly', '0.9')}
-${formatUrlBlock(`${siteUrl}/countdown/`, toolsLastmod, 'weekly', '0.85')}
+${formatUrlBlock(`${siteUrl}/countdown/`, '2026-12-17', 'weekly', '0.85')}
 ${formatUrlBlock(`${siteUrl}/tools/stopwatch/`, toolsLastmod, 'monthly', '0.8')}
-${formatUrlBlock(`${siteUrl}/tools/countdown/`, toolsLastmod, 'monthly', '0.8')}
+${formatUrlBlock(`${siteUrl}/tools/countdown/`, '2026-12-17', 'monthly', '0.8')}
 ${formatUrlBlock(`${siteUrl}/tools/study-timer/`, toolsLastmod, 'monthly', '0.8')}
 
   <!-- 3. Examination Category Hubs -->
@@ -73,7 +74,8 @@ ${formatUrlBlock(`${siteUrl}/exams/other-entrance-exams/`, getCategoryLastmod('o
 `;
 
 for (const exam of indexableExams) {
-  const lastmod = exam.lastVerified || latestExamDate;
+  // All detail pages changed when the category-level guides were replaced.
+  const lastmod = [exam.lastVerified || latestExamDate, '2026-12-17'].sort().at(-1);
   const changefreq = exam.isFeatured ? 'daily' : 'weekly';
   const priority = exam.isFeatured ? '0.85' : '0.75';
   xml += `${formatUrlBlock(`${siteUrl}/exams/${exam.slug}/`, lastmod, changefreq, priority)}\n`;
