@@ -3,354 +3,123 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import CountdownCard from '../../components/CountdownCard';
 import { EXAM_REGISTRY, toDirectoryExam } from '../../data/exams';
 import { siteConfig } from '../../config/site';
-import { getGoogleCalendarUrl } from '../../utils/calendar';
 import { getExamJsonLd } from '../../utils/examSchema';
 import type { ExamRecord } from '../../types/exam';
-
-export async function getStaticPaths() {
-  return EXAM_REGISTRY.map((exam) => ({
-    params: { slug: exam.slug },
-    props: { exam },
-  }));
+export function getStaticPaths() {
+  return EXAM_REGISTRY.map(exam => ({params:{slug:exam.slug},props:{exam}}));
 }
-
-interface Props {
-  exam: ExamRecord;
-}
-
-const { exam } = Astro.props;
-const official = exam.dateStatus === 'official';
-const dateLabel = official ? 'Published date' : 'Planning estimate';
-const target = new Intl.DateTimeFormat('en-IN', {
-  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata',
-}).format(new Date(exam.dates.examDate));
-const description = official
-  ? `${exam.shortName} starts on ${target}. Check the schedule, countdown and updates from ${exam.conductingAuthority}.`
-  : `${exam.shortName} planning estimate for ${target}. This date is unconfirmed. Check ${exam.conductingAuthority} for updates.`;
-
-// Related exams lookup
-const relatedExams = EXAM_REGISTRY.filter((e) =>
-  exam.relatedExamIds?.includes(e.id)
-);
-
-const breadcrumbs = [
-  { name: 'Home', url: '/' },
-  { name: 'Exams', url: '/exams/' },
-  { name: exam.shortName, url: `/exams/${exam.slug}/` },
-];
-
-const googleCalUrl = getGoogleCalendarUrl(exam, siteConfig.url);
-
-const allFaqs = exam.faqs ?? [];
-const schemas = [getExamJsonLd(exam, siteConfig.url)];
+interface Props { exam: ExamRecord }
+const {exam:e}=Astro.props;
+const cat=e.category;
+const [section,desk,plan]={
+ medical:['Medical','Course & eligibility','Clinical and science revision'],
+ engineering:['Engineering','Paper & application notes','Problem set'],
+ government:['Government','Recruitment notes','Prelims checklist'],
+ 'board-exams':['Board exams','Paper & shift notes','Subject planner'],
+ management:['Management','Admissions & fees','Mock review'],
+ law:['Law','Admission brief','Reading practice'],
+ 'other-entrance-exams':['Other entrances','Course notes','Practice studio']
+}[cat];
+const url=siteConfig.url+'/exams/'+e.slug+'/';
+const days=e.scheduleDays ?? [];
+const date=(v:string)=>new Date(v+'T00:00:00+05:30').toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',year:'numeric'});
+const links=[...new Set([e.officialSourceUrl,e.referenceUrl,e.officialWebsite].filter(Boolean))] as string[];
+const related=EXAM_REGISTRY.filter(x=>e.relatedExamIds?.includes(x.id)).slice(0,3);
+const status=e.dateStatus==='official'?'Published schedule':e.dateStatus==='tentative'?'Tentative · check for revisions':e.pendingLabel;
+const milestones=[['Applications open',e.dates.registrationStart],['Regular deadline',e.dates.registrationEnd],['Admit card',e.dates.admitCardRelease]].filter(x=>x[1]);
+const crumbs=[{name:'Home',url:'/'},{name:section,url:'/exams/'+cat+'/'},{name:e.shortName,url:'/exams/'+e.slug+'/'}];
 ---
-
-<BaseLayout
-  title={`${exam.shortName} ${official ? 'Exam Date' : 'Expected Date'} & Countdown | IndianTimers`}
-  description={description}
-  canonicalUrl={`${siteConfig.url}/exams/${exam.slug}/`}
-  breadcrumbs={breadcrumbs}
-  schema={schemas}
->
-  {/* Breadcrumb Bar */}
-  <nav class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-6 font-medium" aria-label="Breadcrumb">
-    <a href="/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Home</a>
-    <span>/</span>
-    <a href="/exams/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Exams</a>
-    <span>/</span>
-    <a href={`/exams/${exam.category}/`} class="hover:text-slate-900 dark:hover:text-white transition-colors capitalize">{exam.category.replace(/-/g, ' ')}</a>
-    <span>/</span>
-    <span class="text-slate-900 dark:text-white font-bold">{exam.shortName}</span>
-  </nav>
-
-  {/* Header Section */}
-  <div class="mb-8">
-    <div class="flex flex-wrap items-center gap-2.5 mb-3">
-      {exam.dateStatus === 'official' ? (
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black bg-[#D4FF4F] text-[#111406] shadow-xs">
-          <span class="w-2 h-2 rounded-full bg-[#111406] animate-pulse"></span>
-          Published schedule
-        </span>
-      ) : exam.dateStatus === 'tentative' ? (
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900 dark:bg-amber-950/80 dark:text-amber-300 border border-amber-300/40">
-          <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-          Tentative date
-        </span>
-      ) : (
-        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
-          Awaiting Official Notification
-        </span>
-      )}
-
-      <span class="text-xs text-slate-500 dark:text-slate-400">
-        Conducting Authority: <strong class="text-slate-800 dark:text-slate-200">{exam.conductingAuthority}</strong>
-      </span>
-    </div>
-
-    <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white leading-tight mb-3 tracking-tight font-display">
-      {exam.name}
-    </h1>
-
-    <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
-      {exam.shortDescription}
-    </p>
-    <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      <strong>{dateLabel} · <time datetime={exam.dates.examDate}>{target}</time></strong>
-      {official ? ' Check your admit card for your assigned date and shift.' : ' This target is unconfirmed. Check the latest notice before making travel or application plans.'}
-      {' '}<a class="underline underline-offset-2" href={exam.officialSourceUrl}>Check the authority website ↗</a>
-    </p>
+<BaseLayout title={e.shortName+' · '+(days.length?'Exam dates & countdown':'Schedule updates')+' | IndianTimers'} description={e.shortDescription} canonicalUrl={url} breadcrumbs={crumbs} schema={[getExamJsonLd(e,siteConfig.url)]}>
+<article class={'guide '+cat} data-guide={e.id} data-days={days.join(',')}>
+ <nav><a href="/exams/">All exams</a> / <a href={crumbs[1].url}>{section}</a> / {e.shortName}</nav>
+ <div class="mast">
+   <div><span class="eyebrow">{section} &nbsp; / &nbsp; {e.lastVerified}</span>
+   <h1>{e.shortName}</h1><p>{e.conductingAuthority}</p></div>
+   <div class="stamp"><b>{status}</b>{days.length>0 && <><strong id="next">{date(days[0])}</strong><small id="kind">{e.targetKind} · IST</small></>}</div>
+ </div>
+ <div class="gridpage">
+  <section class="lead box">
+   <h2>{e.sourceNotificationTitle}</h2><p>{e.shortDescription}</p>
+   {days.length>1 && <div class="days">{days.map(d=><time datetime={d}>{date(d)}</time>)}</div>}
+   {milestones.map(([label,d])=><div class="row"><span>{label}</span><b>{date(d!)}</b></div>)}
+   <h3>{desk}</h3><p>{e.detailedOverview}</p>
+  </section>
+  <div class="clock">
+   {days.length>0 && <CountdownCard client:load exam={toDirectoryExam(e)} showDetailsLink={false}/>}
+   <section class="box sources">
+    <h2>{days.length?'Schedule sources':'Where to check'}</h2>
+    {!days.length && <p>No verified upcoming exam day on file. Use the authority’s latest notice before booking travel.</p>}
+    {links.map(href=><a href={href} target="_blank" rel="noopener noreferrer">{href===e.officialWebsite?'Authority':'Reference'} · {new URL(href).hostname.replace('www.','')} ↗</a>)}
+    <small>Checked 18 Dec 2026 · Earlier cycles are for reference.</small>
+   </section>
   </div>
-
-  {/* Main Grid: Live Countdown Hero + Content Sections */}
-  <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
-    {/* Left 2 Cols: Main Content */}
-    <div class="lg:col-span-2 space-y-8">
-      {/* Live Countdown Hero Card */}
-      <CountdownCard client:load exam={toDirectoryExam(exam)} showDetailsLink={false} />
-
-      {/* Live Exam Alerts & Community Channels */}
-      <div class="p-4 sm:p-5 rounded-[22px] bg-gradient-to-r from-emerald-500/10 via-[#0088cc]/10 to-transparent border border-emerald-500/20 dark:border-[#0088cc]/30 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-        <div class="flex items-start sm:items-center gap-3.5">
-          <div class="w-10 h-10 rounded-2xl bg-[#18181B] dark:bg-white text-white dark:text-[#111406] flex items-center justify-center shrink-0 shadow-xs text-lg">
-            🔔
-          </div>
-          <div>
-            <div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 mb-1">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span>
-              Instant Official Alerts
-            </div>
-            <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white leading-snug">
-              Get {exam.shortName} Notifications &amp; Daily Countdowns
-            </h3>
-            <p class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
-              Instant NTA/conducting body circulars, morning motivation, and practice quizzes.
-            </p>
-          </div>
-        </div>
-
-        <div class="flex items-center gap-2.5 w-full md:w-auto shrink-0">
-          <a
-            href={siteConfig.links.whatsapp}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-community="whatsapp"
-            data-track-cta="exam_detail"
-            class="flex-1 md:flex-initial text-center px-4 py-2 rounded-full font-bold text-xs bg-emerald-600 hover:bg-emerald-700 text-white transition-all shadow-xs hover:scale-105 inline-flex items-center justify-center gap-1.5"
-          >
-            <span>WhatsApp</span>
-            <span>→</span>
-          </a>
-          <a
-            href={siteConfig.links.telegram}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-community="telegram"
-            data-track-cta="exam_detail"
-            class="flex-1 md:flex-initial text-center px-4 py-2 rounded-full font-bold text-xs bg-[#0088cc] hover:bg-[#0077b5] text-white transition-all shadow-xs hover:scale-105 inline-flex items-center justify-center gap-1.5"
-          >
-            <span>Telegram</span>
-            <span>→</span>
-          </a>
-        </div>
-      </div>
-
-      {/* Calendar Sync & Export Pill Row */}
-      <div class="p-5 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs flex flex-wrap items-center justify-between gap-3 text-xs">
-        <div class="flex flex-wrap items-center gap-2.5">
-          <a
-            href={googleCalUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="px-4 py-2 rounded-full font-bold bg-[#18181B] dark:bg-white text-white dark:text-[#111406] hover:bg-black dark:hover:bg-slate-100 transition-all inline-flex items-center gap-1.5 shadow-xs"
-          >
-            <svg class="w-3.5 h-3.5 text-[#D4FF4F] dark:text-[#18181B]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-            </svg>
-            {official ? 'Save date' : 'Save tentative date'} to Google Calendar
-          </a>
-
-          <button
-            type="button"
-            id="fullscreen-trigger-btn"
-            class="px-4 py-2 rounded-full font-bold bg-white dark:bg-slate-800 border border-black/[0.08] dark:border-white/[0.1] text-slate-800 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all inline-flex items-center gap-1.5 shadow-xs cursor-pointer"
-          >
-            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" />
-            </svg>
-            Full Screen Mode
-          </button>
-        </div>
-
-        <div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
-          <span>Record updated: <strong class="text-slate-800 dark:text-slate-200">{exam.lastVerified}</strong></span>
-        </div>
-      </div>
-
-      <section class="p-6 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs text-sm">
-        <h2 class="font-bold text-lg mb-3">{exam.shortName} schedule and preparation</h2>
-        {exam.detailedOverview && <p class="leading-relaxed mb-4">{exam.detailedOverview}</p>}
-        {exam.preparationTips?.length && (
-          <ul class="space-y-2 list-disc pl-5 mb-5 leading-relaxed">
-            {exam.preparationTips.map((tip) => <li>{tip}</li>)}
-          </ul>
-        )}
-        <div class="border-t border-black/10 dark:border-white/10 pt-4 space-y-2">
-          <h3 class="font-bold">Where to check for changes</h3>
-          <a class="block underline underline-offset-4" href={exam.officialSourceUrl}>
-            {official && exam.officialSourceUrl.endsWith('.pdf')
-              ? exam.sourceNotificationTitle : exam.conductingAuthority} ↗
-          </a>
-          {exam.officialWebsite !== exam.officialSourceUrl && (
-            <a class="block underline underline-offset-4" href={exam.officialWebsite}>
-              {new URL(exam.officialWebsite).hostname} ↗
-            </a>
-          )}
-          {['nda-1-2027', 'cds-1-2027'].includes(exam.id) && (
-            <a class="block underline underline-offset-4" href="https://www.upsc.gov.in/exam-notification/">UPSC notices and application deadlines ↗</a>
-          )}
-          {!official && <p class="text-xs">The source link is for checking updates. It does not confirm the date on this timer.</p>}
-        </div>
-      </section>
-    </div>
-
-    {/* Right Sidebar: Timeline Milestones + Study Tools */}
-    <div class="space-y-6">
-      {/* Important Dates Table */}
-      <div class="p-6 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
-        <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4 pb-2 border-b border-black/[0.05] dark:border-white/[0.05]">
-          {official ? 'Schedule' : 'Estimated target'}
-        </h3>
-
-        <div class="space-y-3 text-xs">
-          <div class="flex items-center justify-between py-1">
-            <span class="text-slate-500 dark:text-slate-400">{official ? 'Exam date' : 'Target date'}</span>
-            <span class="font-bold text-slate-900 dark:text-white">{exam.dates.examDate}</span>
-          </div>
-          {official && exam.dates.examEndDate && (
-            <div class="flex items-center justify-between py-1">
-              <span class="text-slate-500 dark:text-slate-400">Last listed date</span>
-              <span class="font-bold text-slate-900 dark:text-white">{exam.dates.examEndDate}</span>
-            </div>
-          )}
-          {official && exam.startTime && (
-            <div class="flex items-center justify-between py-1">
-              <span class="text-slate-500 dark:text-slate-400">Timer window (IST)</span>
-              <span class="font-semibold text-slate-800 dark:text-slate-200">
-                {exam.startTime} - {exam.endTime || 'Closing'} IST
-              </span>
-            </div>
-          )}
-          {official && exam.dates.registrationStart && (
-            <div class="flex items-center justify-between py-1">
-              <span class="text-slate-500 dark:text-slate-400">Registration Opens:</span>
-              <span class="font-medium text-slate-700 dark:text-slate-300">{exam.dates.registrationStart}</span>
-            </div>
-          )}
-          {official && exam.dates.registrationEnd && (
-            <div class="flex items-center justify-between py-1">
-              <span class="text-slate-500 dark:text-slate-400">{exam.id.startsWith('jee-main-') ? 'Regular deadline' : 'Registration closes'}</span>
-              <span class="font-medium text-slate-700 dark:text-slate-300">{exam.dates.registrationEnd}</span>
-            </div>
-          )}
-          {official && exam.dates.admitCardRelease && (
-            <div class="flex items-center justify-between py-1">
-              <span class="text-slate-500 dark:text-slate-400">Admit Card:</span>
-              <span class="font-medium text-slate-700 dark:text-slate-300">{exam.dates.admitCardRelease}</span>
-            </div>
-          )}
-          {official && exam.dates.resultDate && (
-            <div class="flex items-center justify-between py-1">
-              <span class="text-slate-500 dark:text-slate-400">Expected Result:</span>
-              <span class="font-medium text-slate-700 dark:text-slate-300">{exam.dates.resultDate}</span>
-            </div>
-          )}
-        </div>
-      </div>
-
-      {/* Relevant Focus Tools */}
-      <div class="p-6 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
-        <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-2">
-          Practice & Timing Tools
-        </h3>
-        <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">
-          Prepare under simulated examination conditions.
-        </p>
-
-        <div class="space-y-2.5">
-          <a
-            href="/tools/mock-test-timer/"
-            class="block p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 hover:bg-[#D4FF4F]/15 dark:hover:bg-[#D4FF4F]/10 border border-slate-200/80 dark:border-slate-700/80 transition-all group"
-          >
-            <span class="text-xs font-bold text-slate-900 dark:text-white block group-hover:text-black dark:group-hover:text-[#D4FF4F]">
-              Mock Test Pacing Simulator →
-            </span>
-            <span class="text-[11px] text-slate-500 dark:text-slate-400">
-              Choose a duration and practise pacing each question.
-            </span>
-          </a>
-
-          <a
-            href="/tools/pomodoro-timer/"
-            class="block p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 hover:bg-[#D4FF4F]/15 dark:hover:bg-[#D4FF4F]/10 border border-slate-200/80 dark:border-slate-700/80 transition-all group"
-          >
-            <span class="text-xs font-bold text-slate-900 dark:text-white block group-hover:text-black dark:group-hover:text-[#D4FF4F]">
-              50/10 Pomodoro Study Interval →
-            </span>
-            <span class="text-[11px] text-slate-500 dark:text-slate-400">
-              Structured daily focus cycles with wake lock.
-            </span>
-          </a>
-        </div>
-      </div>
-
-      {/* Related Examinations */}
-      {relatedExams.length > 0 && (
-        <div class="p-6 rounded-[22px] bg-white dark:bg-[#171923] border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
-          <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-3">
-            Related Examinations
-          </h3>
-          <ul class="space-y-2 text-xs">
-            {relatedExams.map((re) => (
-              <li>
-                <a
-                  href={`/exams/${re.slug}/`}
-                  class="text-slate-700 dark:text-slate-300 hover:text-black dark:hover:text-[#D4FF4F] font-medium block"
-                >
-                  {re.shortName} <span class="text-slate-400">({re.dateStatus === 'official' ? '' : 'est. '}{re.dates.examDate})</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-    </div>
-  </div>
-
-  {/* Real Questions & Answers FAQ Section */}
-  {allFaqs.length > 0 && (
-    <section class="max-w-4xl mb-12">
-      <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mb-6 font-display">
-        {exam.shortName} Frequently Asked Questions
-      </h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {allFaqs.map((faq) => (
-          <div class="p-5 rounded-[22px] border border-black/[0.06] dark:border-white/[0.08] bg-white dark:bg-[#171923] shadow-xs">
-            <h3 class="text-xs font-bold text-slate-900 dark:text-white mb-2 leading-snug">
-              {faq.question}
-            </h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              {faq.answer}
-            </p>
-          </div>
-        ))}
-      </div>
-    </section>
-  )}
-
-  <script>
-    document.getElementById('fullscreen-trigger-btn')?.addEventListener('click', () => {
-      const trigger = document.querySelector<HTMLButtonElement>('[aria-label="Enter full screen countdown"]');
-      trigger?.click();
-    });
-  </script>
+  <section class="plan box">
+   <div class="row"><h2>{plan}</h2><b id="score">0 / 3</b></div>
+   <progress value="0" max="3" aria-label="Completed practice tasks"></progress>
+   {e.preparationTips?.map(t=><label class="task"><input type="checkbox"/><span>{t}</span></label>)}
+   <div class="target"><label>{cat==='board-exams'?'My paper date':'My practice target'} <input type="date" id="goal"/></label><output id="left" aria-live="polite"></output></div>
+   <small>Personal plan · saved on this device</small>
+   <a href="/tools/mock-test-timer/">Start timed practice →</a>
+  </section>
+  <section class="qa box">
+   {e.faqs?.map(x=><><h2>{x.question}</h2><p>{x.answer}</p></>)}
+   <div class="days">{related.map(x=><a href={'/exams/'+x.slug+'/'}>{x.shortName} →</a>)}</div>
+   <a href={crumbs[1].url}>Browse {section.toLowerCase()} exams →</a>
+  </section>
+ </div>
+</article>
 </BaseLayout>
+<script>
+const guide=document.querySelector<HTMLElement>('[data-guide]')!;
+const checks=Array.from(guide.querySelectorAll<HTMLInputElement>('.task input'));
+const goal=guide.querySelector<HTMLInputElement>('#goal')!;
+const key='it-plan:'+guide.dataset.guide;
+const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Kolkata'}).format(new Date());
+const dates=guide.dataset.days?.split(',').filter(Boolean) || [];
+const next=dates.find(d=>d>=today);
+if(dates.length && next!==dates[0]){
+ document.getElementById('next')!.textContent=next?new Date(next).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',year:'numeric'}):'Check for updates';
+ document.getElementById('kind')!.textContent=next?'Next listed date · IST':'Listed start dates have passed';
+}
+try{
+ const saved=JSON.parse(localStorage.getItem(key)||'{}');
+ goal.value=saved.goal||'';
+ checks.forEach(c=>c.checked=!!saved.tasks?.includes(c.parentElement?.textContent));
+}catch{}
+function update(save=false){
+ const tasks=checks.filter(c=>c.checked).map(c=>c.parentElement?.textContent);
+ guide.querySelector('progress')!.value=tasks.length;
+ guide.querySelector('#score')!.textContent=tasks.length+' / '+checks.length;
+ const remaining=(Date.parse(goal.value)-Date.parse(today))/86400000;
+ guide.querySelector('output')!.textContent=!goal.value?'':remaining<0?'Target passed':remaining===0?'Today':remaining+' days left';
+ if(save)try{localStorage.setItem(key,JSON.stringify({goal:goal.value,tasks}));}catch{}
+}
+guide.addEventListener('change',()=>update(true));update();
+</script>
+<style>
+.guide{--ink:#193b67;--pop:#c9eeff;--areas:"lead clock" "plan clock" "qa clock";--radius:18px;max-width:1150px;margin:auto}
+nav{font-size:13px;margin:0 0 20px;opacity:.85}nav a:hover{text-decoration:underline}
+.mast,.row,.target{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mast{padding:clamp(22px,4vw,46px);background:var(--ink);color:white;border-radius:var(--radius);margin-bottom:20px;position:relative;isolation:isolate;overflow:hidden}
+.mast:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.15;background:repeating-linear-gradient(120deg,transparent 0 21px,var(--pop) 22px 23px);mask-image:linear-gradient(90deg,transparent 36%,black)}
+.mast>div:first-child{flex:1 1 340px}.eyebrow{letter-spacing:.16em;font-size:11px;font-weight:750;text-transform:uppercase;color:var(--pop)}
+h1{font-size:clamp(30px,4vw,52px);line-height:1.1;letter-spacing:-.04em;font-weight:800;margin:12px 0}
+.mast p{opacity:.88;font-size:14px}.stamp{padding:18px 24px;background:var(--pop);color:var(--ink);border-radius:calc(var(--radius)*.7);font-size:14px;max-width:100%}.stamp strong{display:block;font-size:27px;letter-spacing:-.03em}
+.gridpage{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(370px,1fr);grid-template-areas:var(--areas);align-items:start;gap:18px}
+.box{border-radius:var(--radius);border:1px solid #8792a33d;background:white;color:#172435;padding:clamp(18px,2.5vw,30px);min-width:0}
+:global(.dark) .box{background:#171923;color:#e3e9f3}
+.lead{grid-area:lead;border-top:5px solid var(--ink)}.clock{grid-area:clock;display:grid;gap:16px;min-width:0}.plan{grid-area:plan}.qa{grid-area:qa}
+h2{font-size:21px;line-height:1.3;font-weight:780;letter-spacing:-.025em}h3{margin-top:22px;font-size:17px;font-weight:750}
+.box p{font-size:16px;line-height:1.72;margin:10px 0;opacity:.9}.box a{display:block;width:fit-content;font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere;margin:14px 0}
+small{display:block;opacity:.78;font-size:12px;margin-top:8px}.days{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.days a{margin:0 12px 0 0}time{background:var(--pop);color:var(--ink);padding:7px 11px;border-radius:6px;font-size:13px;font-weight:700}.row{padding:7px 0;font-size:14px}
+progress{width:100%;height:8px;accent-color:var(--ink)}.task{display:flex;gap:12px;align-items:center;cursor:pointer;padding:11px 0;border-bottom:1px solid #8895a737;font-size:15px}.task input{width:17px;height:17px;accent-color:var(--ink);flex:none}.task input:checked+span{text-decoration:line-through;opacity:.65}.target{font-weight:600;font-size:14px;margin:16px 0 0}.target input{border:1px solid #8792a36b;border-radius:6px;margin:4px;padding:6px;max-width:100%}
+.medical{--ink:#00574f;--pop:#a5f3dc;--areas:"lead clock" "qa clock" "plan plan";--radius:26px}
+.medical .mast:after{background:radial-gradient(circle,var(--pop) 2px,transparent 3px) 0 0/17px 17px}.medical .lead h2:before{content:"✚ ";color:#14a58b}
+.engineering{--radius:10px}.engineering .mast:after{background:linear-gradient(#fff5 1px,transparent 1px),linear-gradient(90deg,#fff5 1px,transparent 1px);background-size:22px 22px}.engineering time{font-family:monospace}
+.government{--ink:#26375b;--pop:#ffe5a3;--radius:6px;--areas:"lead clock" "qa clock" "plan plan"}.government .mast{border-bottom:6px solid #db9d34}.government h1,.law h1,.law h2{font-family:Georgia,serif;font-weight:600}
+.government .lead{border-top:0;border-left:5px solid #db9d34}.board-exams{--ink:#4a3488;--pop:#efe6ff;--areas:"plan clock" "lead clock" "qa qa"}.board-exams .plan{background-image:repeating-linear-gradient(transparent 0 36px,#8c7bb115 36px 37px)}.board-exams .stamp{border-top:8px solid #bc9dff}
+.law{--ink:#641d38;--pop:#ffdfd9;--areas:"lead lead" "qa clock" "plan clock";--radius:4px}.law .lead{border:0;border-left:4px solid #b75067}.law .lead p{font:18px/1.65 Georgia,serif}
+.management{--ink:#303024;--pop:#dbfc85;--areas:"clock lead" "clock plan" "qa qa"}.management .gridpage{grid-template-columns:minmax(380px,1fr) 1.5fr}.management .stamp{border-radius:32px}.management .mast:after{background:repeating-radial-gradient(circle at 85% 100%,transparent 0 22px,#fff 23px 24px)}
+.other-entrance-exams{--ink:#85351d;--pop:#ffdeb7;--areas:"lead clock" "plan qa";--radius:24px}.other-entrance-exams .mast{border-radius:36px 4px 36px 4px}.other-entrance-exams .stamp{transform:rotate(-2deg)}
+@media(max-width:840px){.guide .gridpage{display:flex;flex-direction:column}.gridpage>*{width:100%}.mast{gap:18px}.stamp{width:100%}.clock{order:1}.lead{order:2}.plan{order:3}.qa{order:4}.clock:has(.sources:only-child){order:3}.mast p{font-size:13px}.box p{font-size:15px}}
+</style>

@@ -12,6 +12,13 @@ function toICSDateTime(dateStr: string, timeStr?: string): string {
 function calendarEntry(exam: ExamRecord) {
   const confirmed = exam.dateStatus === 'official';
   const title = `${exam.shortName} Examination${confirmed ? '' : ' (tentative)'}`;
+  if (!exam.dates.examDate) throw new Error('Date pending');
+  if (!exam.startTime) {
+    const start = exam.dates.examDate.replace(/-/g, '');
+    const tomorrow = new Date(Date.parse(exam.dates.examDate) + 86400000);
+    const end = tomorrow.toISOString().slice(0, 10).replace(/-/g, '');
+    return { title, start, end, confirmed };
+  }
   const start = toICSDateTime(exam.dates.examDate, exam.startTime);
   const end = toICSDateTime(exam.dates.examDate, exam.endTime || '17:00');
   return { title, start, end: end > start ? end : undefined, confirmed };
@@ -42,8 +49,8 @@ export function generateICS(exam: ExamRecord, siteUrl: string): string {
     'BEGIN:VEVENT',
     `UID:indiantimers-${exam.id}@indiantimers.com`,
     `DTSTAMP:${dtStamp}`,
-    `DTSTART:${entry.start}`,
-    ...(entry.end ? [`DTEND:${entry.end}`] : []),
+    `DTSTART${exam.startTime ? '' : ';VALUE=DATE'}:${entry.start}`,
+    ...(entry.end ? [`DTEND${exam.startTime ? '' : ';VALUE=DATE'}:${entry.end}`] : []),
     `SUMMARY:${entry.title}`,
     `DESCRIPTION:${description}`,
     `URL:${url}`,

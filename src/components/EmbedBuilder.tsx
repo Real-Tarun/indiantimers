@@ -4,10 +4,10 @@ import { siteConfig } from '../config/site';
 import { Copy, Check, Code2, Sliders, ExternalLink, Sparkles } from 'lucide-react';
 
 export default function EmbedBuilder() {
-  const [selectedExamId, setSelectedExamId] = useState<string>('neet-ug-2027');
-  const [customTitle, setCustomTitle] = useState('NEET UG 2027');
-  const [customDate, setCustomDate] = useState('2027-05-02');
-  const [customTime, setCustomTime] = useState('14:00');
+  const [selectedExamId, setSelectedExamId] = useState<string>('jee-main-2027-session-1');
+  const [customTitle, setCustomTitle] = useState('JEE Main 2027 Session 1');
+  const [customDate, setCustomDate] = useState('2027-01-20');
+  const [customTime, setCustomTime] = useState('00:00');
   const [theme, setTheme] = useState<'light' | 'dark' | 'auto'>('auto');
   const [layout, setLayout] = useState<'large' | 'compact'>('large');
   const [showLabels, setShowLabels] = useState(true);
@@ -25,7 +25,7 @@ export default function EmbedBuilder() {
       if (found) {
         setCustomTitle(found.name);
         setCustomDate(found.dates.examDate);
-        setCustomTime(found.startTime || '14:00');
+        setCustomTime(found.startTime || '00:00');
       }
     }
   };
@@ -86,7 +86,7 @@ export default function EmbedBuilder() {
             className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500"
           >
             <optgroup label="Verified Benchmark Exams">
-              {EXAM_REGISTRY.slice(0, 20).map((exam) => (
+              {EXAM_REGISTRY.filter(e => e.dates.examDate).map((exam) => (
                 <option key={exam.id} value={exam.id}>
                   {exam.name} ({exam.dates.examDate})
                 </option>

@@ -163,6 +163,7 @@ test('Admin Store & Publication Safeguards', async (t) => {
   });
 
   await t.test('rejects notice and logs audit action without modifying canonical date', () => {
+    const originalDate = EXAM_REGISTRY.find(e => e.id === 'cuet-ug-2027').dates.examDate;
     const dummyNotice = {
       id: 'test_reject_notice_1',
       sourceId: 'nta-portal',
@@ -171,7 +172,7 @@ test('Admin Store & Publication Safeguards', async (t) => {
       sourceUrl: 'https://exams.nta.ac.in',
       matchedExamId: 'cuet-ug-2027',
       matchedExamName: 'CUET UG 2027',
-      currentExamDate: '2027-05-17',
+      currentExamDate: originalDate,
       proposedExamDate: '2027-08-01',
       proposedDateStatus: 'tentative',
       detectedSnippet: 'Fake date',
@@ -185,6 +186,6 @@ test('Admin Store & Publication Safeguards', async (t) => {
     assert.strictEqual(rejected, true);
 
     const exam = EXAM_REGISTRY.find((e) => e.id === 'cuet-ug-2027');
-    assert.strictEqual(exam?.dates.examDate, '2027-05-17', 'Canonical exam date must not be changed on rejection');
+    assert.strictEqual(exam?.dates.examDate, originalDate, 'Canonical exam date must not be changed on rejection');
   });
 });

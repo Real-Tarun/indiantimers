@@ -49,7 +49,7 @@ export default function ExamDirectory({ initialExams, initialCategory = 'all' }:
         if (sortBy === 'name') {
           return a.shortName.localeCompare(b.shortName);
         }
-        return new Date(a.dates.examDate).getTime() - new Date(b.dates.examDate).getTime();
+        return new Date(a.dates.examDate || '9999-12-31').getTime() - new Date(b.dates.examDate || '9999-12-31').getTime();
       });
   }, [initialExams, searchQuery, selectedCategory, selectedStatus, sortBy]);
 

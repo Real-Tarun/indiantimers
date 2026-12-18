@@ -215,7 +215,7 @@ const collectionSchema = {
         {EXAM_REGISTRY.map((e) => (
           <li>
             <a href={`/exams/${e.slug}/`} class="text-blue-600 dark:text-blue-400 hover:underline">
-              {e.shortName} ({e.dates.examDate})
+              {e.shortName} ({e.dates.examDate || e.pendingLabel || 'Date pending'})
             </a>
           </li>
         ))}

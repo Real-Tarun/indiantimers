@@ -59,6 +59,10 @@ export interface ExamRecord {
   relatedExamIds?: string[];
   faqs?: ExamFAQ[];
   verificationNotes?: string;
+  scheduleDays?: string[];
+  referenceUrl?: string;
+  pendingLabel?: string;
+  targetKind?: string;
 }
 
 export interface PersonalCountdownItem {

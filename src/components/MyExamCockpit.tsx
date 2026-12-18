@@ -118,10 +118,10 @@ export default function MyExamCockpit() {
       .filter((e): e is ExamRecord => Boolean(e));
 
     if (preferences.dashboardSort === 'date_asc') {
-      return [...list].sort((a, b) => new Date(a.dates.examDate).getTime() - new Date(b.dates.examDate).getTime());
+      return [...list].sort((a, b) => new Date(a.dates.examDate || '9999-12-31').getTime() - new Date(b.dates.examDate || '9999-12-31').getTime());
     }
     if (preferences.dashboardSort === 'date_desc') {
-      return [...list].sort((a, b) => new Date(b.dates.examDate).getTime() - new Date(a.dates.examDate).getTime());
+      return [...list].sort((a, b) => new Date(b.dates.examDate || '9999-12-31').getTime() - new Date(a.dates.examDate || '9999-12-31').getTime());
     }
     if (preferences.dashboardSort === 'name') {
       return [...list].sort((a, b) => a.name.localeCompare(b.name));
@@ -382,7 +382,7 @@ export default function MyExamCockpit() {
                         </span>
                       </div>
                       <p className="text-[11px] text-slate-500 dark:text-slate-400 truncate mt-0.5">
-                        {exam.conductingAuthority} · Date: <strong>{exam.dates.examDate}</strong>
+                        {exam.conductingAuthority} · Date: <strong>{exam.dates.examDate || exam.pendingLabel || 'Date pending'}</strong>
                       </p>
                     </div>
 
@@ -591,12 +591,12 @@ export default function MyExamCockpit() {
                             </span>
                           ) : (
                             <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-amber-100 text-amber-900 dark:bg-amber-950/80 dark:text-amber-300">
-                              Tentative
+                              {exam.dateStatus === 'tentative' ? 'Tentative' : 'Pending'}
                             </span>
                           )}
                         </div>
                         <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                          {exam.conductingAuthority} · Date: <strong>{exam.dates.examDate}</strong>
+                          {exam.conductingAuthority} · Date: <strong>{exam.dates.examDate || exam.pendingLabel || 'Date pending'}</strong>
                           {exam.startTime && ` · ${exam.startTime} IST`}
                         </p>
                       </div>
@@ -606,7 +606,7 @@ export default function MyExamCockpit() {
                       {/* Days Remaining Pill */}
                       <div className="text-right">
                         <span className="font-mono-digits font-black text-xl text-slate-900 dark:text-white block leading-none">
-                          {cd.isPast ? 'Past' : `${cd.days}d ${cd.hours}h`}
+                          {!exam.dates.examDate ? 'TBA' : cd.isPast ? 'Past' : `${cd.days}d ${cd.hours}h`}
                         </span>
                         <span className="text-[10px] text-slate-400 uppercase font-semibold">Remaining</span>
                       </div>

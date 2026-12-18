@@ -66,7 +66,7 @@ export function calculateCountdown(
 
   const statusLabels: Record<DateStatus, string> = {
     official: 'Official Confirmed',
-    tentative: 'Tentative (Official Calendar)',
+    tentative: 'Tentative',
     expected: 'Expected Schedule',
     not_announced: 'Date Not Announced',
     postponed: 'Officially Postponed',
@@ -79,7 +79,7 @@ export function calculateCountdown(
   try {
     const d = new Date(dateStr);
     formattedDate = d.toLocaleDateString('en-IN', {
-      day: 'numeric',
+      timeZone: 'Asia/Kolkata', day: 'numeric',
       month: 'short',
       year: 'numeric',
     });
@@ -98,7 +98,7 @@ export function calculateCountdown(
       isToday: false,
       hasExactTime: Boolean(timeStr),
       status,
-      formattedTargetDate: formattedDate,
+      formattedTargetDate: dateStr ? formattedDate : 'Date pending',
       statusLabel: statusLabels[status] || 'Unknown',
     };
   }
@@ -118,7 +118,7 @@ export function calculateCountdown(
       isToday: Math.abs(diffMs) < 24 * 60 * 60 * 1000,
       hasExactTime: Boolean(timeStr),
       status: status === 'official' || status === 'tentative' ? 'completed' : status,
-      formattedTargetDate: formattedDate,
+      formattedTargetDate: dateStr ? formattedDate : 'Date pending',
       statusLabel: 'Concluded',
     };
   }
@@ -138,7 +138,7 @@ export function calculateCountdown(
     isToday: days === 0,
     hasExactTime: Boolean(timeStr),
     status,
-    formattedTargetDate: formattedDate,
+    formattedTargetDate: dateStr ? formattedDate : 'Date pending',
     statusLabel: statusLabels[status] || 'Active',
   };
 }

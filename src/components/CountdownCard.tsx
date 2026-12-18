@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import type { ExamRecord } from '../types/exam';
-import { calculateCountdown, type CountdownResult } from '../utils/countdown';
+import { getTargetTimestamp, calculateCountdown, type CountdownResult } from '../utils/countdown';
 import { storageService } from '../utils/storage';
 import { downloadICS } from '../utils/calendar';
 import { siteConfig } from '../config/site';
@@ -87,7 +87,12 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
     };
     window.addEventListener('indiantimers:favorites-updated', handleFavChange);
 
-    const timer = setInterval(() => {
+    const tick = () => {
+      const upcoming = exam.scheduleDays?.find(d => (getTargetTimestamp(d, exam.startTime) ?? 0) > Date.now());
+      if (upcoming && upcoming > exam.dates.examDate) {
+        setExam(prev => ({ ...prev, dates: { ...prev.dates, examDate: upcoming } }));
+        return;
+      }
       const next = calculateCountdown(exam.dates.examDate, exam.startTime, exam.dateStatus, exam.timezone);
       setCountdown(next);
       if (next.seconds !== prevSecsRef.current) {
@@ -95,7 +100,9 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
         prevSecsRef.current = next.seconds;
         setTimeout(() => setSecFlash(false), 150);
       }
-    }, 1000);
+    };
+    tick();
+    const timer = setInterval(tick, 1000);
 
     return () => {
       clearInterval(timer);
@@ -159,7 +166,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
       try {
         await navigator.share({
           title: `${exam.shortName} Countdown | IndianTimers`,
-          text: `${countdown.days} days left for ${exam.shortName}`,
+          text: !exam.dates.examDate ? exam.shortName : `${countdown.days} days left for ${exam.shortName}`,
           url: shareUrl,
         });
         return;
@@ -235,6 +242,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
 
               <button
                 onClick={toggleFullscreen}
+                disabled={!showCountdown}
                 type="button"
                 className="w-8 h-8 rounded-full flex items-center justify-center bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition-colors"
                 title="Full Screen Countdown"
@@ -272,7 +280,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
               )}
             </h3>
             <p className="text-[12px] font-semibold text-slate-600 dark:text-slate-400 mt-1">
-              {countdown.formattedTargetDate}
+              {countdown.formattedTargetDate}{exam.dates.examDate && !exam.startTime ? ' · Start of day IST' : ''}
               {exam.startTime && ` · ${exam.startTime} IST`}
             </p>
           </div>
@@ -283,7 +291,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
               {/* Days */}
               <div className="digit-block">
                 <span className="font-mono-digits font-extrabold text-[1.8rem] sm:text-[2.2rem] text-slate-900 dark:text-white leading-none">
-                  {countdown.days}
+                  {mounted ? countdown.days : '–'}
                 </span>
                 <span className="digit-label mt-1 text-[10px] font-bold text-slate-400 dark:text-slate-500">Days</span>
               </div>
@@ -293,7 +301,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
               {/* Hours */}
               <div className="digit-block">
                 <span className="font-mono-digits font-extrabold text-[1.8rem] sm:text-[2.2rem] text-slate-900 dark:text-white leading-none">
-                  {countdown.hours.toString().padStart(2, '0')}
+                  {mounted ? countdown.hours.toString().padStart(2, '0') : '–'}
                 </span>
                 <span className="digit-label mt-1 text-[10px] font-bold text-slate-400 dark:text-slate-500">Hrs</span>
               </div>
@@ -303,7 +311,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
               {/* Minutes */}
               <div className="digit-block">
                 <span className="font-mono-digits font-extrabold text-[1.8rem] sm:text-[2.2rem] text-slate-900 dark:text-white leading-none">
-                  {countdown.minutes.toString().padStart(2, '0')}
+                  {mounted ? countdown.minutes.toString().padStart(2, '0') : '–'}
                 </span>
                 <span className="digit-label mt-1 text-[10px] font-bold text-slate-400 dark:text-slate-500">Min</span>
               </div>
@@ -314,7 +322,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
               <div className="digit-block">
                 <div className={`px-2.5 py-1.5 rounded-xl bg-[#D4FF4F] text-[#111406] shadow-xs flex flex-col items-center transition-transform ${secFlash ? 'scale-105' : 'scale-100'}`}>
                   <span className="font-mono-digits font-black text-[1.6rem] sm:text-[1.9rem] leading-none">
-                    {countdown.seconds.toString().padStart(2, '0')}
+                    {mounted ? countdown.seconds.toString().padStart(2, '0') : '–'}
                   </span>
                   <span className="text-[9px] font-black uppercase tracking-wider text-[#111406]/75 mt-0.5">Sec</span>
                 </div>
@@ -323,8 +331,8 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
           ) : (
             <div className="rounded-2xl p-4 text-center text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
               {countdown.isPast
-                ? '✓ This examination cycle has concluded'
-                : '⏳ Awaiting official notification from conducting authority'}
+                ? 'Listed start reached · check your timetable'
+                : exam.pendingLabel || 'Awaiting official notification'}
             </div>
           )}
 
@@ -350,6 +358,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
             <div className="flex items-center gap-2">
               <button
                 onClick={toggleFullscreen}
+                disabled={!showCountdown}
                 type="button"
                 className="text-[11px] font-bold text-slate-500 hover:text-slate-900 dark:hover:text-white flex items-center gap-1 transition-colors"
                 title="Fullscreen presentation"
@@ -408,6 +417,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
 
               <button
                 onClick={toggleFullscreen}
+                disabled={!showCountdown}
                 type="button"
                 className="px-4 py-2 rounded-full font-bold text-xs bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-all flex items-center gap-2 cursor-pointer shadow-xs"
                 title="Exit Fullscreen (Esc)"
@@ -429,7 +439,7 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
               {exam.name}
             </h2>
             <p className="text-sm sm:text-lg font-bold text-slate-600 dark:text-slate-300 mb-10">
-              Exam Date: <strong className="text-slate-900 dark:text-white">{countdown.formattedTargetDate}</strong>
+              Exam Date: <strong className="text-slate-900 dark:text-white">{countdown.formattedTargetDate}{exam.dates.examDate && !exam.startTime ? ' · Start of day IST' : ''}</strong>
               {exam.startTime && ` · ${exam.startTime} IST`}
             </p>
 
@@ -438,32 +448,32 @@ export default function CountdownCard({ exam: initialExam, compact = false, show
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-4xl mx-auto">
                 <div className="p-6 sm:p-8 rounded-[24px] bg-slate-50 dark:bg-slate-800/80 border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
                   <span className="font-mono-digits font-black text-5xl sm:text-7xl md:text-8xl text-slate-900 dark:text-white block leading-none">
-                    {countdown.days}
+                    {mounted ? countdown.days : '–'}
                   </span>
                   <span className="text-xs sm:text-sm uppercase font-bold tracking-widest text-slate-400 mt-3 block">Days Left</span>
                 </div>
                 <div className="p-6 sm:p-8 rounded-[24px] bg-slate-50 dark:bg-slate-800/80 border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
                   <span className="font-mono-digits font-black text-5xl sm:text-7xl md:text-8xl text-slate-900 dark:text-white block leading-none">
-                    {countdown.hours.toString().padStart(2, '0')}
+                    {mounted ? countdown.hours.toString().padStart(2, '0') : '–'}
                   </span>
                   <span className="text-xs sm:text-sm uppercase font-bold tracking-widest text-slate-400 mt-3 block">Hours</span>
                 </div>
                 <div className="p-6 sm:p-8 rounded-[24px] bg-slate-50 dark:bg-slate-800/80 border border-black/[0.06] dark:border-white/[0.08] shadow-xs">
                   <span className="font-mono-digits font-black text-5xl sm:text-7xl md:text-8xl text-slate-900 dark:text-white block leading-none">
-                    {countdown.minutes.toString().padStart(2, '0')}
+                    {mounted ? countdown.minutes.toString().padStart(2, '0') : '–'}
                   </span>
                   <span className="text-xs sm:text-sm uppercase font-bold tracking-widest text-slate-400 mt-3 block">Minutes</span>
                 </div>
                 <div className="p-6 sm:p-8 rounded-[24px] bg-[#D4FF4F] text-[#111406] shadow-md">
                   <span className="font-mono-digits font-black text-5xl sm:text-7xl md:text-8xl block leading-none">
-                    {countdown.seconds.toString().padStart(2, '0')}
+                    {mounted ? countdown.seconds.toString().padStart(2, '0') : '–'}
                   </span>
                   <span className="text-xs sm:text-sm uppercase font-extrabold tracking-widest text-[#111406]/80 mt-3 block">Seconds</span>
                 </div>
               </div>
             ) : (
               <div className="p-6 rounded-[24px] bg-slate-100 dark:bg-slate-800 text-sm font-bold text-slate-600 dark:text-slate-300 max-w-md mx-auto">
-                {countdown.isPast ? '✓ Examination Cycle Completed' : 'Awaiting Official Notification'}
+                {countdown.isPast ? 'Listed start reached' : 'Awaiting Official Notification'}
               </div>
             )}
           </div>

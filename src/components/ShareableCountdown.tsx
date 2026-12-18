@@ -22,7 +22,7 @@ export default function ShareableCountdown() {
   const [examId, setExamId] = useState<string | null>(null);
   const [title, setTitle] = useState('');
   const [date, setDate] = useState('');
-  const [time, setTime] = useState('14:00');
+  const [time, setTime] = useState('00:00');
   const [timezone, setTimezone] = useState('Asia/Kolkata');
   const [category, setCategory] = useState('Custom Countdown');
   const [notes, setNotes] = useState('');
@@ -51,7 +51,7 @@ export default function ShareableCountdown() {
         setExamId(found.id);
         setTitle(found.name);
         setDate(found.dates.examDate);
-        setTime(found.startTime || '14:00');
+        setTime(found.startTime || '00:00');
         setTimezone(found.timezone || 'Asia/Kolkata');
         setCategory(found.category.replace(/-/g, ' '));
         setIsOfficial(found.dateStatus === 'official');
@@ -72,7 +72,7 @@ export default function ShareableCountdown() {
       // Sanitize inputs (never execute or treat as HTML)
       setTitle((paramTitle || 'Shared Countdown').trim().slice(0, 100));
       setDate(paramDate.trim().slice(0, 20));
-      setTime((paramTime || '14:00').trim().slice(0, 8));
+      setTime((paramTime || '00:00').trim().slice(0, 8));
       setTimezone((paramTz || 'Asia/Kolkata').trim().slice(0, 50));
       setCategory((paramCat || 'Custom Goal').trim().slice(0, 40));
       setNotes((paramNotes || '').trim().slice(0, 500));
@@ -82,11 +82,11 @@ export default function ShareableCountdown() {
     }
 
     // If no params, default to NEET UG benchmark
-    const defaultExam = EXAM_REGISTRY[0];
+    const defaultExam = EXAM_REGISTRY.find(e => e.dates.examDate)!;
     setExamId(defaultExam.id);
     setTitle(defaultExam.name);
     setDate(defaultExam.dates.examDate);
-    setTime(defaultExam.startTime || '14:00');
+    setTime(defaultExam.startTime || '00:00');
     setTimezone(defaultExam.timezone);
     setCategory(defaultExam.category.replace(/-/g, ' '));
     setIsOfficial(defaultExam.dateStatus === 'official');
@@ -95,7 +95,7 @@ export default function ShareableCountdown() {
   }, []);
 
   const [countdown, setCountdown] = useState<CountdownResult>(() =>
-    calculateCountdown(date || '2027-05-02', time, isOfficial ? 'official' : 'tentative', timezone)
+    calculateCountdown(date, time, isOfficial ? 'official' : 'tentative', timezone)
   );
 
   useEffect(() => {
@@ -153,6 +153,7 @@ export default function ShareableCountdown() {
     );
   }
 
+  if (officialExam && !date) return <a href={`/exams/${officialExam.slug}/`}>{officialExam.shortName} · {officialExam.pendingLabel} →</a>;
   if (errorMsg) {
     return (
       <div className="max-w-xl mx-auto p-8 rounded-[24px] border border-red-200 dark:border-red-900/60 bg-red-50 dark:bg-red-950/20 text-center">

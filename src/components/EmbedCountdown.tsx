@@ -4,8 +4,8 @@ import { EXAM_REGISTRY } from '../data/exams';
 
 export default function EmbedCountdown() {
   const [title, setTitle] = useState('Exam Countdown');
-  const [date, setDate] = useState('2027-05-02');
-  const [time, setTime] = useState('14:00');
+  const [date, setDate] = useState('');
+  const [time, setTime] = useState('00:00');
   const [timezone, setTimezone] = useState('Asia/Kolkata');
   const [theme, setTheme] = useState<'light' | 'dark' | 'auto'>('auto');
   const [layout, setLayout] = useState<'large' | 'compact'>('large');
@@ -31,9 +31,10 @@ export default function EmbedCountdown() {
     if (paramExam) {
       const exam = EXAM_REGISTRY.find((e) => e.id === paramExam || e.slug === paramExam);
       if (exam) {
-        setTitle(exam.name);
+        if (!exam.dates.examDate) { setError('Date pending'); return; }
+        setTitle((exam.dateStatus === 'tentative' ? 'Tentative · ' : '') + exam.name);
         setDate(exam.dates.examDate);
-        setTime(exam.startTime || '14:00');
+        setTime(exam.startTime || '00:00');
         setTimezone(exam.timezone || 'Asia/Kolkata');
         setAuthority(exam.conductingAuthority);
       }

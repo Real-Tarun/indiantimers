@@ -33,6 +33,12 @@ test('Exam Registry: Integrity and Provenance Validation', async (t) => {
   await t.test('all exams have valid ISO-8601 exam dates and valid date ranges', () => {
     const isoDateRegex = /^\d{4}-\d{2}-\d{2}$/;
     for (const exam of EXAM_REGISTRY) {
+      if (exam.dateStatus === 'not_announced') {
+        assert.equal(exam.dates.examDate, '');
+        assert.deepEqual(exam.scheduleDays, []);
+        continue;
+      }
+      assert.equal(exam.dates.examDate, exam.scheduleDays[0]);
       assert.match(
         exam.dates.examDate,
         isoDateRegex,
@@ -136,7 +142,7 @@ test('Countdown Engine: Precision Arithmetic & Timezone Calculation', async (t) 
 });
 
 test('Calendar Utilities: RFC 5545 ICS and Google Calendar Export', async (t) => {
-  const sampleExam = EXAM_REGISTRY[0];
+  const sampleExam = EXAM_REGISTRY.find(e => e.startTime);
 
   await t.test('generates valid RFC 5545 iCalendar format', () => {
     const ics = generateICS(sampleExam, siteConfig.url);
@@ -162,13 +168,17 @@ test('Countdown pages do not advertise free exam tickets or turn estimates into 
     assert.equal(page.relatedLink, exam.officialSourceUrl);
     assert.doesNotMatch(JSON.stringify(page), /EventScheduled|"offers"|"performer"/);
     const official = exam.dateStatus === 'official';
-    if (!official) assert.match(page.description, /Unconfirmed/);
+    assert.equal(page.description, exam.shortDescription);
+    if (!exam.dates.examDate) {
+      assert.throws(() => generateICS(exam, siteConfig.url), /Date pending/);
+      continue;
+    }
     const ics = generateICS(exam, siteConfig.url);
     assert.ok(ics.includes(official ? 'STATUS:CONFIRMED' : 'STATUS:TENTATIVE'));
     const google = new URL(getGoogleCalendarUrl(exam, siteConfig.url));
     assert.equal(google.searchParams.get('text').includes('(tentative)'), !official);
     const [start, end] = google.searchParams.get('dates').split('/');
     assert.ok(end > start, exam.id);
-    assert.ok(ics.includes(`DTSTART:${start}`) && ics.includes(`DTEND:${end}`));
+    assert.ok(ics.includes(`DTSTART${exam.startTime ? '' : ';VALUE=DATE'}:${start}`) && ics.includes(`DTEND${exam.startTime ? '' : ';VALUE=DATE'}:${end}`));
   }
 });

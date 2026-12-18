@@ -61,7 +61,7 @@ for (const cat of categories) {
     content += `#### ${exam.name} (${exam.shortName})\n`;
     content += `- **Live Countdown URL**: ${siteUrl}/exams/${exam.slug}/\n`;
     content += `- **Conducting Authority**: ${exam.conductingAuthority} ([Official Portal](${exam.officialWebsite}))\n`;
-    content += `- **Countdown target**: ${exam.dates.examDate}${exam.dates.examEndDate ? ' to ' + exam.dates.examEndDate : ''}\n`;
+    content += `- **Countdown target**: ${exam.scheduleDays?.join(', ') || exam.pendingLabel}\n`;
     content += `- **Schedule Status**: ${exam.dateStatus.toUpperCase()} ([Authority link](${exam.officialSourceUrl}))\n`;
     if (exam.startTime && exam.endTime) {
       content += `- **Session Timings**: ${exam.startTime} to ${exam.endTime} IST (${exam.durationMinutes} minutes)\n`;

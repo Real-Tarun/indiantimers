@@ -224,11 +224,12 @@ test('Embed & Shareable Countdown Integration', async (t) => {
     assert.strictEqual(siteConfig.url.endsWith('/'), false, 'siteConfig.url must not have trailing slash');
   });
 
-  await t.test('all benchmark exams have valid canonical dates for countdown calculation', () => {
+  await t.test('pending NEET date does not silently reuse a forecast', () => {
     const benchmark = EXAM_REGISTRY.find((e) => e.id === 'neet-ug-2027');
     assert.ok(benchmark);
-    assert.strictEqual(benchmark.dates.examDate, '2027-05-02');
-    assert.strictEqual(benchmark.officialSourceUrl, 'https://exams.nta.ac.in/NEET/');
+    assert.strictEqual(benchmark.dates.examDate, '');
+    assert.equal(benchmark.dateStatus, 'not_announced');
+    assert.match(new URL(benchmark.officialSourceUrl).hostname, /(^|\.)nta\.(ac\.in|nic\.in)$/);
   });
 });
 
