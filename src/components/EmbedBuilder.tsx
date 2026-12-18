@@ -88,7 +88,7 @@ export default function EmbedBuilder() {
             <optgroup label="Verified Benchmark Exams">
               {EXAM_REGISTRY.filter(e => e.dates.examDate).map((exam) => (
                 <option key={exam.id} value={exam.id}>
-                  {exam.name} ({exam.dates.examDate})
+                  {exam.name} ({exam.dateStatus === 'tentative' ? 'Tentative · ' : ''}{exam.dates.examDate})
                 </option>
               ))}
             </optgroup>

@@ -194,7 +194,7 @@ function renderArticleContent(content: string): string {
             >
               <div>
                 <span class="font-bold text-slate-900 dark:text-slate-100 block">{e.shortName}</span>
-                <span class="text-slate-400 text-[11px]">{e.dates.examDate || e.pendingLabel || 'Date pending'}</span>
+                <span class="text-slate-400 text-[11px]">{e.dateStatus === 'tentative' ? 'Tentative · ' : ''}{e.dates.examDate || e.pendingLabel || 'Date pending'}</span>
               </div>
               <span class="text-blue-600 font-bold">View →</span>
             </a>

@@ -16,17 +16,17 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "National Testing Agency (NTA)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-05-02"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
-    "officialSourceUrl": "https://nta.ac.in/Download/Notice/Notice_20260516152513.pdf",
-    "sourceNotificationTitle": "Which NEET date belongs on your calendar?",
+    "dateStatus": "tentative",
+    "officialSourceUrl": "https://www.nta.gov.in/exams/neet/",
+    "sourceNotificationTitle": "Why 2 May 2027 is the expected date",
     "officialWebsite": "https://neet.nta.nic.in/",
     "lastVerified": "2026-12-18",
     "isIndexable": true,
-    "isFeatured": false,
-    "shortDescription": "NTA’s 2026 notices distinguish the 3 May sitting from the 21 June re-examination. Those dates describe one exceptional cycle. Neither establishes a Sunday rule for 2027. Wait for the new information bulletin before relying on a test format or a gate time.",
+    "isFeatured": true,
+    "shortDescription": "NEET UG 2027 is expected on Sunday, 2 May 2027 (tentative). NTA lists the first Sunday of May. The countdown runs to the start of that day in India. Check the final bulletin and your admit card for the actual reporting time.",
     "detailedOverview": "For MBBS or BDS, check the qualifying subjects and age reference date in the new eligibility chapter. Compare the application fee for your category separately from counselling deposits. The qualifying score and the closing rank of a particular college answer different questions.",
     "preparationTips": [
       "Recreate a biology diagram and label it without notes",
@@ -40,14 +40,16 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     ],
     "faqs": [
       {
-        "question": "Should I use a May mock schedule?",
-        "answer": "You can set a personal May target, then change it after NTA publishes the date. Keep the actual allotted centre and reporting time on a separate checklist."
+        "question": "Is 2 May the final NEET UG date?",
+        "answer": "Treat it as tentative until NTA confirms the exact date. The 2026 exam was initially held on 3 May. A separate re-examination later that year is not the basis for this estimate."
       }
     ],
-    "scheduleDays": [],
-    "referenceUrl": "https://nta.ac.in/Download/Notice/Notice_20250430153018.pdf",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-05-02"
+    ],
+    "referenceUrl": "https://nta.ac.in/Download/Notice/Notice_20260426213351.pdf",
+    "targetKind": "Expected date",
+    "estimateBasis": "NTA lists the first Sunday of May. In 2027 that falls on 2 May. Check the final bulletin for the date and shift."
   },
   {
     "id": "neet-pg-2027",
@@ -63,10 +65,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "National Board of Examinations in Medical Sciences (NBEMS)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-08-29"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304654&lang=2&reg=48",
     "sourceNotificationTitle": "What counts as an eligible internship?",
     "officialWebsite": "https://natboard.edu.in/",
@@ -90,10 +92,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
         "answer": "No. The scorecard is an exam result. Counselling registration, choices and allotment follow their own schedules."
       }
     ],
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-08-29"
+    ],
+    "referenceUrl": "https://admission.aglasem.com/neet-pg/",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "August is the expected month. The timer uses the last Sunday, following the 30 August 2026 sitting."
   },
   {
     "id": "ini-cet-may-2027",
@@ -379,10 +383,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Birla Institute of Technology & Science (BITS Pilani)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-04-15"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.bitsadmission.com/FD/FD.html",
     "sourceNotificationTitle": "Test registration and degree preferences",
     "officialWebsite": "https://www.bitsadmission.com/",
@@ -406,10 +410,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-04-15"
+    ],
+    "referenceUrl": "https://admission.aglasem.com/bitsat/",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "Session 1 is expected in April. The timer uses mid-April for the first session."
   },
   {
     "id": "viteee-2027",
@@ -522,10 +528,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Karnataka Examinations Authority (KEA)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-04-15"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://cetonline.karnataka.gov.in/kea/",
     "sourceNotificationTitle": "Which KCET subjects should you block out?",
     "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
@@ -548,10 +554,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-04-15"
+    ],
+    "referenceUrl": "https://www.collegechalo.com/exam/kcet",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "April is the expected month for KCET. The 15th is a midpoint for revision planning."
   },
   {
     "id": "wbjee-2027",
@@ -567,10 +575,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "West Bengal Joint Entrance Examinations Board (WBJEEB)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-05-23"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://wbjeeb.nic.in/wbjee/",
     "sourceNotificationTitle": "WBJEE mathematics and the combined paper",
     "officialWebsite": "https://wbjeeb.nic.in/",
@@ -593,10 +601,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-05-23"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The estimate uses the fourth Sunday of May, matching the timing of the 2026 paper."
   },
   {
     "id": "mht-cet-2027",
@@ -612,16 +622,16 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "State Common Entrance Test Cell, Maharashtra",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-04-11"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://cetcell.mahacet.org/wp-content/uploads/2026/06/Press-Note-MHT-CET-PCM-Group-1st-Attempt_-2026.pdf",
     "sourceNotificationTitle": "PCM is a separate MHT CET timetable",
     "officialWebsite": "https://cetcell.mahacet.org/",
     "lastVerified": "2026-12-18",
     "isIndexable": true,
-    "shortDescription": "The CET Cell’s 2026 first-attempt PCM report covers 11–20 April. The PCB schedule and any later attempt have separate dates. Wait for the 2027 PCM row before selecting a countdown, even if another CET already has a timetable.",
+    "shortDescription": "The CET Cell’s 2026 first-attempt PCM report covers 11–20 April. The PCB schedule and any later attempt have separate dates. Wait for the 2027 PCM row before arranging travel, even if another CET already has a timetable.",
     "detailedOverview": "Compare your score with the correct candidature type in the engineering CAP lists. Distinguish a raw mock mark from a percentile. Application fees belong to the CET form, while seat acceptance and institute payments happen later.",
     "preparationTips": [
       "Solve a mixed physics and chemistry block",
@@ -639,10 +649,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-04-11"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "This projects the opening day of the 2026 PCM window into April 2027. PCB may start on a different day."
   },
   {
     "id": "cbse-class-10-board-2027",
@@ -1333,10 +1345,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Staff Selection Commission (SSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-09-30"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf",
     "sourceNotificationTitle": "Find the Tier I response sheet",
     "officialWebsite": "https://ssc.gov.in/",
@@ -1360,10 +1372,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
         "answer": "Shortlists may cover different post groups. Match the list heading, stage and category before comparing scores."
       }
     ],
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-09-30"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The timer projects the September start of the 2026 Tier I window forward one year. Individual shifts may be later."
   },
   {
     "id": "ssc-chsl-tier-1-2027",
@@ -1379,10 +1393,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Staff Selection Commission (SSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-11-30"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_01102026.pdf",
     "sourceNotificationTitle": "A proposed window belongs to one recruitment year",
     "officialWebsite": "https://ssc.gov.in/",
@@ -1405,10 +1419,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-11-30"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "This uses the proposed opening of the 2026 Tier I window as a guide to late November."
   },
   {
     "id": "ibps-po-prelims-2027",
@@ -1424,10 +1440,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Institute of Banking Personnel Selection (IBPS)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-08-21"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
     "sourceNotificationTitle": "PO and specialist officers have separate rows",
     "officialWebsite": "https://www.ibps.in/",
@@ -1451,10 +1467,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-08-21"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The timer uses the Saturday nearest the previous August prelims weekend."
   },
   {
     "id": "sbi-po-prelims-2027",
@@ -1470,10 +1488,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "State Bank of India (SBI)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-08-01"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://sbi.bank.in/web/careers/popre-results-2026",
     "sourceNotificationTitle": "Use the SBI careers advertisement number",
     "officialWebsite": "https://sbi.bank.in/web/careers/current-openings",
@@ -1496,10 +1514,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-08-01"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "Early August reflects the 2026 PO prelims. Recruitment timing can change with the vacancy notice."
   },
   {
     "id": "rrb-ntpc-cbt-1-2027",
@@ -1515,10 +1535,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Railway Recruitment Boards (RRBs)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-03-16"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.rrbcdg.gov.in/uploads/2025/06-NTPCG/062025NTPCG-CBT1_Schedule.pdf",
     "sourceNotificationTitle": "Start with the CEN number",
     "officialWebsite": "https://www.rrbcdg.gov.in/",
@@ -1541,16 +1561,18 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-03-16"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The graduate CBT window in March 2026 provides a rough planning anchor. A fresh cycle depends on a new CEN."
   },
   {
     "id": "ctet-jan-2027",
     "slug": "ctet-jan-2027",
-    "name": "CTET · Next session",
-    "shortName": "CTET · Next session",
+    "name": "CTET 2027 · Next session",
+    "shortName": "CTET 2027 · Next session",
     "aliases": [
       "CTET 2027",
       "CBSE CTET",
@@ -1560,10 +1582,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Central Board of Secondary Education (CBSE)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-02-07"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://ctet.nic.in/",
     "sourceNotificationTitle": "Select CTET Paper I, II or both",
     "officialWebsite": "https://ctet.nic.in/",
@@ -1586,10 +1608,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-02-07"
+    ],
+    "referenceUrl": "https://www.collegechalo.com/exam/ctet",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The first Sunday of February follows the February 2026 testing weekend. CTET intervals vary, so this estimate is uncertain."
   },
   {
     "id": "ugc-net-june-2027",
@@ -1605,10 +1629,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "National Testing Agency (NTA)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-06-22"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://nta.ac.in/Download/Notice/Notice_20260606142500.pdf",
     "sourceNotificationTitle": "Find your UGC NET subject code",
     "officialWebsite": "https://ugcnet.nta.ac.in/",
@@ -1632,16 +1656,18 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-06-22"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The timer projects the start of the June 2026 window forward a year. Check the subject schedule separately."
   },
   {
     "id": "clat-2027",
     "slug": "clat-2027",
-    "name": "CLAT UG · Next cycle",
-    "shortName": "CLAT UG · Next cycle",
+    "name": "CLAT UG · 2028 entry",
+    "shortName": "CLAT UG · 2028 entry",
     "aliases": [
       "CLAT",
       "NLU Entrance 2027",
@@ -1652,10 +1678,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Consortium of National Law Universities",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-12-05"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://clat2027.consortiumofnlus.ac.in/clat-2027/ug-instructions.html",
     "sourceNotificationTitle": "What follows CLAT 2027?",
     "officialWebsite": "https://consortiumofnlus.ac.in/",
@@ -1679,16 +1705,18 @@ export const EXAM_REGISTRY: ExamRecord[] = [
         "answer": "Follow the 2027 result and counselling notices. A new application window is for a later intake."
       }
     ],
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-12-05"
+    ],
     "referenceUrl": "https://clat2026.consortiumofnlus.ac.in/clat-2026/ug-instructions.html",
-    "targetKind": "Exam day",
-    "pendingLabel": "Next UG date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The two preceding UG tests fell on the first Sunday of December. This projects that pattern to the next admission cycle."
   },
   {
     "id": "ailet-2027",
     "slug": "ailet-2027",
-    "name": "AILET · Next cycle",
-    "shortName": "AILET · Next cycle",
+    "name": "AILET · 2028 entry",
+    "shortName": "AILET · 2028 entry",
     "aliases": [
       "AILET",
       "NLU Delhi Entrance 2027",
@@ -1698,16 +1726,16 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "National Law University, Delhi (NLU Delhi)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-12-12"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://nationallawuniversitydelhi.in/notification/AILET_2027_Admit_Card_Notification.pdf",
     "sourceNotificationTitle": "NLU Delhi has its own admission test",
     "officialWebsite": "https://nludelhi.ac.in/",
     "lastVerified": "2026-12-18",
     "isIndexable": true,
-    "shortDescription": "AILET 2027 was scheduled for 13 December 2026. The preceding test was on 14 December 2025. No new sitting is inferred from those two dates.",
+    "shortDescription": "AILET 2027 was scheduled for 13 December 2026. The preceding test was on 14 December 2025. NLU Delhi will confirm the next sitting separately.",
     "detailedOverview": "Use the NLU Delhi programme notice for BA LLB or LLM requirements. A CLAT preference list does not register a candidate for AILET. Keep a separate admission login and fee receipt.",
     "preparationTips": [
       "Map assumptions in an argument",
@@ -1725,10 +1753,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-12-12"
+    ],
     "referenceUrl": "https://2026.nationallawuniversitydelhi.in/ballb/exam-details.html",
-    "targetKind": "Exam day",
-    "pendingLabel": "Next AILET date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "Both prior AILET sittings fell on the second Sunday in December. The timer follows that pattern for the next intake."
   },
   {
     "id": "slat-2027",
@@ -1791,13 +1821,13 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       "IIM Entrance Exam 2026"
     ],
     "category": "management",
-    "year": 2026,
+    "year": 2027,
     "conductingAuthority": "Indian Institutes of Management (IIMs)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-11-28"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
     "sourceNotificationTitle": "The CAT year follows the test",
     "officialWebsite": "https://iimcat.ac.in/",
@@ -1822,10 +1852,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
         "answer": "Each institute publishes its own selection method. Use the programme and batch relevant to your application."
       }
     ],
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-11-28"
+    ],
     "referenceUrl": "https://iimcat.ac.in/per/g06/pub/32842/ASM/WebPortal/1/PDF/CAT_2025_Advertisement.pdf",
-    "targetKind": "Exam day",
-    "pendingLabel": "Next CAT date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The last Sunday of November matches the 2025 and 2026 pattern."
   },
   {
     "id": "xat-2027",
@@ -1930,21 +1962,21 @@ export const EXAM_REGISTRY: ExamRecord[] = [
   {
     "id": "nmat-2026",
     "slug": "nmat-2026",
-    "name": "NMAT by GMAC · India",
-    "shortName": "NMAT by GMAC · India",
+    "name": "NMAT India 2027 · Window opening",
+    "shortName": "NMAT India 2027 · Window opening",
     "aliases": [
       "NMAT",
       "NMIMS MBA Entrance",
       "NMAT by GMAC"
     ],
     "category": "management",
-    "year": 2026,
+    "year": 2027,
     "conductingAuthority": "Graduate Management Admission Council (GMAC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-11-02"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.careers360.com/mba/exams/nmat-gmac",
     "sourceNotificationTitle": "Your booked slot controls NMAT",
     "officialWebsite": "https://mba.com/exams/nmat",
@@ -1968,10 +2000,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Check your appointment"
+    "scheduleDays": [
+      "2027-11-02"
+    ],
+    "referenceUrl": "https://www.gmac.com/resources/learners/how-to-apply/exams-preparation/nmat-exam",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "This estimates the opening of the next India testing window from the 2026 opening. Your booked appointment takes priority."
   },
   {
     "id": "cuet-ug-2027",
@@ -1988,10 +2022,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "National Testing Agency (NTA)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-05-11"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://cuet.nta.nic.in/cuetug-2026-syllabus/",
     "sourceNotificationTitle": "Work backwards from a degree",
     "officialWebsite": "https://cuet.nta.nic.in/",
@@ -2016,10 +2050,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
         "answer": "Participating institutions run their own admission processes. Check their portals even after your scorecard arrives."
       }
     ],
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-05-11"
+    ],
+    "referenceUrl": "https://nta.ac.in/Download/Notice/Notice_20260510185126.pdf#page=1",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The 2026 UG window opened on 11 May. The timer uses that point in May for the next cycle."
   },
   {
     "id": "nift-entrance-2027",
@@ -2159,7 +2195,7 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     ],
     "startTime": "09:00",
     "endTime": "12:00",
-    "isFeatured": true,
+    "isFeatured": false,
     "scheduleDays": [
       "2027-01-17"
     ],
@@ -2181,10 +2217,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Council of Architecture (CoA)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-04-03"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.nata.in/schedule.html",
     "sourceNotificationTitle": "Planning a NATA appointment",
     "officialWebsite": "https://nata.in/",
@@ -2207,10 +2243,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-04-03"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "Phase 1 began on the first Saturday of April in 2026. This estimates the opening of the window only."
   },
   {
     "id": "ca-foundation-may-2027",
@@ -2277,16 +2315,16 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "National Testing Agency (NTA)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-07-17"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://nta.ac.in/Download/Notice/Notice_20260527215534.pdf",
     "sourceNotificationTitle": "Why a June NET can run in July",
     "officialWebsite": "https://csirnet.nta.ac.in/",
     "lastVerified": "2026-12-18",
     "isIndexable": true,
-    "shortDescription": "NTA’s June 2026 Joint CSIR-UGC NET notice listed 17 and 18 July. The session is a label, so a June 2027 timer needs its own exam-day notice.",
+    "shortDescription": "The June 2026 Joint CSIR-UGC NET notice listed 17 and 18 July. The session name and the actual testing month can differ. Check the subject timetable for your own shift.",
     "detailedOverview": "Use the subject-specific paper instructions for choice limits and scoring. A Life Sciences attempt strategy may not fit Mathematical Sciences. Compare cutoffs within subject and fellowship category.",
     "preparationTips": [
       "Read the attempt limit for each part",
@@ -2304,10 +2342,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-07-17"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The June 2026 session ran in July. This uses the same point in July for the next session."
   },
   {
     "id": "afcat-1-2027",
@@ -2371,10 +2411,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Indian Space Research Organisation (ISRO)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-10-24"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.isro.gov.in/ICRB_Recruitment13.html",
     "sourceNotificationTitle": "Identify the ISRO recruitment first",
     "officialWebsite": "https://isro.gov.in/",
@@ -2397,10 +2437,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-10-24"
+    ],
+    "referenceUrl": "https://www.isro.gov.in/ISRO_EN/ICRB_Recruitment9.html",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "A previous ICRB written test was rescheduled to 26 October 2025. The last Sunday in October is a low-confidence planning target if a written test is held."
   },
   {
     "id": "cmat-2027",
@@ -2515,10 +2557,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Institute of Banking Personnel Selection (IBPS)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-10-09"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
     "sourceNotificationTitle": "Look for CSA on the calendar",
     "officialWebsite": "https://ibps.in/",
@@ -2542,10 +2584,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-10-09"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The timer uses the second Saturday of October, matching the prior preliminary weekend."
   },
   {
     "id": "sbi-clerk-prelims-2027",
@@ -2561,10 +2605,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "State Bank of India (SBI)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-09-25"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://sbi.bank.in/web/careers/current-openings",
     "sourceNotificationTitle": "Junior Associate vacancies",
     "officialWebsite": "https://sbi.bank.in/web/careers/current-openings",
@@ -2588,10 +2632,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-09-25"
+    ],
+    "referenceUrl": "https://www.bankeranisha.com/faq/sbi-clerk-2026-exam-dates/",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The last Saturday of September follows the 26–27 September 2026 prelims weekend."
   },
   {
     "id": "rajasthan-board-class-10-2027",
@@ -2607,10 +2653,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Board of Secondary Education, Rajasthan (RBSE)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-03-01"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://rajeduboard.rajasthan.gov.in/",
     "sourceNotificationTitle": "Secondary paper planning",
     "officialWebsite": "https://rajeduboard.rajasthan.gov.in/",
@@ -2634,10 +2680,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "First paper",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-03-01"
+    ],
+    "referenceUrl": "https://news.careers360.com/rbse-10th-12th-time-table-2027-out-live-bser-rajasthan-board-exam-date-sheet-download-link-rajeduboard-rajasthan-gov-in-updates",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "March is the reported replacement window after the February timetable changed. The timer marks the start of the month only."
   },
   {
     "id": "rajasthan-board-class-12-2027",
@@ -2653,10 +2701,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Board of Secondary Education, Rajasthan (RBSE)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-03-01"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://rajeduboard.rajasthan.gov.in/",
     "sourceNotificationTitle": "Stream and practical timetable",
     "officialWebsite": "https://rajeduboard.rajasthan.gov.in/",
@@ -2679,10 +2727,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "First paper",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-03-01"
+    ],
+    "referenceUrl": "https://news.careers360.com/rbse-10th-12th-time-table-2027-out-live-bser-rajasthan-board-exam-date-sheet-download-link-rajeduboard-rajasthan-gov-in-updates",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The timer marks the start of the expected March window. Senior Secondary subjects may begin on different days."
   },
   {
     "id": "mpsc-rajyaseva-prelims-2027",
@@ -2698,10 +2748,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Maharashtra Public Service Commission (MPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-05-30"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://mpsc.gov.in/",
     "sourceNotificationTitle": "Find the gazetted services notice",
     "officialWebsite": "https://mpsc.gov.in/",
@@ -2724,10 +2774,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-05-30"
+    ],
+    "referenceUrl": "https://preparationbook.com/state-level-exams/mpsc",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The last Sunday in May follows the preliminary exam held on 31 May 2026."
   },
   {
     "id": "uppsc-pcs-prelims-2027",
@@ -2743,10 +2795,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Uttar Pradesh Public Service Commission (UPPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-12-05"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://uppsc.up.nic.in/",
     "sourceNotificationTitle": "PCS and other UPPSC posts",
     "officialWebsite": "https://uppsc.up.nic.in/",
@@ -2770,10 +2822,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-12-05"
+    ],
+    "referenceUrl": "https://news.careers360.com/uppsc-pcs-2026-prelims-not-postponed-allahabad-hc-refuses-stay-dec-6-exam-amid-reservation-row",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The first Sunday in December follows the 6 December 2026 PCS preliminary exam."
   },
   {
     "id": "bpsc-cce-prelims-2027",
@@ -2837,10 +2891,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "LBS Centre for Science and Technology, Thiruvananthapuram",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-03-01"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://lbsedp.lbscentre.in/setjan27/",
     "sourceNotificationTitle": "January session, March test window",
     "officialWebsite": "https://lbscentre.kerala.gov.in/",
@@ -2864,10 +2918,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-03-01"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "March 2027 · tentative month"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "LBS indicates March tentatively. The timer uses the first day of the month until a specific day is published."
   },
   {
     "id": "ts-eamcet-2027",
@@ -2883,10 +2939,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Telangana Council of Higher Education",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-05-03"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://eapcet.tgche.ac.in/",
     "sourceNotificationTitle": "Select the TG stream",
     "officialWebsite": "https://eapcet.tgche.ac.in/",
@@ -2910,10 +2966,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-05-03"
+    ],
+    "referenceUrl": "https://www.shiksha.com/engineering/articles/ts-eamcet-2027-exam-date-blogId-249328",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The first week of May is expected. The timer uses its first Monday for planning across streams."
   },
   {
     "id": "ap-eamcet-2027",
@@ -2929,10 +2987,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Andhra Pradesh State Council of Higher Education",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-05-12"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://cets.apsche.ap.gov.in/EAPCET/EapcetHomepages/ImportantDates.aspx",
     "sourceNotificationTitle": "AP engineering or agriculture?",
     "officialWebsite": "https://cets.apsche.ap.gov.in/",
@@ -2955,10 +3013,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-05-12"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "This repeats the 2026 engineering window’s opening day for planning. Other streams can differ."
   },
   {
     "id": "cuet-pg-2027",
@@ -2974,10 +3034,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "National Testing Agency (NTA)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-03-06"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://nta.ac.in/Download/Notice/Notice_20260424175530.pdf",
     "sourceNotificationTitle": "Find the postgraduate test code",
     "officialWebsite": "https://exams.nta.nic.in/cuet-pg/",
@@ -3001,10 +3061,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-03-06"
+    ],
+    "referenceUrl": "https://www.nta.ac.in/Download/Notice/Notice_20260214150700.pdf#page=1",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The previous PG schedule began on 6 March. This projects the same opening day for 2027."
   },
   {
     "id": "aiims-paramedical-bsc-2027",
@@ -3066,10 +3128,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Reserve Bank of India Services Board",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-06-12"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=4997",
     "sourceNotificationTitle": "General and specialist cadres",
     "officialWebsite": "https://rbi.org.in/",
@@ -3093,10 +3155,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
         "answer": "General and specialist recruitment have separate paper structures."
       }
     ],
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-06-12"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The second Saturday in June follows the previous General Phase I date. Specialist streams can differ."
   },
   {
     "id": "nabard-grade-a-prelims-2027",
@@ -3112,10 +3176,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "National Bank for Agriculture and Rural Development (NABARD)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-12-18"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26",
     "sourceNotificationTitle": "Select a Grade A discipline",
     "officialWebsite": "https://nabard.org/",
@@ -3138,10 +3202,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-12-18"
+    ],
+    "referenceUrl": "https://prepclever.in/regulatory/nabard-grade-a/notification-and-dates/",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The third Saturday in December follows the 20 December 2025 Grade A prelims plan. The recruitment month can vary."
   },
   {
     "id": "srmjee-2027",
@@ -3209,10 +3275,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Manipal Academy of Higher Education (MAHE)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-04-15"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.manipal.edu/content/dam/manipal/mu/documents/Admissions/adm2026/2026%20MET%20and%20Counseling%20Schedule%20V6.pdf",
     "sourceNotificationTitle": "Programme-specific MET slots",
     "officialWebsite": "https://manipal.edu/",
@@ -3236,10 +3302,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-04-15"
+    ],
+    "referenceUrl": "https://www.shiksha.com/engineering/met-exam-dates",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "Phase 1 is expected in April. Mid-month is a planning target for BTech applicants awaiting slot booking."
   },
   {
     "id": "kset-2027",
@@ -3255,10 +3323,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Karnataka Examinations Authority (KEA)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-10-10"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://timesofindia.indiatimes.com/education/news/kset-2026-revised-provisional-result-released-check-subject-wise-cut-off-marks-and-qualifying-status/articleshow/136211724.cms?frm=save_for_later_amp",
     "sourceNotificationTitle": "Karnataka eligibility test",
     "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
@@ -3281,10 +3349,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-10-10"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "This uses the second Sunday in October, matching the 2026 sitting."
   },
   {
     "id": "ap-tet-2027",
@@ -3300,10 +3370,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Department of School Education, Andhra Pradesh",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-08-05"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://tet2dsc.apcfss.in/",
     "sourceNotificationTitle": "Choose an AP TET paper",
     "officialWebsite": "https://tet2dsc.apcfss.in/",
@@ -3326,10 +3396,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-08-05"
+    ],
+    "referenceUrl": "https://tet2dsc.apcfss.in/TET-PDF/APTET-2026%20Notification.pdf#page=10",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "Andhra Pradesh’s 2026 notification listed a 5 August opening. The timer uses this as a guide for the next window."
   },
   {
     "id": "aiims-ini-ss-2027",
@@ -3382,8 +3454,8 @@ export const EXAM_REGISTRY: ExamRecord[] = [
   {
     "id": "clat-pg-2027",
     "slug": "clat-pg-2027",
-    "name": "CLAT PG · Next cycle",
-    "shortName": "CLAT PG · Next cycle",
+    "name": "CLAT PG · 2028 entry",
+    "shortName": "CLAT PG · 2028 entry",
     "aliases": [
       "CLAT PG",
       "NLU LLM Entrance",
@@ -3393,10 +3465,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Consortium of National Law Universities",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-12-05"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://clat2027.consortiumofnlus.ac.in/clat-2027/pg-instructions.html",
     "sourceNotificationTitle": "CLAT for LLM applicants",
     "officialWebsite": "https://consortiumofnlus.ac.in/",
@@ -3420,10 +3492,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-12-05"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Next PG date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The next PG estimate follows the first-Sunday pattern of recent CLAT sittings. Check the PG notice for any change."
   },
   {
     "id": "iift-mba-2027",
@@ -3485,10 +3559,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Kerala Public Service Commission (KPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-06-12"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-06/m3_modified_exam_programme_june_2025_after__confirmatio.pdf",
     "sourceNotificationTitle": "Three Kerala KAS streams",
     "officialWebsite": "https://keralapsc.gov.in/",
@@ -3511,10 +3585,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-06-12"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The second Saturday in June follows the June 2025 prelims. A fresh recruitment cycle is uncertain."
   },
   {
     "id": "tamil-nadu-tnpsc-group-1-2027",
@@ -3577,10 +3653,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Gujarat Public Service Commission (GPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-12-05"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://gpsc.gujarat.gov.in/",
     "sourceNotificationTitle": "Use the combined services advertisement",
     "officialWebsite": "https://gpsc.gujarat.gov.in/",
@@ -3603,10 +3679,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-12-05"
+    ],
+    "referenceUrl": "https://pscnotes.com/gujarat/notice/gpsc-gujarat-administrative-service-class-1-gujarat-civil-services-class-1-exam-date-2026-49533",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The timer uses an early December Sunday as a rough guide from the previous Gujarat prelims calendar. Verify the specific advertisement."
   },
   {
     "id": "bpsc-tre-4-2027",
@@ -3622,10 +3700,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Bihar Public Service Commission (BPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-07-19"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://bpsc.bihar.gov.in/exam-calendar/",
     "sourceNotificationTitle": "Find the teacher category",
     "officialWebsite": "https://bpsc.bihar.gov.in/",
@@ -3649,10 +3727,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-07-19"
+    ],
+    "referenceUrl": "https://www.resultbharat.com/NOTICE/NB-2024-07-05-01.pdf#page=1",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "A previous teacher recruitment re-exam began on 19 July 2024. This is a low-confidence practice target only. The TRE 4.0 calendar leaves the day blank."
   },
   {
     "id": "haryana-hpsc-hcs-prelims-2027",
@@ -3668,10 +3748,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Haryana Public Service Commission (HPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-04-25"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://www.hindustantimes.com/cities/chandigarh-news/haryana-civil-services-prelim-exam-on-february-11-101706809412860.html",
     "sourceNotificationTitle": "When will HCS Prelims happen?",
     "officialWebsite": "https://hpsc.gov.in/",
@@ -3694,10 +3774,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-04-25"
+    ],
     "referenceUrl": "https://hinduresult.com/wp-content/uploads/2026/01/Haryana-HPSC-HCS-Official-Notification.pdf",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The last Sunday of April follows the 2026 HCS sitting. The 2024 exam was much earlier, so allow for a change."
   },
   {
     "id": "punjab-ppsc-cce-prelims-2027",
@@ -3713,10 +3795,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Punjab Public Service Commission (PPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-12-05"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://punjabjobalert.com/wp-content/uploads/2025/09/PPSC-Prelims-Exam-Date-Change-Notice.pdf",
     "sourceNotificationTitle": "Watch for a revised Punjab programme",
     "officialWebsite": "https://ppsc.gov.in/",
@@ -3739,10 +3821,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-12-05"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "This uses the first Sunday of December, following the revised 2025 Punjab PCS date. The recruitment interval is uncertain."
   },
   {
     "id": "odisha-opsc-ocs-prelims-2027",
@@ -3758,10 +3842,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Odisha Public Service Commission (OPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-06-06"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://dharitriepaper.in/uploads/epaper/2026-01/6956e653447f6.pdf",
     "sourceNotificationTitle": "The Odisha recruitment year matters",
     "officialWebsite": "https://opsc.gov.in/Public/OPSC/Default.aspx",
@@ -3784,10 +3868,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-06-06"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "This projects the first Sunday of June from the provisional 2026 preliminary date."
   },
   {
     "id": "assam-apsc-cce-prelims-2027",
@@ -3803,10 +3889,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Assam Public Service Commission (APSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-07-04"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://pscnotes.com/assam/notice/apsc-combined-competitive-preliminary-examination-exam-date-2025",
     "sourceNotificationTitle": "Assam CCE and its examination year",
     "officialWebsite": "https://apsc.nic.in/",
@@ -3829,10 +3915,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-07-04"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The previous prelims programme used the first Sunday in July. The timer uses the same weekend in 2027."
   },
   {
     "id": "delhi-dsssb-prt-tgt-2027",
@@ -3848,10 +3936,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Delhi Subordinate Services Selection Board (DSSSB)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-02-16"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/final_answer_key_2.pdf",
     "sourceNotificationTitle": "Start with a DSSSB post code",
     "officialWebsite": "https://dsssb.delhi.gov.in/",
@@ -3874,10 +3962,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-02-16"
+    ],
+    "referenceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/382.pdf#page=1",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "A prior Primary Teacher schedule began on 16 February 2026. This is a rough target for that post only. Other post codes have separate windows."
   },
   {
     "id": "karnataka-kpsc-kas-prelims-2027",
@@ -3893,10 +3983,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Karnataka Public Service Commission (KPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-11-14"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://kpsc.kar.nic.in/",
     "sourceNotificationTitle": "Look for Gazetted Probationers",
     "officialWebsite": "https://kpsc.kar.nic.in/",
@@ -3919,10 +4009,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
-    "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "scheduleDays": [
+      "2027-11-14"
+    ],
+    "referenceUrl": "https://www.careerpower.in/news/kpsc-kas-notification-2026-out/",
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The second Sunday of November follows the tentative 15 November 2026 schedule. Another recruitment cycle is uncertain."
   },
   {
     "id": "icai-ca-inter-may-2027",
@@ -3991,10 +4083,10 @@ export const EXAM_REGISTRY: ExamRecord[] = [
     "year": 2027,
     "conductingAuthority": "Telangana Public Service Commission (TGPSC)",
     "dates": {
-      "examDate": ""
+      "examDate": "2027-06-13"
     },
     "timezone": "Asia/Kolkata",
-    "dateStatus": "not_announced",
+    "dateStatus": "tentative",
     "officialSourceUrl": "https://websitenew.tspsc.gov.in/preview/UFJFU1NOT1RFL0dST1VQLUktV0VCTk9URS1IVERPV05MT0FEMjAyNDA1MjkyMDU0NDkucGRmr95v17a0y2d8i13v",
     "sourceNotificationTitle": "TGPSC Group I notice tracking",
     "officialWebsite": "https://tspsc.gov.in/",
@@ -4017,10 +4109,12 @@ export const EXAM_REGISTRY: ExamRecord[] = [
       }
     ],
     "isFeatured": false,
-    "scheduleDays": [],
+    "scheduleDays": [
+      "2027-06-13"
+    ],
     "referenceUrl": "",
-    "targetKind": "Exam day",
-    "pendingLabel": "Date pending"
+    "targetKind": "Planning estimate",
+    "estimateBasis": "The 2024 preliminary test fell on the second Sunday in June. This is a low-confidence target if a new Group 1 cycle opens."
   }
 ];
 

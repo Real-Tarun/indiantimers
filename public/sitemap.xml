@@ -136,8 +136,8 @@
   <url>
     <loc>https://indiantimers.com/exams/neet-ug-2027/</loc>
     <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://indiantimers.com/exams/neet-pg-2027/</loc>
@@ -400,8 +400,8 @@
   <url>
     <loc>https://indiantimers.com/exams/uceed-2027/</loc>
     <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://indiantimers.com/exams/nata-2027-phase-1/</loc>

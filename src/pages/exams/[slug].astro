@@ -25,7 +25,7 @@ const days=e.scheduleDays ?? [];
 const date=(v:string)=>new Date(v+'T00:00:00+05:30').toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',year:'numeric'});
 const links=[...new Set([e.officialSourceUrl,e.referenceUrl,e.officialWebsite].filter(Boolean))] as string[];
 const related=EXAM_REGISTRY.filter(x=>e.relatedExamIds?.includes(x.id)).slice(0,3);
-const status=e.dateStatus==='official'?'Published schedule':e.dateStatus==='tentative'?'Tentative · check for revisions':e.pendingLabel;
+const status=e.dateStatus==='official'?'Published schedule':e.dateStatus==='tentative'?(e.estimateBasis ? 'Tentative · planning estimate' : 'Tentative · check for revisions'):e.pendingLabel;
 const milestones=[['Applications open',e.dates.registrationStart],['Regular deadline',e.dates.registrationEnd],['Admit card',e.dates.admitCardRelease]].filter(x=>x[1]);
 const crumbs=[{name:'Home',url:'/'},{name:section,url:'/exams/'+cat+'/'},{name:e.shortName,url:'/exams/'+e.slug+'/'}];
 ---
@@ -42,13 +42,14 @@ const crumbs=[{name:'Home',url:'/'},{name:section,url:'/exams/'+cat+'/'},{name:e
    <h2>{e.sourceNotificationTitle}</h2><p>{e.shortDescription}</p>
    {days.length>1 && <div class="days">{days.map(d=><time datetime={d}>{date(d)}</time>)}</div>}
    {milestones.map(([label,d])=><div class="row"><span>{label}</span><b>{date(d!)}</b></div>)}
+   {e.estimateBasis && <aside class="basis"><b>Tentative · {date(days[0])}</b><p>{e.estimateBasis}</p><small>For revision planning only. Check the latest notice before booking travel.</small></aside>}
    <h3>{desk}</h3><p>{e.detailedOverview}</p>
   </section>
   <div class="clock">
    {days.length>0 && <CountdownCard client:load exam={toDirectoryExam(e)} showDetailsLink={false}/>}
    <section class="box sources">
-    <h2>{days.length?'Schedule sources':'Where to check'}</h2>
-    {!days.length && <p>No verified upcoming exam day on file. Use the authority’s latest notice before booking travel.</p>}
+    <h2>{e.estimateBasis?'References for the estimate':days.length?'Schedule sources':'Where to check'}</h2>
+    {!days.length && <p>IIFT uses CAT scores for this intake. There is no separate IIFT entrance exam date. See the <a href="/exams/cat-2026/">next CAT countdown</a> for future planning.</p>}
     {links.map(href=><a href={href} target="_blank" rel="noopener noreferrer">{href===e.officialWebsite?'Authority':'Reference'} · {new URL(href).hostname.replace('www.','')} ↗</a>)}
     <small>Checked 18 Dec 2026 · Earlier cycles are for reference.</small>
    </section>
@@ -97,6 +98,7 @@ function update(save=false){
 guide.addEventListener('change',()=>update(true));update();
 </script>
 <style>
+.basis{margin:16px 0;padding:15px 18px;border-radius:10px;background:var(--pop);color:var(--ink);border-left:4px solid var(--ink)}.box .basis p{font-size:14px;margin:4px 0}
 .guide{--ink:#193b67;--pop:#c9eeff;--areas:"lead clock" "plan clock" "qa clock";--radius:18px;max-width:1150px;margin:auto}
 nav{font-size:13px;margin:0 0 20px;opacity:.85}nav a:hover{text-decoration:underline}
 .mast,.row,.target{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}

@@ -39,18 +39,18 @@
 #### National Eligibility cum Entrance Test (Undergraduate) 2027 (NEET UG 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/neet-ug-2027/
 - **Conducting Authority**: National Testing Agency (NTA) ([Official Portal](https://neet.nta.nic.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://nta.ac.in/Download/Notice/Notice_20260516152513.pdf))
-- **Summary**: NTA’s 2026 notices distinguish the 3 May sitting from the 21 June re-examination. Those dates describe one exceptional cycle. Neither establishes a Sunday rule for 2027. Wait for the new information bulletin before relying on a test format or a gate time.
+- **Countdown target**: 2027-05-02
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.nta.gov.in/exams/neet/))
+- **Summary**: NEET UG 2027 is expected on Sunday, 2 May 2027 (tentative). NTA lists the first Sunday of May. The countdown runs to the start of that day in India. Check the final bulletin and your admit card for the actual reporting time.
 - **Key FAQs**:
-  - *Q: Should I use a May mock schedule?*
-    *A: You can set a personal May target, then change it after NTA publishes the date. Keep the actual allotted centre and reporting time on a separate checklist.*
+  - *Q: Is 2 May the final NEET UG date?*
+    *A: Treat it as tentative until NTA confirms the exact date. The 2026 exam was initially held on 3 May. A separate re-examination later that year is not the basis for this estimate.*
 
 #### National Eligibility cum Entrance Test (Postgraduate) 2027 (NEET PG 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/neet-pg-2027/
 - **Conducting Authority**: National Board of Examinations in Medical Sciences (NBEMS) ([Official Portal](https://natboard.edu.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304654&lang=2&reg=48))
+- **Countdown target**: 2027-08-29
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304654&lang=2&reg=48))
 - **Summary**: Before selecting an intake, compare your expected internship completion with the cutoff in that intake’s NBEMS bulletin. A prior examination date does not settle internship eligibility. Keep your provisional degree, registration details and completion certificate together.
 - **Key FAQs**:
   - *Q: Does my scorecard allocate a postgraduate seat?*
@@ -136,8 +136,8 @@
 #### BITS Admission Test 2027 (BITSAT 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/bitsat-2027/
 - **Conducting Authority**: Birla Institute of Technology & Science (BITS Pilani) ([Official Portal](https://www.bitsadmission.com/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.bitsadmission.com/FD/FD.html))
+- **Countdown target**: 2027-04-15
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.bitsadmission.com/FD/FD.html))
 - **Summary**: BITS Pilani’s first-degree portal describes the 2027–28 application opening as tentative. An opening month is different from a BITSAT test slot. Follow the session-specific booking notice once applications open.
 - **Key FAQs**:
   - *Q: Does taking BITSAT finish the admission process?*
@@ -166,8 +166,8 @@
 #### Karnataka Common Entrance Test 2027 (KCET 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/kcet-2027/
 - **Conducting Authority**: Karnataka Examinations Authority (KEA) ([Official Portal](https://cetonline.karnataka.gov.in/kea/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://cetonline.karnataka.gov.in/kea/))
+- **Countdown target**: 2027-04-15
+- **Schedule Status**: TENTATIVE ([Authority link](https://cetonline.karnataka.gov.in/kea/))
 - **Summary**: Start with the KEA UGCET bulletin and the course you want. The timetable may separate mathematics, biology, physics and chemistry across sessions. Save only the papers that apply to your route and check whether a Kannada language test applies.
 - **Key FAQs**:
   - *Q: Do all Karnataka engineering candidates take the Kannada test?*
@@ -176,8 +176,8 @@
 #### West Bengal Joint Entrance Examination 2027 (WBJEE 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/wbjee-2027/
 - **Conducting Authority**: West Bengal Joint Entrance Examinations Board (WBJEEB) ([Official Portal](https://wbjeeb.nic.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://wbjeeb.nic.in/wbjee/))
+- **Countdown target**: 2027-05-23
+- **Schedule Status**: TENTATIVE ([Authority link](https://wbjeeb.nic.in/wbjee/))
 - **Summary**: WBJEEB’s 2026 page lists 24 May and an OMR examination. For 2027, look for the separate Mathematics paper and the Physics and Chemistry paper. Read the eligibility and rank rules for your engineering or pharmacy route before picking sessions.
 - **Key FAQs**:
   - *Q: Which closing rank should I compare?*
@@ -186,9 +186,9 @@
 #### Maharashtra Common Entrance Test 2027 (PCM Group) (MHT CET 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/mht-cet-2027/
 - **Conducting Authority**: State Common Entrance Test Cell, Maharashtra ([Official Portal](https://cetcell.mahacet.org/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://cetcell.mahacet.org/wp-content/uploads/2026/06/Press-Note-MHT-CET-PCM-Group-1st-Attempt_-2026.pdf))
-- **Summary**: The CET Cell’s 2026 first-attempt PCM report covers 11–20 April. The PCB schedule and any later attempt have separate dates. Wait for the 2027 PCM row before selecting a countdown, even if another CET already has a timetable.
+- **Countdown target**: 2027-04-11
+- **Schedule Status**: TENTATIVE ([Authority link](https://cetcell.mahacet.org/wp-content/uploads/2026/06/Press-Note-MHT-CET-PCM-Group-1st-Attempt_-2026.pdf))
+- **Summary**: The CET Cell’s 2026 first-attempt PCM report covers 11–20 April. The PCB schedule and any later attempt have separate dates. Wait for the 2027 PCM row before arranging travel, even if another CET already has a timetable.
 - **Key FAQs**:
   - *Q: Does the first PCM date identify my shift?*
     *A: It identifies the opening of a group window. Check your individual hall ticket for the date, reporting time and centre.*
@@ -196,8 +196,8 @@
 #### ISRO Centralised Recruitment Board (ICRB) Scientist/Engineer 2027 (ISRO Scientist 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/isro-scientist-2027/
 - **Conducting Authority**: Indian Space Research Organisation (ISRO) ([Official Portal](https://isro.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.isro.gov.in/ICRB_Recruitment13.html))
+- **Countdown target**: 2027-10-24
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.isro.gov.in/ICRB_Recruitment13.html))
 - **Summary**: ICRB publishes Scientist and Engineer vacancies by advertisement and discipline. A general ISRO vacancy announcement may concern another centre or a different qualification route.
 - **Key FAQs**:
   - *Q: Can I combine electronics and mechanical cutoffs?*
@@ -206,8 +206,8 @@
 #### TG EAPCET 2027 (TG EAPCET 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/ts-eamcet-2027/
 - **Conducting Authority**: Telangana Council of Higher Education ([Official Portal](https://eapcet.tgche.ac.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://eapcet.tgche.ac.in/))
+- **Countdown target**: 2027-05-03
+- **Schedule Status**: TENTATIVE ([Authority link](https://eapcet.tgche.ac.in/))
 - **Summary**: Use the Telangana EAPCET schedule for engineering or agriculture and pharmacy. Their testing windows can differ.
 - **Key FAQs**:
   - *Q: Will an AP rank work here?*
@@ -216,8 +216,8 @@
 #### Andhra Pradesh Engineering, Agriculture & Pharmacy Common Entrance Test (AP EAPCET) 2027 (AP EAPCET 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/ap-eamcet-2027/
 - **Conducting Authority**: Andhra Pradesh State Council of Higher Education ([Official Portal](https://cets.apsche.ap.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://cets.apsche.ap.gov.in/EAPCET/EapcetHomepages/ImportantDates.aspx))
+- **Countdown target**: 2027-05-12
+- **Schedule Status**: TENTATIVE ([Authority link](https://cets.apsche.ap.gov.in/EAPCET/EapcetHomepages/ImportantDates.aspx))
 - **Summary**: APSCHE’s 2026 schedule began engineering testing on 12 May. Agriculture and pharmacy had a separate timetable.
 - **Key FAQs**:
   - *Q: Is a key date an exam day?*
@@ -236,8 +236,8 @@
 #### Manipal Entrance Test 2027 (MET 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/met-2027/
 - **Conducting Authority**: Manipal Academy of Higher Education (MAHE) ([Official Portal](https://manipal.edu/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.manipal.edu/content/dam/manipal/mu/documents/Admissions/adm2026/2026%20MET%20and%20Counseling%20Schedule%20V6.pdf))
+- **Countdown target**: 2027-04-15
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.manipal.edu/content/dam/manipal/mu/documents/Admissions/adm2026/2026%20MET%20and%20Counseling%20Schedule%20V6.pdf))
 - **Summary**: Manipal publishes phase schedules by course. Confirm BTech before copying dates from design or other programmes.
 - **Key FAQs**:
   - *Q: What does OTBS mean?*
@@ -292,8 +292,8 @@
 #### SSC Combined Graduate Level Examination (Tier-I) 2027 (SSC CGL Tier-1 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/ssc-cgl-tier-1-2027/
 - **Conducting Authority**: Staff Selection Commission (SSC) ([Official Portal](https://ssc.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf))
+- **Countdown target**: 2027-09-30
+- **Schedule Status**: TENTATIVE ([Authority link](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf))
 - **Summary**: SSC reports that CGL 2026 Tier I ran from 30 September to 28 October. That range covers multiple shifts. It does not define a 2027 examination month.
 - **Key FAQs**:
   - *Q: Why are there several CGL cutoff lists?*
@@ -302,8 +302,8 @@
 #### SSC Combined Higher Secondary (10+2) Level Examination 2027 (SSC CHSL 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/ssc-chsl-tier-1-2027/
 - **Conducting Authority**: Staff Selection Commission (SSC) ([Official Portal](https://ssc.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_01102026.pdf))
+- **Countdown target**: 2027-11-30
+- **Schedule Status**: TENTATIVE ([Authority link](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_01102026.pdf))
 - **Summary**: SSC proposed 30 November–31 December 2026 for CHSL 2026 Tier I. A December sitting belongs to that notice. A separate 2027 timetable is needed here.
 - **Key FAQs**:
   - *Q: Does my typing test share the Tier I slot?*
@@ -312,8 +312,8 @@
 #### IBPS PO / MT Prelims 2027 (IBPS PO / MT Prelims 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/ibps-po-prelims-2027/
 - **Conducting Authority**: Institute of Banking Personnel Selection (IBPS) ([Official Portal](https://www.ibps.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf))
+- **Countdown target**: 2027-08-21
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf))
 - **Summary**: The IBPS calendar placed PO/MT prelims on 22–23 August 2026 and mains on 4 October. The adjacent specialist officer row has different dates. Follow the new PO/MT process number.
 - **Key FAQs**:
   - *Q: Is a regional rural bank officer date interchangeable?*
@@ -322,8 +322,8 @@
 #### SBI Probationary Officer Preliminary Examination 2027 (SBI PO Prelims 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/sbi-po-prelims-2027/
 - **Conducting Authority**: State Bank of India (SBI) ([Official Portal](https://sbi.bank.in/web/careers/current-openings))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://sbi.bank.in/web/careers/popre-results-2026))
+- **Countdown target**: 2027-08-01
+- **Schedule Status**: TENTATIVE ([Authority link](https://sbi.bank.in/web/careers/popre-results-2026))
 - **Summary**: SBI’s PO results portal records prelims on 1 and 2 August 2026 under CRPD/PO/2026-27/09. The financial year in that code does not announce a new 2027 sitting.
 - **Key FAQs**:
   - *Q: Will an IBPS PO application register me here?*
@@ -332,18 +332,18 @@
 #### RRB Non-Technical Popular Categories (NTPC) CBT-1 2027 (RRB NTPC CBT-1 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/rrb-ntpc-cbt-1-2027/
 - **Conducting Authority**: Railway Recruitment Boards (RRBs) ([Official Portal](https://www.rrbcdg.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.rrbcdg.gov.in/uploads/2025/06-NTPCG/062025NTPCG-CBT1_Schedule.pdf))
+- **Countdown target**: 2027-03-16
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.rrbcdg.gov.in/uploads/2025/06-NTPCG/062025NTPCG-CBT1_Schedule.pdf))
 - **Summary**: RRB’s graduate NTPC notice CEN 06/2025 proposed CBT I for 16–27 March 2026. Graduate and undergraduate notices can run in parallel. A general railway exam headline is insufficient.
 - **Key FAQs**:
   - *Q: Is the city slip enough for entry?*
     *A: Check the e-call letter and identity requirements. City information is for travel planning.*
 
-#### CTET · Next session (CTET · Next session)
+#### CTET 2027 · Next session (CTET 2027 · Next session)
 - **Live Countdown URL**: https://indiantimers.com/exams/ctet-jan-2027/
 - **Conducting Authority**: Central Board of Secondary Education (CBSE) ([Official Portal](https://ctet.nic.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://ctet.nic.in/))
+- **Countdown target**: 2027-02-07
+- **Schedule Status**: TENTATIVE ([Authority link](https://ctet.nic.in/))
 - **Summary**: The CTET portal distinguishes sessions by month and year. The December 2026 admission links cannot establish a January 2027 date. Use the new bulletin when a session is listed.
 - **Key FAQs**:
   - *Q: Does CTET itself assign a teaching post?*
@@ -352,8 +352,8 @@
 #### UGC National Eligibility Test (NET) June 2027 (UGC NET June 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/ugc-net-june-2027/
 - **Conducting Authority**: National Testing Agency (NTA) ([Official Portal](https://ugcnet.nta.ac.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://nta.ac.in/Download/Notice/Notice_20260606142500.pdf))
+- **Countdown target**: 2027-06-22
+- **Schedule Status**: TENTATIVE ([Authority link](https://nta.ac.in/Download/Notice/Notice_20260606142500.pdf))
 - **Summary**: NTA’s June 2026 notice listed a multi-day CBT window beginning on 22 June. The detailed programme assigns individual subjects. Confirm the subject code even if two disciplines have similar names.
 - **Key FAQs**:
   - *Q: Can two applicants have different test days?*
@@ -372,8 +372,8 @@
 #### IBPS Customer Service Associate 2027 (IBPS Customer Service Associate 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/ibps-clerk-prelims-2027/
 - **Conducting Authority**: Institute of Banking Personnel Selection (IBPS) ([Official Portal](https://ibps.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf))
+- **Countdown target**: 2027-10-09
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf))
 - **Summary**: IBPS uses Customer Service Associate for the clerical route. The prior calendar listed 10–11 October 2026 for prelims.
 - **Key FAQs**:
   - *Q: Is the December date a prelim?*
@@ -382,8 +382,8 @@
 #### SBI Junior Associates (Customer Support & Sales) Prelims 2027 (SBI Clerk Prelims 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/sbi-clerk-prelims-2027/
 - **Conducting Authority**: State Bank of India (SBI) ([Official Portal](https://sbi.bank.in/web/careers/current-openings))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://sbi.bank.in/web/careers/current-openings))
+- **Countdown target**: 2027-09-25
+- **Schedule Status**: TENTATIVE ([Authority link](https://sbi.bank.in/web/careers/current-openings))
 - **Summary**: SBI lists clerical recruitment under Junior Associates, Customer Support and Sales. Check the circle before choosing your state.
 - **Key FAQs**:
   - *Q: Can I use an IBPS call letter?*
@@ -392,8 +392,8 @@
 #### MPSC Maharashtra Civil Services (Gazetted) Prelims 2027 (MPSC Rajyaseva 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/mpsc-rajyaseva-prelims-2027/
 - **Conducting Authority**: Maharashtra Public Service Commission (MPSC) ([Official Portal](https://mpsc.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://mpsc.gov.in/))
+- **Countdown target**: 2027-05-30
+- **Schedule Status**: TENTATIVE ([Authority link](https://mpsc.gov.in/))
 - **Summary**: MPSC publishes multiple combined examinations. Match Rajyaseva to the gazetted services preliminary programme.
 - **Key FAQs**:
   - *Q: Does a Group C notice apply here?*
@@ -402,8 +402,8 @@
 #### UPPSC Combined State / Upper Subordinate Services (PCS) Prelims 2027 (UPPSC PCS Prelims 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/uppsc-pcs-prelims-2027/
 - **Conducting Authority**: Uttar Pradesh Public Service Commission (UPPSC) ([Official Portal](https://uppsc.up.nic.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://uppsc.up.nic.in/))
+- **Countdown target**: 2027-12-05
+- **Schedule Status**: TENTATIVE ([Authority link](https://uppsc.up.nic.in/))
 - **Summary**: Use the Combined State and Upper Subordinate Services row. UPPSC also lists separate professional recruitments.
 - **Key FAQs**:
   - *Q: Which calendar revision counts?*
@@ -422,8 +422,8 @@
 #### RBI Grade B Officer (General) Phase-I Examination 2027 (RBI Grade B Phase-1 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/rbi-grade-b-phase-1-2027/
 - **Conducting Authority**: Reserve Bank of India Services Board ([Official Portal](https://rbi.org.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=4997))
+- **Countdown target**: 2027-06-12
+- **Schedule Status**: TENTATIVE ([Authority link](https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=4997))
 - **Summary**: RBI held General Phase I on 13 June 2026. DEPR and DSIM had separate papers on 14 June.
 - **Key FAQs**:
   - *Q: Can I use the DEPR syllabus?*
@@ -432,8 +432,8 @@
 #### NABARD Grade A (Assistant Manager) Prelims 2027 (NABARD Grade A 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/nabard-grade-a-prelims-2027/
 - **Conducting Authority**: National Bank for Agriculture and Rural Development (NABARD) ([Official Portal](https://nabard.org/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.nabard.org/careers-notices1.aspx?cid=693&id=26))
+- **Countdown target**: 2027-12-18
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.nabard.org/careers-notices1.aspx?cid=693&id=26))
 - **Summary**: NABARD publishes discipline-specific Assistant Manager vacancies. Check RDBS, Legal or the applicable recruitment stream.
 - **Key FAQs**:
   - *Q: Is Grade B the same recruitment?*
@@ -442,8 +442,8 @@
 #### Karnataka State Eligibility Test (KSET) 2027 (KSET 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/kset-2027/
 - **Conducting Authority**: Karnataka Examinations Authority (KEA) ([Official Portal](https://cetonline.karnataka.gov.in/kea/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://timesofindia.indiatimes.com/education/news/kset-2026-revised-provisional-result-released-check-subject-wise-cut-off-marks-and-qualifying-status/articleshow/136211724.cms?frm=save_for_later_amp))
+- **Countdown target**: 2027-10-10
+- **Schedule Status**: TENTATIVE ([Authority link](https://timesofindia.indiatimes.com/education/news/kset-2026-revised-provisional-result-released-check-subject-wise-cut-off-marks-and-qualifying-status/articleshow/136211724.cms?frm=save_for_later_amp))
 - **Summary**: KSET 2026 was held on 11 October. The next cycle needs its own KEA announcement.
 - **Key FAQs**:
   - *Q: Is KCET registration enough?*
@@ -452,8 +452,8 @@
 #### Andhra Pradesh Teacher Eligibility Test (AP TET) 2027 (AP TET 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/ap-tet-2027/
 - **Conducting Authority**: Department of School Education, Andhra Pradesh ([Official Portal](https://tet2dsc.apcfss.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://tet2dsc.apcfss.in/))
+- **Countdown target**: 2027-08-05
+- **Schedule Status**: TENTATIVE ([Authority link](https://tet2dsc.apcfss.in/))
 - **Summary**: Andhra Pradesh publishes separate eligibility test instructions by teaching level and route.
 - **Key FAQs**:
   - *Q: Does the initial key decide my score?*
@@ -462,8 +462,8 @@
 #### Kerala PSC Kerala Administrative Service (KAS) Prelims 2027 (Kerala KAS 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/kerala-psc-khas-2027/
 - **Conducting Authority**: Kerala Public Service Commission (KPSC) ([Official Portal](https://keralapsc.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.keralapsc.gov.in/sites/default/files/2025-06/m3_modified_exam_programme_june_2025_after__confirmatio.pdf))
+- **Countdown target**: 2027-06-12
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.keralapsc.gov.in/sites/default/files/2025-06/m3_modified_exam_programme_june_2025_after__confirmatio.pdf))
 - **Summary**: Kerala PSC listed the common preliminary examination on 14 June 2025. Check your stream and category number for the next cycle.
 - **Key FAQs**:
   - *Q: Do I need a service certificate?*
@@ -482,8 +482,8 @@
 #### GPSC Gujarat Administrative Service Class-1 & Class-2 Prelims 2027 (GPSC Class 1-2 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/gujarat-gpsc-class-1-2-2027/
 - **Conducting Authority**: Gujarat Public Service Commission (GPSC) ([Official Portal](https://gpsc.gujarat.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://gpsc.gujarat.gov.in/))
+- **Countdown target**: 2027-12-05
+- **Schedule Status**: TENTATIVE ([Authority link](https://gpsc.gujarat.gov.in/))
 - **Summary**: GPSC lists multiple Class I and II roles. Check the combined administrative and civil services title and advertisement number.
 - **Key FAQs**:
   - *Q: Does every Class II vacancy share this exam?*
@@ -492,8 +492,8 @@
 #### BPSC TRE 4.0 (BPSC TRE 4.0)
 - **Live Countdown URL**: https://indiantimers.com/exams/bpsc-tre-4-2027/
 - **Conducting Authority**: Bihar Public Service Commission (BPSC) ([Official Portal](https://bpsc.bihar.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://bpsc.bihar.gov.in/exam-calendar/))
+- **Countdown target**: 2027-07-19
+- **Schedule Status**: TENTATIVE ([Authority link](https://bpsc.bihar.gov.in/exam-calendar/))
 - **Summary**: BPSC’s November calendar includes TRE 4.0 without a confirmed examination day in its row.
 - **Key FAQs**:
   - *Q: Can I use the 72nd CCE date?*
@@ -502,8 +502,8 @@
 #### HPSC Haryana Civil Services (Executive Branch) & Allied Services Prelims 2027 (HPSC HCS 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/haryana-hpsc-hcs-prelims-2027/
 - **Conducting Authority**: Haryana Public Service Commission (HPSC) ([Official Portal](https://hpsc.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.hindustantimes.com/cities/chandigarh-news/haryana-civil-services-prelim-exam-on-february-11-101706809412860.html))
+- **Countdown target**: 2027-04-25
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.hindustantimes.com/cities/chandigarh-news/haryana-civil-services-prelim-exam-on-february-11-101706809412860.html))
 - **Summary**: Haryana scheduled prelims for 11 February in 2024 and 26 April in 2026. This variation makes a fixed February prediction unreliable. Follow the Executive Branch and Allied Services advertisement.
 - **Key FAQs**:
   - *Q: Can I use a mains announcement as confirmation?*
@@ -512,8 +512,8 @@
 #### PPSC Punjab State Civil Services Combined Competitive Examination Prelims 2027 (PPSC CCE 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/punjab-ppsc-cce-prelims-2027/
 - **Conducting Authority**: Punjab Public Service Commission (PPSC) ([Official Portal](https://ppsc.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://punjabjobalert.com/wp-content/uploads/2025/09/PPSC-Prelims-Exam-Date-Change-Notice.pdf))
+- **Countdown target**: 2027-12-05
+- **Schedule Status**: TENTATIVE ([Authority link](https://punjabjobalert.com/wp-content/uploads/2025/09/PPSC-Prelims-Exam-Date-Change-Notice.pdf))
 - **Summary**: The Punjab PCS 2025 preliminary sitting moved from 26 October to 7 December. A saved original notice can therefore be misleading.
 - **Key FAQs**:
   - *Q: Which date should I keep after a change?*
@@ -522,8 +522,8 @@
 #### OPSC Odisha Civil Services (Preliminary) Examination 2027 (OPSC OCS 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/odisha-opsc-ocs-prelims-2027/
 - **Conducting Authority**: Odisha Public Service Commission (OPSC) ([Official Portal](https://opsc.gov.in/Public/OPSC/Default.aspx))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://dharitriepaper.in/uploads/epaper/2026-01/6956e653447f6.pdf))
+- **Countdown target**: 2027-06-06
+- **Schedule Status**: TENTATIVE ([Authority link](https://dharitriepaper.in/uploads/epaper/2026-01/6956e653447f6.pdf))
 - **Summary**: The OCS 2025 advertisement provisionally listed 7 June 2026. That illustrates why the year in the recruitment name cannot establish the year of the next sitting.
 - **Key FAQs**:
   - *Q: Why is the mains schedule different?*
@@ -532,8 +532,8 @@
 #### APSC Combined Competitive (Preliminary) Examination 2027 (APSC CCE 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/assam-apsc-cce-prelims-2027/
 - **Conducting Authority**: Assam Public Service Commission (APSC) ([Official Portal](https://apsc.nic.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://pscnotes.com/assam/notice/apsc-combined-competitive-preliminary-examination-exam-date-2025))
+- **Countdown target**: 2027-07-04
+- **Schedule Status**: TENTATIVE ([Authority link](https://pscnotes.com/assam/notice/apsc-combined-competitive-preliminary-examination-exam-date-2025))
 - **Summary**: The preliminary programme for CCE 2025 listed 5 July 2026. Use the commission’s cycle number alongside the exam year to avoid confusing the next advertisement with an older result.
 - **Key FAQs**:
   - *Q: Does a programme confirm my specific centre?*
@@ -542,8 +542,8 @@
 #### DSSSB Delhi Teacher Recruitment (PRT / TGT) 2027 (DSSSB Teacher 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/delhi-dsssb-prt-tgt-2027/
 - **Conducting Authority**: Delhi Subordinate Services Selection Board (DSSSB) ([Official Portal](https://dsssb.delhi.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/final_answer_key_2.pdf))
+- **Countdown target**: 2027-02-16
+- **Schedule Status**: TENTATIVE ([Authority link](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/final_answer_key_2.pdf))
 - **Summary**: DSSSB’s 2026 answer key identifies Primary Teacher under code 802/25. A TGT subject has its own code and may have a different shift.
 - **Key FAQs**:
   - *Q: Can I follow one Delhi teacher date?*
@@ -552,8 +552,8 @@
 #### KPSC Karnataka Administrative Services (Gazetted Probationers) 2027 (KPSC KAS 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/karnataka-kpsc-kas-prelims-2027/
 - **Conducting Authority**: Karnataka Public Service Commission (KPSC) ([Official Portal](https://kpsc.kar.nic.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://kpsc.kar.nic.in/))
+- **Countdown target**: 2027-11-14
+- **Schedule Status**: TENTATIVE ([Authority link](https://kpsc.kar.nic.in/))
 - **Summary**: The Karnataka KAS preliminary re-examination took place on 29 December 2024. A re-test is poor evidence for a future annual date.
 - **Key FAQs**:
   - *Q: Is Kerala KAS the same test?*
@@ -562,8 +562,8 @@
 #### TGPSC Group-I Services Preliminary Examination 2027 (TG Group 1 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/telangana-tspsc-group-1-2027/
 - **Conducting Authority**: Telangana Public Service Commission (TGPSC) ([Official Portal](https://tspsc.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://websitenew.tspsc.gov.in/preview/UFJFU1NOT1RFL0dST1VQLUktV0VCTk9URS1IVERPV05MT0FEMjAyNDA1MjkyMDU0NDkucGRmr95v17a0y2d8i13v))
+- **Countdown target**: 2027-06-13
+- **Schedule Status**: TENTATIVE ([Authority link](https://websitenew.tspsc.gov.in/preview/UFJFU1NOT1RFL0dST1VQLUktV0VCTk9URS1IVERPV05MT0FEMjAyNDA1MjkyMDU0NDkucGRmr95v17a0y2d8i13v))
 - **Summary**: Notification 02/2024 scheduled the Telangana preliminary test for 9 June 2024. Use a fresh notification before projecting a new Group I date.
 - **Key FAQs**:
   - *Q: Should I use a Group II date?*
@@ -675,8 +675,8 @@
 #### RBSE Class 10 Secondary Examination 2027 (RBSE 10th 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/rajasthan-board-class-10-2027/
 - **Conducting Authority**: Board of Secondary Education, Rajasthan (RBSE) ([Official Portal](https://rajeduboard.rajasthan.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://rajeduboard.rajasthan.gov.in/))
+- **Countdown target**: 2027-03-01
+- **Schedule Status**: TENTATIVE ([Authority link](https://rajeduboard.rajasthan.gov.in/))
 - **Summary**: Use the RBSE Secondary programme for Class 10. Check the sitting number if two examination programmes are available.
 - **Key FAQs**:
   - *Q: Is a practical deadline my theory date?*
@@ -685,8 +685,8 @@
 #### RBSE Class 12 Senior Secondary Examination 2027 (RBSE 12th 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/rajasthan-board-class-12-2027/
 - **Conducting Authority**: Board of Secondary Education, Rajasthan (RBSE) ([Official Portal](https://rajeduboard.rajasthan.gov.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://rajeduboard.rajasthan.gov.in/))
+- **Countdown target**: 2027-03-01
+- **Schedule Status**: TENTATIVE ([Authority link](https://rajeduboard.rajasthan.gov.in/))
 - **Summary**: RBSE Senior Secondary candidates should map compulsory languages and elective papers separately.
 - **Key FAQs**:
   - *Q: Can two sections have different lab days?*
@@ -695,22 +695,22 @@
 
 ### National Law Entrance Tests (4 Exams)
 
-#### CLAT UG · Next cycle (CLAT UG · Next cycle)
+#### CLAT UG · 2028 entry (CLAT UG · 2028 entry)
 - **Live Countdown URL**: https://indiantimers.com/exams/clat-2027/
 - **Conducting Authority**: Consortium of National Law Universities ([Official Portal](https://consortiumofnlus.ac.in/))
-- **Countdown target**: Next UG date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://clat2027.consortiumofnlus.ac.in/clat-2027/ug-instructions.html))
+- **Countdown target**: 2027-12-05
+- **Schedule Status**: TENTATIVE ([Authority link](https://clat2027.consortiumofnlus.ac.in/clat-2027/ug-instructions.html))
 - **Summary**: The UG test for 2027 entry was scheduled for 6 December 2026. The previous admission cycle used 7 December 2025. Those Sundays explain the year mismatch but do not confirm the next CLAT date.
 - **Key FAQs**:
   - *Q: Already took the December test?*
     *A: Follow the 2027 result and counselling notices. A new application window is for a later intake.*
 
-#### AILET · Next cycle (AILET · Next cycle)
+#### AILET · 2028 entry (AILET · 2028 entry)
 - **Live Countdown URL**: https://indiantimers.com/exams/ailet-2027/
 - **Conducting Authority**: National Law University, Delhi (NLU Delhi) ([Official Portal](https://nludelhi.ac.in/))
-- **Countdown target**: Next AILET date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://nationallawuniversitydelhi.in/notification/AILET_2027_Admit_Card_Notification.pdf))
-- **Summary**: AILET 2027 was scheduled for 13 December 2026. The preceding test was on 14 December 2025. No new sitting is inferred from those two dates.
+- **Countdown target**: 2027-12-12
+- **Schedule Status**: TENTATIVE ([Authority link](https://nationallawuniversitydelhi.in/notification/AILET_2027_Admit_Card_Notification.pdf))
+- **Summary**: AILET 2027 was scheduled for 13 December 2026. The preceding test was on 14 December 2025. NLU Delhi will confirm the next sitting separately.
 - **Key FAQs**:
   - *Q: Which waitlist should I check?*
     *A: Use the NLU Delhi list for your programme and category. Consortium allotment rounds belong to another process.*
@@ -725,11 +725,11 @@
   - *Q: Does paying for the test select a college?*
     *A: Programme selection and its payment are separate. Check the application status for each participating school.*
 
-#### CLAT PG · Next cycle (CLAT PG · Next cycle)
+#### CLAT PG · 2028 entry (CLAT PG · 2028 entry)
 - **Live Countdown URL**: https://indiantimers.com/exams/clat-pg-2027/
 - **Conducting Authority**: Consortium of National Law Universities ([Official Portal](https://consortiumofnlus.ac.in/))
-- **Countdown target**: Next PG date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://clat2027.consortiumofnlus.ac.in/clat-2027/pg-instructions.html))
+- **Countdown target**: 2027-12-05
+- **Schedule Status**: TENTATIVE ([Authority link](https://clat2027.consortiumofnlus.ac.in/clat-2027/pg-instructions.html))
 - **Summary**: The 2027 PG test was scheduled for 6 December 2026. A new PG admission cycle needs its own notice.
 - **Key FAQs**:
   - *Q: Which preference list applies?*
@@ -741,8 +741,8 @@
 #### CAT 2027 (CAT 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/cat-2026/
 - **Conducting Authority**: Indian Institutes of Management (IIMs) ([Official Portal](https://iimcat.ac.in/))
-- **Countdown target**: Next CAT date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf))
+- **Countdown target**: 2027-11-28
+- **Schedule Status**: TENTATIVE ([Authority link](https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf))
 - **Summary**: CAT 2026 was scheduled on 29 November, following the 30 November 2025 test. This page tracks the next CAT announcement. The admission year printed on a PGP brochure can be a year later than the test.
 - **Key FAQs**:
   - *Q: Can I use one cutoff across all IIMs?*
@@ -769,11 +769,11 @@
   - *Q: Does the first test passing end my cycle?*
     *A: Only your booked attempts matter. Use the dashboard to check whether you have an upcoming second or third sitting.*
 
-#### NMAT by GMAC · India (NMAT by GMAC · India)
+#### NMAT India 2027 · Window opening (NMAT India 2027 · Window opening)
 - **Live Countdown URL**: https://indiantimers.com/exams/nmat-2026/
 - **Conducting Authority**: Graduate Management Admission Council (GMAC) ([Official Portal](https://mba.com/exams/nmat))
-- **Countdown target**: Check your appointment
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.careers360.com/mba/exams/nmat-gmac))
+- **Countdown target**: 2027-11-02
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.careers360.com/mba/exams/nmat-gmac))
 - **Summary**: NMAT uses an appointment window. The reported India testing window ends on 20 December 2026. This is a closing boundary. Only the confirmation email or candidate dashboard gives your appointment.
 - **Key FAQs**:
   - *Q: Why is there no single start time?*
@@ -815,8 +815,8 @@
 #### Common University Entrance Test (Undergraduate) 2027 (CUET UG 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/cuet-ug-2027/
 - **Conducting Authority**: National Testing Agency (NTA) ([Official Portal](https://cuet.nta.nic.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://cuet.nta.nic.in/cuetug-2026-syllabus/))
+- **Countdown target**: 2027-05-11
+- **Schedule Status**: TENTATIVE ([Authority link](https://cuet.nta.nic.in/cuetug-2026-syllabus/))
 - **Summary**: For CUET UG, start with the university’s programme eligibility table. Match languages, domain papers and any general aptitude requirement to that specific degree before choosing subjects.
 - **Key FAQs**:
   - *Q: Will NTA allot my college?*
@@ -856,8 +856,8 @@
 #### National Aptitude Test in Architecture 2027 (Phase 1) (NATA 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/nata-2027-phase-1/
 - **Conducting Authority**: Council of Architecture (CoA) ([Official Portal](https://nata.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://www.nata.in/schedule.html))
+- **Countdown target**: 2027-04-03
+- **Schedule Status**: TENTATIVE ([Authority link](https://www.nata.in/schedule.html))
 - **Summary**: The 2026 Phase 1 schedule covered 4 April–13 June. That interval described an appointment period. Confirm the new CoA testing model and available sessions before choosing travel dates.
 - **Key FAQs**:
   - *Q: Does passing NATA reserve an architecture seat?*
@@ -876,9 +876,9 @@
 #### Joint CSIR-UGC NET for JRF & LS (June 2027) (CSIR UGC NET June 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/csir-net-june-2027/
 - **Conducting Authority**: National Testing Agency (NTA) ([Official Portal](https://csirnet.nta.ac.in/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://nta.ac.in/Download/Notice/Notice_20260527215534.pdf))
-- **Summary**: NTA’s June 2026 Joint CSIR-UGC NET notice listed 17 and 18 July. The session is a label, so a June 2027 timer needs its own exam-day notice.
+- **Countdown target**: 2027-07-17
+- **Schedule Status**: TENTATIVE ([Authority link](https://nta.ac.in/Download/Notice/Notice_20260527215534.pdf))
+- **Summary**: The June 2026 Joint CSIR-UGC NET notice listed 17 and 18 July. The session name and the actual testing month can differ. Check the subject timetable for your own shift.
 - **Key FAQs**:
   - *Q: Is this the same schedule as UGC NET?*
     *A: Joint CSIR-UGC NET has a separate NTA bulletin and subject timetable.*
@@ -886,8 +886,8 @@
 #### Kerala SET · January 2027 (Kerala SET · January 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/kerala-set-feb-2027/
 - **Conducting Authority**: LBS Centre for Science and Technology, Thiruvananthapuram ([Official Portal](https://lbscentre.kerala.gov.in/))
-- **Countdown target**: March 2027 · tentative month
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://lbsedp.lbscentre.in/setjan27/))
+- **Countdown target**: 2027-03-01
+- **Schedule Status**: TENTATIVE ([Authority link](https://lbsedp.lbscentre.in/setjan27/))
 - **Summary**: The LBS Centre labels this Kerala SET session January 2027 but indicates March tentatively. No day is specified.
 - **Key FAQs**:
   - *Q: Is this the Kerala PSC KAS exam?*
@@ -896,8 +896,8 @@
 #### Common University Entrance Test (Postgraduate) 2027 (CUET PG 2027)
 - **Live Countdown URL**: https://indiantimers.com/exams/cuet-pg-2027/
 - **Conducting Authority**: National Testing Agency (NTA) ([Official Portal](https://exams.nta.nic.in/cuet-pg/))
-- **Countdown target**: Date pending
-- **Schedule Status**: NOT_ANNOUNCED ([Authority link](https://nta.ac.in/Download/Notice/Notice_20260424175530.pdf))
+- **Countdown target**: 2027-03-06
+- **Schedule Status**: TENTATIVE ([Authority link](https://nta.ac.in/Download/Notice/Notice_20260424175530.pdf))
 - **Summary**: CUET PG 2026 used multiple March dates. A university course title may differ from its required paper code.
 - **Key FAQs**:
   - *Q: Can one code cover several programmes?*

@@ -224,12 +224,13 @@ test('Embed & Shareable Countdown Integration', async (t) => {
     assert.strictEqual(siteConfig.url.endsWith('/'), false, 'siteConfig.url must not have trailing slash');
   });
 
-  await t.test('pending NEET date does not silently reuse a forecast', () => {
+  await t.test('NEET uses the first Sunday in May as a tentative target', () => {
     const benchmark = EXAM_REGISTRY.find((e) => e.id === 'neet-ug-2027');
     assert.ok(benchmark);
-    assert.strictEqual(benchmark.dates.examDate, '');
-    assert.equal(benchmark.dateStatus, 'not_announced');
-    assert.match(new URL(benchmark.officialSourceUrl).hostname, /(^|\.)nta\.(ac\.in|nic\.in)$/);
+    assert.strictEqual(benchmark.dates.examDate, '2027-05-02');
+    assert.equal(benchmark.isFeatured, true);
+    assert.equal(benchmark.dateStatus, 'tentative');
+    assert.match(new URL(benchmark.officialSourceUrl).hostname, /(^|\.)nta\.(ac\.in|nic\.in|gov\.in)$/);
   });
 });
 

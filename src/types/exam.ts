@@ -63,6 +63,7 @@ export interface ExamRecord {
   referenceUrl?: string;
   pendingLabel?: string;
   targetKind?: string;
+  estimateBasis?: string;
 }
 
 export interface PersonalCountdownItem {
