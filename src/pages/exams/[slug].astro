@@ -11,6 +11,39 @@ export function getStaticPaths() {
 interface Props { exam: ExamRecord }
 const {exam:e}=Astro.props;
 const cat=e.category;
+const drills: Record<string, [string, string, string, string]> = {
+ 'neet-ug-2027': [
+   'Biology recall and numerical accuracy',
+   'Close your book and sketch one process from memory. Check each label against your notes and circle the first missing step.',
+   'Solve a short set of physics and chemistry questions. Write the expected unit before substituting numbers.',
+   'Redo one wrong answer without the solution. Add one recall prompt for tomorrow.'
+ ],
+ 'jee-main-2027-session-1': [
+   'Choosing which problems to skip',
+   'Scan a mixed set and mark each question as immediate, needs work or leave for later. Write down the first step for the immediate ones.',
+   'Attempt the immediate group first. Mark the time whenever you leave a question unfinished, then return to one of them.',
+   'Compare minutes spent per correct answer across the two groups. Write one rule for moving on sooner.'
+ ],
+ 'jee-main-2027-session-2': [
+   'A second attempt at your weakest topic',
+   'Choose two mistakes from a previous mock or January response sheet. Cover the solutions and identify the first decision you got wrong.',
+   'Solve a new question on each concept, changing the order of the topics. Record any hint you needed.',
+   'Compare first attempts with retries. Put any question that still needed a hint back on your revision list.'
+ ],
+ 'gate-2027': [
+   'A paper-code practice set',
+   'Pick a previous paper for your discipline. Choose a numerical question and note the units, precision and unknown before calculating.',
+   'Work through a short set using an on-screen calculator. For multiple-select questions, justify each option independently.',
+   'Check the key. Separate concept errors from rounding, input and calculator errors so you know what to practise next.'
+ ],
+ 'upsc-cse-prelims-2027': [
+   'GS elimination and CSAT practice',
+   'For a short GS set, write down the words that let you reject each incorrect statement. Mark guesses before checking the key.',
+   'Switch to a CSAT passage or reasoning set. Underline the evidence for each conclusion and flag assumptions you supplied yourself.',
+   'Count correct guesses separately from answers you can defend. Choose one GS topic and one reasoning skill to revisit.'
+ ]
+};
+const drill=drills[e.slug];
 const [section,desk,plan]={
  medical:['Medical','Course & eligibility','Clinical and science revision'],
  engineering:['Engineering','Paper & application notes','Problem set'],
@@ -59,6 +92,23 @@ const crumbs=[{name:'Home',url:'/'},{name:section,url:'/exams/'+cat+'/'},{name:e
    <progress value="0" max="3" aria-label="Completed practice tasks"></progress>
    {e.preparationTips?.map(t=><label class="task"><input type="checkbox"/><span>{t}</span></label>)}
    <div class="target"><label>{cat==='board-exams'?'My paper date':'My practice target'} <input type="date" id="goal"/></label><output id="left" aria-live="polite"></output></div>
+   <div id="study-budget">
+     <h3>How much study time fits before your target?</h3>
+     <small>Choose a personal date above{days.length ? ' or use the next listed date' : ''}. Counts today in India and excludes the target day.</small>
+     {days.length>1 && <div class="pick">{days.map(d=><button type="button" data-pick={d}>{date(d)}</button>)}</div>}
+     <fieldset><legend>Study days</legend>
+       <div class="week">{['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map((day,i)=>
+         <label><input type="checkbox" value={(i+1)%7} checked={i<6}/><span>{day}</span></label>)}</div>
+     </fieldset>
+     <label class="minutes">Minutes per study day
+       <select id="daily">{[30,45,60,90,120,180,240].map(m=><option value={m} selected={m===60}>{m} min</option>)}</select>
+     </label>
+     <div class="totals" aria-live="polite"><b id="budget-result"></b><small id="budget-date"></small></div>
+     {drill && <details open>
+       <summary>Practice plan · {drill[0]}</summary>
+       <ol>{drill.slice(1).map((step,i)=><li><strong data-block>{[15,30,15][i]} min</strong><span>{step}</span></li>)}</ol>
+     </details>}
+   </div>
    <small>Personal plan · saved on this device</small>
    <a href="/tools/mock-test-timer/">Start timed practice →</a>
   </section>
@@ -74,6 +124,9 @@ const crumbs=[{name:'Home',url:'/'},{name:section,url:'/exams/'+cat+'/'},{name:e
 const guide=document.querySelector<HTMLElement>('[data-guide]')!;
 const checks=Array.from(guide.querySelectorAll<HTMLInputElement>('.task input'));
 const goal=guide.querySelector<HTMLInputElement>('#goal')!;
+const weekdays=Array.from(guide.querySelectorAll<HTMLInputElement>('.week input'));
+const daily=guide.querySelector<HTMLSelectElement>('#daily')!;
+const blocks=guide.querySelectorAll<HTMLElement>('[data-block]');
 const key='it-plan:'+guide.dataset.guide;
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Kolkata'}).format(new Date());
 const dates=guide.dataset.days?.split(',').filter(Boolean) || [];
@@ -85,6 +138,8 @@ if(dates.length && next!==dates[0]){
 try{
  const saved=JSON.parse(localStorage.getItem(key)||'{}');
  goal.value=saved.goal||'';
+ if(Array.isArray(saved.week)) weekdays.forEach(c=>c.checked=saved.week.includes(c.value));
+ if(Array.from(daily.options).some(o=>o.value===saved.daily)) daily.value=saved.daily;
  checks.forEach(c=>c.checked=!!saved.tasks?.includes(c.parentElement?.textContent));
 }catch{}
 function update(save=false){
@@ -93,11 +148,49 @@ function update(save=false){
  guide.querySelector('#score')!.textContent=tasks.length+' / '+checks.length;
  const remaining=(Date.parse(goal.value)-Date.parse(today))/86400000;
  guide.querySelector('output')!.textContent=!goal.value?'':remaining<0?'Target passed':remaining===0?'Today':remaining+' days left';
- if(save)try{localStorage.setItem(key,JSON.stringify({goal:goal.value,tasks}));}catch{}
+ const week=weekdays.filter(c=>c.checked).map(c=>c.value);
+ const end=goal.value||next;
+ const minutes=Number(daily.value);
+ const result=guide.querySelector('#budget-result')!;
+ const caption=guide.querySelector('#budget-date')!;
+ const quarter=Math.floor(minutes/4);
+ blocks.forEach((el,i)=>el.textContent=(i===1?minutes-2*quarter:quarter)+' min');
+ caption.textContent='';
+ if(!end || end<=today) result.textContent='Choose a future target date to plan your study time.';
+ else if(!week.length) result.textContent='Select at least one study day.';
+ else {
+   const span=(Date.parse(end)-Date.parse(today))/86400000;
+   const first=new Date(today).getUTCDay();
+   let count=Math.floor(span/7)*week.length;
+   for(let i=0;i<span%7;i++) if(week.includes(String((first+i)%7))) count++;
+   const total=count*minutes;
+   result.textContent=count+' study day'+(count===1?'':'s')+' · '+Math.floor(total/60)+'h '+(total%60)+'m';
+   const stamp=new Date(end).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',year:'numeric'});
+   caption.textContent=(goal.value?'Personal target':guide.querySelector('.stamp b')?.textContent)+' · '+stamp;
+ }
+ if(save)try{localStorage.setItem(key,JSON.stringify({goal:goal.value,tasks,week,daily:daily.value}));}catch{}
 }
+guide.querySelectorAll<HTMLButtonElement>('[data-pick]').forEach(btn=>{
+ btn.addEventListener('click',()=>{ goal.value=btn.dataset.pick!; update(true); });
+});
 guide.addEventListener('change',()=>update(true));update();
 </script>
 <style>
+#study-budget{margin-top:18px;border-top:1px solid #8792a347}
+#study-budget fieldset{margin:16px 0;border:0;min-width:0;padding:0}
+#study-budget legend,.minutes,summary{font-size:14px;font-weight:700}
+.week,.pick,.minutes{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:9px}
+.week label{position:relative;cursor:pointer;flex:1 0 38px}
+.week input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer}
+.week span,.pick button,.minutes select{display:block;border-radius:8px;border:1px solid #8792a385;text-align:center;font-weight:650;font-size:13px;padding:10px 3px}
+.week input:checked+span,.totals,.pick button:hover{background:var(--pop);color:var(--ink)}
+.week input:focus-visible+span{outline:2px solid currentColor;outline-offset:2px}
+.pick button,.minutes select{padding:8px 12px;cursor:pointer}
+.minutes{justify-content:space-between}.minutes select{background:white;color:#142345}
+.totals{padding:15px;margin:14px 0;border-radius:10px;font-size:19px}.totals small:empty{display:none}
+summary{cursor:pointer;padding:6px 0}
+#study-budget li{display:grid;grid-template-columns:58px 1fr;gap:10px;margin:12px 0;font-size:14px;line-height:1.55}
+
 .basis{margin:16px 0;padding:15px 18px;border-radius:10px;background:var(--pop);color:var(--ink);border-left:4px solid var(--ink)}.box .basis p{font-size:14px;margin:4px 0}
 .guide{--ink:#193b67;--pop:#c9eeff;--areas:"lead clock" "plan clock" "qa clock";--radius:18px;max-width:1150px;margin:auto}
 nav{font-size:13px;margin:0 0 20px;opacity:.85}nav a:hover{text-decoration:underline}

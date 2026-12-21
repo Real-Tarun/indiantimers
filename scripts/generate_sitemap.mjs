@@ -75,7 +75,7 @@ ${formatUrlBlock(`${siteUrl}/exams/other-entrance-exams/`, getCategoryLastmod('o
 
 for (const exam of indexableExams) {
   // All detail pages changed when the category-level guides were replaced.
-  const lastmod = [exam.lastVerified || latestExamDate, '2026-12-17'].sort().at(-1);
+  const lastmod = [exam.lastVerified || latestExamDate, '2026-12-21' /* Study budget added to exam guides */].sort().at(-1);
   const changefreq = exam.isFeatured ? 'daily' : 'weekly';
   const priority = exam.isFeatured ? '0.85' : '0.75';
   xml += `${formatUrlBlock(`${siteUrl}/exams/${exam.slug}/`, lastmod, changefreq, priority)}\n`;
